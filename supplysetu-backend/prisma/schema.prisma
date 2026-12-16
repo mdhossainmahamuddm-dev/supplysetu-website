@@ -1,0 +1,152 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql" url = env("DATABASE_URL") }
+
+enum UserRole { BUYER SUPPLIER ADMIN }
+enum UserStatus { ACTIVE PENDING SUSPENDED }
+enum ListingStatus { DRAFT PENDING PUBLISHED REJECTED ARCHIVED }
+enum OfferStatus { PENDING APPROVED REJECTED PAUSED }
+enum InquiryStatus { NEW REVIEWING QUOTED ACCEPTED CANCELLED CLOSED }
+enum QuoteStatus { DRAFT SENT ACCEPTED REJECTED EXPIRED }
+enum OrderStatus { PENDING CONFIRMED PROCESSING SHIPPED DELIVERED CANCELLED }
+enum PaymentStatus { UNPAID PENDING PAID REFUNDED FAILED }
+
+model User {
+ id String @id @default(cuid())
+ email String @unique
+ passwordHash String
+ name String
+ phone String?
+ role UserRole
+ status UserStatus @default(ACTIVE)
+ buyerProfile BuyerProfile?
+ supplierProfile SupplierProfile?
+ createdProducts Product[] @relation("ProductCreator")
+ preparedQuotes Quotation[] @relation("QuotePreparer")
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}
+model BuyerProfile {
+ id String @id @default(cuid())
+ userId String @unique
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ businessName String?
+ businessType String?
+ address String?
+ city String?
+ inquiries Inquiry[]
+ orders Order[]
+ createdAt DateTime @default(now())
+}
+model SupplierProfile {
+ id String @id @default(cuid())
+ userId String @unique
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ businessName String
+ contactName String?
+ phone String?
+ email String?
+ address String?
+ city String?
+ verificationStatus String @default("UNVERIFIED")
+ status UserStatus @default(PENDING)
+ offers SupplierOffer[]
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}
+model Category {
+ id String @id @default(cuid())
+ name String
+ nameBn String?
+ slug String @unique
+ products Product[]
+ createdAt DateTime @default(now())
+}
+model Product {
+ id String @id @default(cuid())
+ name String
+ nameBn String?
+ slug String @unique
+ description String?
+ descriptionBn String?
+ status ListingStatus @default(PENDING)
+ categoryId String
+ category Category @relation(fields:[categoryId],references:[id])
+ createdById String
+ createdBy User @relation("ProductCreator",fields:[createdById],references:[id])
+ images ProductImage[]
+ offers SupplierOffer[]
+ inquiries Inquiry[]
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([categoryId,status])
+}
+model ProductImage {
+ id String @id @default(cuid())
+ productId String
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+ url String
+ alt String?
+ sortOrder Int @default(0)
+}
+model SupplierOffer {
+ id String @id @default(cuid())
+ productId String
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+ supplierId String
+ supplier SupplierProfile @relation(fields:[supplierId],references:[id],onDelete:Cascade)
+ minPrice Int
+ maxPrice Int
+ moq Int
+ stockQty Int @default(0)
+ leadTime String?
+ status OfferStatus @default(PENDING)
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([productId,status])
+ @@index([supplierId])
+}
+model Inquiry {
+ id String @id @default(cuid())
+ buyerId String
+ buyer BuyerProfile @relation(fields:[buyerId],references:[id])
+ productId String
+ product Product @relation(fields:[productId],references:[id])
+ quantity Int
+ deliveryLocation String?
+ note String?
+ status InquiryStatus @default(NEW)
+ quotations Quotation[]
+ orders Order[]
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([buyerId,createdAt])
+}
+model Quotation {
+ id String @id @default(cuid())
+ inquiryId String
+ inquiry Inquiry @relation(fields:[inquiryId],references:[id],onDelete:Cascade)
+ preparedById String
+ preparedBy User @relation("QuotePreparer",fields:[preparedById],references:[id])
+ unitPrice Int
+ deliveryCharge Int @default(0)
+ validityNote String?
+ status QuoteStatus @default(DRAFT)
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}
+model Order {
+ id String @id @default(cuid())
+ orderNumber String @unique
+ buyerId String
+ buyer BuyerProfile @relation(fields:[buyerId],references:[id])
+ inquiryId String
+ inquiry Inquiry @relation(fields:[inquiryId],references:[id])
+ status OrderStatus @default(PENDING)
+ subtotal Int
+ deliveryFee Int @default(0)
+ total Int
+ paymentStatus PaymentStatus @default(UNPAID)
+ commission Int @default(0)
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}

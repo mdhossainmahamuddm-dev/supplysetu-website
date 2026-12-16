@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: supplysetu-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: supplysetu
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: change_this_local_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - supplysetu_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d supplysetu"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  supplysetu_pgdata:

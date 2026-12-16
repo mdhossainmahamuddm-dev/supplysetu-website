@@ -1,0 +1,27 @@
+# SupplySetu backend on Render (free plan). Repo root = this folder.
+# Frontend goes to Cloudflare Pages separately (see deploy checklist).
+services:
+  - type: web
+    name: supplysetu-api
+    runtime: node
+    plan: free
+    rootDir: supplysetu-backend
+    buildCommand: npm install --include=dev && npx prisma generate && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/categories
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false # Neon connection string, set in Render dashboard
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 1d
+      - key: FRONTEND_URL
+        sync: false # Cloudflare Pages URL, e.g. https://supplysetu.pages.dev (comma-separate extras)
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+      # PORT is provided by Render automatically; do not set it.
