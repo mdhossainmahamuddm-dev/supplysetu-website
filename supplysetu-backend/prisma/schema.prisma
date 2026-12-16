@@ -1,14 +1,64 @@
-generator client { provider = "prisma-client-js" }
-datasource db { provider = "postgresql" url = env("DATABASE_URL") }
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
 
-enum UserRole { BUYER SUPPLIER ADMIN }
-enum UserStatus { ACTIVE PENDING SUSPENDED }
-enum ListingStatus { DRAFT PENDING PUBLISHED REJECTED ARCHIVED }
-enum OfferStatus { PENDING APPROVED REJECTED PAUSED }
-enum InquiryStatus { NEW REVIEWING QUOTED ACCEPTED CANCELLED CLOSED }
-enum QuoteStatus { DRAFT SENT ACCEPTED REJECTED EXPIRED }
-enum OrderStatus { PENDING CONFIRMED PROCESSING SHIPPED DELIVERED CANCELLED }
-enum PaymentStatus { UNPAID PENDING PAID REFUNDED FAILED }
+enum UserRole {
+  BUYER
+  SUPPLIER
+  ADMIN
+}
+enum UserStatus {
+  ACTIVE
+  PENDING
+  SUSPENDED
+}
+enum ListingStatus {
+  DRAFT
+  PENDING
+  PUBLISHED
+  REJECTED
+  ARCHIVED
+}
+enum OfferStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  PAUSED
+}
+enum InquiryStatus {
+  NEW
+  REVIEWING
+  QUOTED
+  ACCEPTED
+  CANCELLED
+  CLOSED
+}
+enum QuoteStatus {
+  DRAFT
+  SENT
+  ACCEPTED
+  REJECTED
+  EXPIRED
+}
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  PROCESSING
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+enum PaymentStatus {
+  UNPAID
+  PENDING
+  PAID
+  REFUNDED
+  FAILED
+}
 
 model User {
  id String @id @default(cuid())
