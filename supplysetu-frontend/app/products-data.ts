@@ -1,6 +1,6 @@
-// SupplySetu wholesale catalog (40 products, updated 19 Dec 2026).
+// SupplySetu wholesale catalog (43 products, updated 19 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
-export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number; stock:string; description:string; image:string; keywords:string };
+export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
 export const catalogProductsData: CatalogProduct[] = [
   {
@@ -593,4 +593,65 @@ export const catalogProductsData: CatalogProduct[] = [
     "image": "/products/product-40.svg",
     "keywords": "360° Cosmetic Organizer কসমেটিক অর্গানাইজার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar, Dhaka"
   }
+,
+{
+  "id": 41,
+  "name": "ফোল্ডেবল পোর্টেবল ইলেকট্রিক কেটলি",
+  "en": "Foldable Portable Electric Kettle 600W",
+  "category": "Home & Kitchen",
+  "price": "৳500–675",
+  "marketPrice": "৳899–950",
+  "priceNote": "Estimate — quotation-e final",
+  "features": [
+    "600W portable electric kettle",
+    "Foldable design, travel/hostel-e neoa sohoj",
+    "Choto jaygay rekhe cha/coffee-r pani gorom"
+  ],
+  "audience": "Home & kitchen online seller, travel product seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Foldable Portable Electric Kettle 600W (ফোল্ডেবল পোর্টেবল ইলেকট্রিক কেটলি) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳500–675, market price ৳899–950. MOQ 12 pcs. Estimate — quotation-e final.",
+  "image": "/products/product-41.svg",
+  "keywords": "Foldable Portable Electric Kettle 600W ফোল্ডেবল পোর্টেবল ইলেকট্রিক কেটলি travel kettle wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন winter product শীতের পণ্য MOQ supplier Bangladesh online seller product sourcing"
+},
+{
+  "id": 42,
+  "name": "মাইক্রোপ্লাশ ইলেকট্রিক হিটিং প্যাড",
+  "en": "Microplush Electric Heating Pad 30×59cm",
+  "category": "Home & Kitchen",
+  "price": "Quotation-e final",
+  "marketPrice": "৳1,390–1,473",
+  "priceNote": "Paikari price quotation-e final — target ≤৳834, ekhono confirm hoy nai",
+  "features": [
+    "30×59cm microplush soft pad",
+    "Electric heating, shit-e gorom aram",
+    "Controller shoho model quotation-e confirm hbe"
+  ],
+  "audience": "Home & kitchen online seller, winter product seller",
+  "moq": "Quotation-e confirm hbe",
+  "stock": "Quotation-e confirm hbe",
+  "description": "Microplush Electric Heating Pad 30×59cm (মাইক্রোপ্লাশ ইলেকট্রিক হিটিং প্যাড) — Bangladesh online seller-der jonno wholesale product. Paikari price quotation-e final (target ≤৳834, confirm hoy nai), market price ৳1,390–1,473. MOQ quotation-e confirm hbe.",
+  "image": "/products/product-42.svg",
+  "keywords": "Microplush Electric Heating Pad 30x59cm মাইক্রোপ্লাশ ইলেকট্রিক হিটিং প্যাড heating pad wholesale Bangladesh paikari পাইকারি winter product শীতের পণ্য home kitchen wholesale MOQ supplier Bangladesh online seller product sourcing"
+},
+{
+  "id": 43,
+  "name": "ফুল ফেস কভার শীতের মাস্ক",
+  "en": "Full Face Cover Winter Mask Polar Fleece 3-in-1",
+  "category": "Winter Fashion",
+  "price": "≤৳200 (target)",
+  "marketPrice": "৳349–390",
+  "priceNote": "Estimate — quotation-e final (target ≤৳200)",
+  "features": [
+    "Polar fleece, full face cover",
+    "3-in-1: mask, ear cover ar neck warmer",
+    "Bike/yatraay thanda batash theke rokkha"
+  ],
+  "audience": "Winter fashion online seller, bike accessories seller",
+  "moq": "Quotation-e confirm hbe",
+  "stock": "Quotation-e confirm hbe",
+  "description": "Full Face Cover Winter Mask Polar Fleece 3-in-1 (ফুল ফেস কভার শীতের মাস্ক) — Bangladesh online seller-der jonno wholesale product. Paikari target ≤৳200, market price ৳349–390. MOQ quotation-e confirm hbe. Estimate — quotation-e final.",
+  "image": "/products/product-43.svg",
+  "keywords": "Full Face Cover Winter Mask Polar Fleece 3-in-1 ফুল ফেস কভার শীতের মাস্ক winter mask wholesale Bangladesh paikari পাইকারি winter fashion wholesale শীতের পোশাক balaclava mask paikari MOQ supplier Bangladesh online seller product sourcing"
+}
 ];

@@ -3,9 +3,9 @@ import "./globals.css";
 import { catalogProductsData } from "./products-data";
 
 const SITE_URL = "https://supplysetu.pages.dev";
-const TITLE = "SupplySetu | পাইকারি পণ্য Wholesale Product Bangladesh — Gadget, Kitchen & Beauty Tools";
+const TITLE = "SupplySetu | পাইকারি পণ্য Wholesale Product Bangladesh — Gadget, Kitchen, Beauty Tools & Winter Fashion";
 const DESCRIPTION =
-  "SupplySetu বাংলাদেশের B2B wholesale marketplace: paikari bazar থেকে gadget wholesale, kitchen product wholesale ও beauty tools wholesale পণ্য সরাসরি manufacturer ও China-direct importer-এর কাছ থেকে online seller-দের জন্য। MOQ ও demo price সহ ৪০টি পণ্য, quotation-এ আসল দাম। Wholesale products in Bangladesh with no middleman.";
+  "SupplySetu বাংলাদেশের B2B wholesale marketplace: paikari bazar থেকে gadget wholesale, kitchen product wholesale ও beauty tools ও winter fashion wholesale পণ্য সরাসরি manufacturer ও China-direct importer-এর কাছ থেকে online seller-দের জন্য। MOQ ও demo price সহ ৪৩টি পণ্য, quotation-এ আসল দাম। Wholesale products in Bangladesh with no middleman.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -21,6 +21,10 @@ export const metadata: Metadata = {
     "gadget wholesale Bangladesh",
     "kitchen product wholesale",
     "beauty tools wholesale",
+    "winter fashion wholesale Bangladesh",
+    "winter mask wholesale",
+    "heating pad wholesale Bangladesh",
+    "foldable kettle wholesale",
     "online seller product sourcing Bangladesh",
     "China product import Bangladesh",
     "supplier Bangladesh",
@@ -67,7 +71,7 @@ const jsonLd = {
       "@type": "ItemList",
       name: "Wholesale product catalog Bangladesh — পাইকারি পণ্য",
       description:
-        "Demo wholesale catalog: gadget, home & kitchen and beauty tools products with MOQ and indicative price ranges. Real price by quotation.",
+        "Demo wholesale catalog: gadget, home & kitchen, beauty tools and winter fashion products with MOQ and indicative price ranges. Real price by quotation.",
       numberOfItems: catalogProductsData.length,
       itemListElement: catalogProductsData.map((p, i) => ({
         "@type": "ListItem",
