@@ -12,7 +12,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "TWS Earbuds (ওয়্যারলেস ইয়ারবাড) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-1.svg",
     "keywords": "TWS Earbuds ওয়্যারলেস ইয়ারবাড wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -24,7 +24,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Bluetooth Neckband (নেকব্যান্ড) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-2.svg",
     "keywords": "Bluetooth Neckband নেকব্যান্ড wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -36,7 +36,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Power Bank 10000–20000mAh (পাওয়ার ব্যাংক) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-3.svg",
     "keywords": "Power Bank 10000–20000mAh পাওয়ার ব্যাংক wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -48,7 +48,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Smart Watch (স্মার্ট ওয়াচ) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-4.svg",
     "keywords": "Smart Watch স্মার্ট ওয়াচ wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -60,7 +60,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Bluetooth Speaker (ব্লুটুথ স্পিকার) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-5.svg",
     "keywords": "Bluetooth Speaker ব্লুটুথ স্পিকার wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -72,7 +72,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Wireless Lavalier Mic (ওয়্যারলেস মাইক) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-6.svg",
     "keywords": "Wireless Lavalier Mic ওয়্যারলেস মাইক wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -84,7 +84,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 50,
     "stock": "Quotation-e confirm hbe",
     "description": "Wired Earphone (তারের ইয়ারফোন) — Bangladesh online seller-der jonno wholesale product. MOQ 50 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-7.svg",
     "keywords": "Wired Earphone তারের ইয়ারফোন wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -96,7 +96,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 50,
     "stock": "Quotation-e confirm hbe",
     "description": "Fast Charging Cable (ফাস্ট চার্জিং কেবল) — Bangladesh online seller-der jonno wholesale product. MOQ 50 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-8.svg",
     "keywords": "Fast Charging Cable ফাস্ট চার্জিং কেবল wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -108,7 +108,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 6,
     "stock": "Quotation-e confirm hbe",
     "description": "Mini DC UPS (router) (মিনি ইউপিএস) — Bangladesh online seller-der jonno wholesale product. MOQ 6 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-9.svg",
     "keywords": "Mini DC UPS (router) মিনি ইউপিএস wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -120,7 +120,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "7-in-1 Cleaning Kit (ক্লিনিং কিট) — Bangladesh online seller-der jonno wholesale product. MOQ 30 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-10.svg",
     "keywords": "7-in-1 Cleaning Kit ক্লিনিং কিট wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট mobile accessories wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -132,7 +132,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Vegetable Cutter Set (সবজি কাটার সেট) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-11.svg",
     "keywords": "Vegetable Cutter Set সবজি কাটার সেট wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -144,7 +144,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Portable Juicer Blender (পোর্টেবল জুসার) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-12.svg",
     "keywords": "Portable Juicer Blender পোর্টেবল জুসার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -156,7 +156,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Grinder (ইলেকট্রিক গ্রাইন্ডার) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-13.svg",
     "keywords": "Electric Grinder ইলেকট্রিক গ্রাইন্ডার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -168,7 +168,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Kettle 2L (ইলেকট্রিক কেটলি) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-14.svg",
     "keywords": "Electric Kettle 2L ইলেকট্রিক কেটলি wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -180,7 +180,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Multi Cooker (মাল্টি কুকার) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-15.svg",
     "keywords": "Electric Multi Cooker মাল্টি কুকার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -192,7 +192,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 6,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Hot Pot (হট পট) — Bangladesh online seller-der jonno wholesale product. MOQ 6 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-16.svg",
     "keywords": "Electric Hot Pot হট পট wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -204,7 +204,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Mini Bag Sealer (ব্যাগ সিলার) — Bangladesh online seller-der jonno wholesale product. MOQ 30 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-17.svg",
     "keywords": "Mini Bag Sealer ব্যাগ সিলার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -216,7 +216,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Spice Box Set (মশলার বক্স) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-18.svg",
     "keywords": "Spice Box Set মশলার বক্স wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -228,7 +228,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Fridge Organizer Box (ফ্রিজ অর্গানাইজার) — Bangladesh online seller-der jonno wholesale product. MOQ 30 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-19.svg",
     "keywords": "Fridge Organizer Box ফ্রিজ অর্গানাইজার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -240,7 +240,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Vacuum Temperature Mug (ভ্যাকুয়াম মগ) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-20.svg",
     "keywords": "Vacuum Temperature Mug ভ্যাকুয়াম মগ wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -252,7 +252,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Hair Straightener Comb (হেয়ার স্ট্রেইটনার চিরুনি) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-21.svg",
     "keywords": "Hair Straightener Comb হেয়ার স্ট্রেইটনার চিরুনি wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -264,7 +264,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Hair Trimmer (হেয়ার ট্রিমার) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-22.svg",
     "keywords": "Hair Trimmer হেয়ার ট্রিমার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -276,7 +276,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Hair Dryer (হেয়ার ড্রায়ার) — Bangladesh online seller-der jonno wholesale product. MOQ 12 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-23.svg",
     "keywords": "Hair Dryer হেয়ার ড্রায়ার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -288,7 +288,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Facial Cleanser (ফেসিয়াল ক্লিনজার) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-24.svg",
     "keywords": "Electric Facial Cleanser ফেসিয়াল ক্লিনজার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -300,7 +300,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Blackhead Remover (ব্ল্যাকহেড রিমুভার) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-25.svg",
     "keywords": "Blackhead Remover ব্ল্যাকহেড রিমুভার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -312,7 +312,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Lady Shaver (লেডি শেভার) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-26.svg",
     "keywords": "Lady Shaver লেডি শেভার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -324,7 +324,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Eyebrow Trimmer (আইব্রো ট্রিমার) — Bangladesh online seller-der jonno wholesale product. MOQ 30 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-27.svg",
     "keywords": "Eyebrow Trimmer আইব্রো ট্রিমার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -336,7 +336,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Nose Hair Trimmer (নোজ ট্রিমার) — Bangladesh online seller-der jonno wholesale product. MOQ 30 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-28.svg",
     "keywords": "Nose Hair Trimmer নোজ ট্রিমার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -348,7 +348,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Pedicure Tool (পেডিকিউর টুল) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-29.svg",
     "keywords": "Electric Pedicure Tool পেডিকিউর টুল wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -360,7 +360,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Spray Massage Comb (স্প্রে ম্যাসাজ চিরুনি) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-30.svg",
     "keywords": "Spray Massage Comb স্প্রে ম্যাসাজ চিরুনি wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
   },
   {
@@ -375,7 +375,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Mini Room Heater PTC (মিনি রুম হিটার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳680–760, market price ৳990–1,190. MOQ 12 pcs. Best jaga: Chawkbazar paikari lot, Dhaka (backup Nawabpur). Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-31.svg",
     "keywords": "Mini Room Heater PTC মিনি রুম হিটার wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট winter gadget শীতের গ্যাজেট paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar paikari lot, Dhaka (backup Nawabpur)"
   },
   {
@@ -390,7 +390,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Hot Water Bag (ইলেকট্রিক হট ওয়াটার ব্যাগ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳90–120, market price ৳170–220. MOQ 30 pcs. Best jaga: Chawkbazar / Mitford, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-32.svg",
     "keywords": "Electric Hot Water Bag ইলেকট্রিক হট ওয়াটার ব্যাগ wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford, Dhaka"
   },
   {
@@ -405,7 +405,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 30,
     "stock": "Quotation-e confirm hbe",
     "description": "Rechargeable Lint Remover (লিন্ট রিমুভার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳170–210, market price ৳450–550. MOQ 30 pcs. Best jaga: China direct importer (urgent: Motaleb Plaza, Hatirpool). Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-33.svg",
     "keywords": "Rechargeable Lint Remover লিন্ট রিমুভার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing China direct importer (urgent: Motaleb Plaza, Hatirpool)"
   },
   {
@@ -420,7 +420,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Hand Warmer Power Bank (হ্যান্ড ওয়ার্মার পাওয়ার ব্যাংক) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳420–480, market price ৳950–1,050. MOQ 20 pcs. Best jaga: Motaleb Plaza, Hatirpool, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-34.svg",
     "keywords": "Hand Warmer Power Bank হ্যান্ড ওয়ার্মার পাওয়ার ব্যাংক wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট winter gadget শীতের গ্যাজেট paikari MOQ supplier Bangladesh online seller product sourcing Motaleb Plaza, Hatirpool, Dhaka"
   },
   {
@@ -435,7 +435,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "Electric Lunch Box (ইলেকট্রিক লাঞ্চ বক্স) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳750–850, market price ৳1,250–1,450. MOQ 12 pcs. Best jaga: Nawabpur / Chawkbazar, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-35.svg",
     "keywords": "Electric Lunch Box ইলেকট্রিক লাঞ্চ বক্স wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Nawabpur / Chawkbazar, Dhaka"
   },
   {
@@ -450,7 +450,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "USB Humidifier (ইউএসবি হিউমিডিফায়ার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳250–290, market price ৳690–890. MOQ 20 pcs. Best jaga: Gulistan Sundarban Square Market, Dhaka. Verified BD paikari price — final price quotation-e confirm hbe.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-36.svg",
     "keywords": "USB Humidifier ইউএসবি হিউমিডিফায়ার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Gulistan Sundarban Square Market, Dhaka"
   },
   {
@@ -465,7 +465,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 6,
     "stock": "Quotation-e confirm hbe",
     "description": "Mini Washing Machine (মিনি ওয়াশিং মেশিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,450–1,600, market price ৳1,990–2,290. MOQ 6 pcs. Best jaga: Chawkbazar / Gulistan ready stock, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-37.svg",
     "keywords": "Mini Washing Machine মিনি ওয়াশিং মেশিন wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Gulistan ready stock, Dhaka"
   },
   {
@@ -480,7 +480,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 20,
     "stock": "Quotation-e confirm hbe",
     "description": "Heated Eyelash Curler (হিটেড আইল্যাশ কার্লার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳220–280, market price ৳790–890. MOQ 20 pcs. Best jaga: China direct importer (instant: Chawkbazar, Dhaka). Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-38.svg",
     "keywords": "Heated Eyelash Curler হিটেড আইল্যাশ কার্লার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing China direct importer (instant: Chawkbazar, Dhaka)"
   },
   {
@@ -495,7 +495,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 50,
     "stock": "Quotation-e confirm hbe",
     "description": "Silicone Scalp Massager Brush (স্ক্যাল্প ম্যাসাজ ব্রাশ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳35–55, market price ৳150–220. MOQ 50 pcs. Best jaga: China bulk / Chawkbazar, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-39.svg",
     "keywords": "Silicone Scalp Massager Brush স্ক্যাল্প ম্যাসাজ ব্রাশ wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing China bulk / Chawkbazar, Dhaka"
   },
   {
@@ -510,7 +510,7 @@ export const catalogProductsData: CatalogProduct[] = [
     "moq": 12,
     "stock": "Quotation-e confirm hbe",
     "description": "360° Cosmetic Organizer (কসমেটিক অর্গানাইজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳650–750, market price ৳990–1,090. MOQ 12 pcs. Best jaga: Chawkbazar, Dhaka. Estimate — quotation-e final.",
-    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "image": "/products/product-40.svg",
     "keywords": "360° Cosmetic Organizer কসমেটিক অর্গানাইজার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar, Dhaka"
   }
 ];
