@@ -5,9 +5,10 @@ import {
   ArrowRight, BadgeCheck, Bell, Check, ChevronDown, ClipboardList, Filter,
   Gem, Grid2X2, Home, Menu, Package, Search, ShieldCheck, ShoppingBag,
   Smartphone, Sparkles, Store, Utensils, X, Send, LayoutDashboard,
-  CircleDollarSign, Truck, Users, ChartNoAxesCombined
+  CircleDollarSign, Truck, Users, ChartNoAxesCombined, Newspaper, BookOpen
 } from "lucide-react";
 import { catalogProductsData } from "./products-data";
+import { postsData, type Post } from "./posts-data";
 
 type Product = {
   id: string | number; name: string; en: string; category: string; price: string;
@@ -63,6 +64,7 @@ export default function HomePage() {
   const [inquiries, setInquiries] = useState(2);
   const [submitted, setSubmitted] = useState(false);
   const [approved, setApproved] = useState<number[]>([]);
+  const [selectedPost, setSelectedPost] = useState<Post>(postsData[0]);
 
   const bn = lang === "bn";
   useEffect(() => {
@@ -138,6 +140,8 @@ export default function HomePage() {
   const nav = [
     { id: "home", label: bn ? "হোম" : "Home", icon: Home },
     { id: "products", label: bn ? "পণ্য" : "Products", icon: Grid2X2 },
+    { id: "blogs", label: "Blogs", icon: BookOpen },
+    { id: "news", label: "News", icon: Newspaper },
     { id: "buyer", label: bn ? "ক্রেতা" : "Buyer", icon: ShoppingBag },
     { id: "supplier", label: bn ? "সাপ্লায়ার" : "Supplier", icon: Store },
     { id: "admin", label: "Admin", icon: ShieldCheck }
@@ -254,6 +258,11 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="section">
+          <div className="section-heading"><div><span className="section-kicker">BLOGS & NEWS</span><h2>{bn ? "প্রতিদিনের Blog ও News" : "Daily Blogs & News"}</h2><p>{bn ? "Online seller-দের জন্য পাইকারি পণ্যের গাইড আর বাজারের খবর, প্রতিদিন update" : "Daily wholesale guides and market news for online sellers"}</p></div></div>
+          <div className="post-grid">{postsData.slice(0,2).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}><span className="post-type">{post.type==="blog"?"Blog":"News"} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পড়ুন":"Read"} <ArrowRight size={14}/></span></button>)}</div>
+        </section>
+
         <section className="why-section">
           <div><span className="section-kicker">WHY SUPPLYSETU</span><h2>{bn ? "পাইকারি সোর্সিং হোক আরও সহজ" : "Wholesale sourcing, made simpler"}</h2><p>{bn ? "ক্রেতা ও সরবরাহকারীর মাঝে একটি সংগঠিত, স্বচ্ছ এবং সহজ যোগাযোগের অভিজ্ঞতা।" : "A more organized, transparent and simple sourcing experience for buyers and suppliers."}</p></div>
           <div className="benefit-grid"><Benefit icon={<ShieldCheck/>} title={bn?"গোপনীয়তা সুরক্ষা":"Privacy by design"} text={bn?"ক্রেতার কাছে সরবরাহকারীর ব্যক্তিগত তথ্য প্রকাশ করা হয় না।":"Supplier identity and contact details are kept private from buyers."}/><Benefit icon={<ClipboardList/>} title={bn?"কেন্দ্রীয় কোটেশন":"Centralized quotations"} text={bn?"অ্যাডমিন যাচাই করে ক্রেতাকে কোটেশন পাঠান।":"Admin reviews offers and coordinates quotations."}/><Benefit icon={<BadgeCheck/>} title={bn?"অনুমোদিত পণ্য":"Reviewed listings"} text={bn?"পণ্য ও অফার প্রকাশের আগে অ্যাডমিন রিভিউ।":"Listings and offers go through admin review."}/></div>
@@ -302,6 +311,24 @@ export default function HomePage() {
             <div className="quote-form"><h3>{bn?"কোটেশন রিকোয়েস্ট পাঠান":"Request a quotation"}</h3><label>{bn?"পরিমাণ (পিস)":"Quantity (pcs)"}</label><input type="number" min={selected.moq} value={quantity} onChange={e=>setQuantity(e.target.value)}/>{Number(quantity)<selected.moq&&<small className="validation">{bn?`সর্বনিম্ন অর্ডার ${selected.moq} পিস`:`Minimum order is ${selected.moq} pcs`}</small>}<label>{bn?"ডেলিভারি লোকেশন":"Delivery location"}</label><input value={location} onChange={e=>setLocation(e.target.value)}/><button className="primary-button full" disabled={!quantity||Number(quantity)<selected.moq} onClick={requestQuote}>{bn?"কোটেশন রিকোয়েস্ট করুন":"Request quotation"} <Send size={16}/></button>{toast&&<div className="success-message"><Check size={17}/>{toast}</div>}<small className="form-note">{bn?"চূড়ান্ত দাম, স্টক ও ডেলিভারি অ্যাডমিন নিশ্চিত করবেন।":"Final price, stock and delivery are subject to admin confirmation."}</small></div>
           </aside>
         </div>
+      </section>}
+
+      {(page === "blogs" || page === "news") && <section className="page-content">
+        <div className="page-title"><span className="section-kicker">{page==="blogs"?"SUPPLYSETU BLOGS":"SUPPLYSETU NEWS"}</span><h1>{page==="blogs"?(bn?"Blogs — পাইকারি পণ্যের গাইড":"Blogs — wholesale guides"):(bn?"News — বাজারের খবর":"News — market updates")}</h1><p>{bn?"প্রতিদিন নতুন post update হয়।":"New posts are updated daily."}</p></div>
+        <div className="post-grid">{postsData.filter(post=>post.type===(page==="blogs"?"blog":"news")).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}><span className="post-type">{post.category} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পুরোটা পড়ুন":"Read full post"} <ArrowRight size={14}/></span></button>)}</div>
+      </section>}
+
+      {(page === "blog-detail" || page === "news-detail") && <section className="page-content">
+        <button className="back-link" onClick={()=>setPage(selectedPost.type==="blog"?"blogs":"news")}>← {selectedPost.type==="blog"?"Blogs":"News"}</button>
+        <article className="post-article">
+          <span className="section-kicker">{selectedPost.type==="blog"?"BLOG":"NEWS"} · {selectedPost.category} · {selectedPost.date}</span>
+          <h1>{selectedPost.title}</h1>
+          <p className="post-subtitle">{selectedPost.titleEn}</p>
+          {selectedPost.body.map((para,i)=><p key={i}>{para}</p>)}
+          {selectedPost.source && <p className="post-source">{bn?"তথ্যসূত্র: ":"Source: "}<a href={selectedPost.source.url} target="_blank" rel="noopener noreferrer">{selectedPost.source.label}</a></p>}
+          <p className="post-keywords">{selectedPost.keywords}</p>
+          <button className="primary-button" onClick={()=>setPage("products")}>{bn?"পাইকারি পণ্য দেখুন":"See wholesale products"} <ArrowRight size={16}/></button>
+        </article>
       </section>}
 
       {page === "account" && <section className="page-content"><div className="page-title"><span className="section-kicker">SUPPLYSETU ACCOUNT</span><h1>{bn ? "অ্যাকাউন্টে প্রবেশ করুন" : "Access your account"}</h1><p>{bn ? "Buyer অথবা Supplier হিসেবে নিবন্ধন করুন। Admin account seed configuration থেকে তৈরি হয়।" : "Sign in as a Buyer or Supplier. Admin accounts are created through the seed configuration."}</p></div><div className="auth-panel"><div className="auth-tabs"><button className={authMode==="login"?"active":""} onClick={()=>setAuthMode("login")}>{bn?"লগইন":"Login"}</button><button className={authMode==="register"?"active":""} onClick={()=>setAuthMode("register")}>{bn?"নিবন্ধন":"Register"}</button></div>{authMode==="register"&&<><label>{bn?"আপনার নাম":"Your name"}</label><input value={authName} onChange={e=>setAuthName(e.target.value)} placeholder="Full name"/><label>{bn?"অ্যাকাউন্টের ধরন":"Account type"}</label><select value={authRole} onChange={e=>setAuthRole(e.target.value as any)}><option value="BUYER">Buyer</option><option value="SUPPLIER">Supplier</option></select></>}<label>Email</label><input type="email" value={authEmail} onChange={e=>setAuthEmail(e.target.value)} placeholder="you@example.com"/><label>Password</label><input type="password" value={authPassword} onChange={e=>setAuthPassword(e.target.value)} placeholder="Minimum 8 characters"/><button className="primary-button full" onClick={submitAuth}>{authMode==="login"?(bn?"লগইন করুন":"Sign in"):(bn?"অ্যাকাউন্ট তৈরি করুন":"Create account")}</button>{authError&&<div className="error-message">{authError}</div>}{sessionUser&&<div className="success-message">{sessionUser.name} · {sessionUser.role}<button onClick={logout}>{bn?"লগআউট":"Log out"}</button></div>}</div></section>}
