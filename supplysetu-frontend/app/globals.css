@@ -68,3 +68,23 @@
 .post-source a{color:var(--blue);font-weight:700}
 .post-keywords{font-size:11px;color:#9aa5b3;border-top:1px solid var(--line);padding-top:14px}
 @media(max-width:680px){.post-grid{grid-template-columns:1fr}.post-article{padding:22px}.post-article h1{font-size:23px}}
+
+/* Colorful menu (Hossain 2026-12-19) */
+.nav-link{transition:background .18s,color .18s}
+.nav-link svg,.mobile-nav-item svg{transition:transform .18s}
+.nav-link:hover svg,.mobile-nav-item:hover svg{transform:scale(1.15)}
+.nav-home svg{color:#1559b5}.nav-home:hover,.nav-home.active{background:#e3eeff;color:#1559b5}
+.nav-products svg{color:#07865a}.nav-products:hover,.nav-products.active{background:#dcf5e8;color:#067a51}
+.nav-blogs svg{color:#7c3aed}.nav-blogs:hover,.nav-blogs.active{background:#efe7ff;color:#6d28d9}
+.nav-news svg{color:#d97706}.nav-news:hover,.nav-news.active{background:#fff1d6;color:#b45309}
+.nav-buyer svg{color:#db2777}.nav-buyer:hover,.nav-buyer.active{background:#fde7f1;color:#be185d}
+.nav-supplier svg{color:#0e7490}.nav-supplier:hover,.nav-supplier.active{background:#dff3f9;color:#155e75}
+.nav-admin svg{color:#4f46e5}.nav-admin:hover,.nav-admin.active{background:#e8eaff;color:#4338ca}
+.nav-link.active{font-weight:800}
+.top-actions .language{color:#1559b5;border-color:#c9dcf5;background:#f2f7ff;font-weight:700}
+.top-actions .language:hover{background:#e3eeff}
+.top-actions .sign-in{background:linear-gradient(120deg,#1459b8,#0b8c64);color:#fff;border-color:transparent;font-weight:800;padding:10px 16px}
+.top-actions .sign-in:hover{background:linear-gradient(120deg,#0f4c9e,#087a55)}
+.top-actions .icon-button{color:#d97706;background:#fff7e8;border-color:#f3e2bd}
+.top-actions .icon-button:hover{background:#ffefcf}
+.mobile-nav-item{font-weight:700;border-radius:8px}

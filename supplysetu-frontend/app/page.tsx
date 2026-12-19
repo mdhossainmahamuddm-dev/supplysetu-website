@@ -155,19 +155,19 @@ export default function HomePage() {
           <span><strong>SupplySetu</strong><small>Wholesale made simple</small></span>
         </button>
         <nav className="desktop-nav">
-          {nav.map(n => <button key={n.id} className={page === n.id || (page === "detail" && n.id === "products") ? "nav-link active" : "nav-link"} onClick={() => { setPage(n.id); setToast(""); }}>
+          {nav.map(n => <button key={n.id} className={`nav-link nav-${n.id}${page === n.id || (page === "detail" && n.id === "products") ? " active" : ""}`} onClick={() => { setPage(n.id); setToast(""); }}>
             <n.icon size={16} /> {n.label}
           </button>)}
         </nav>
         <div className="top-actions">
           <button className="language" onClick={() => setLang(lang === "bn" ? "en" : "bn")}>{bn ? "বাংলা" : "English"} <ChevronDown size={14}/></button>
-          <button className="language" onClick={() => setPage("account")}>{sessionUser ? sessionUser.name : (bn ? "লগইন" : "Sign in")}</button>
+          <button className="language sign-in" onClick={() => setPage("account")}>{sessionUser ? sessionUser.name : (bn ? "লগইন" : "Sign in")}</button>
           <button className="icon-button" aria-label="Notifications"><Bell size={18}/></button>
           <button className="mobile-menu" onClick={() => setPage("menu")} aria-label="Open menu"><Menu/></button>
         </div>
       </header>
 
-      {page === "menu" && <section className="panel mobile-nav-panel"><button className="close-button" onClick={() => setPage("home")}><X/></button>{nav.map(n => <button key={n.id} className="mobile-nav-item" onClick={() => setPage(n.id)}><n.icon size={18}/>{n.label}</button>)}</section>}
+      {page === "menu" && <section className="panel mobile-nav-panel"><button className="close-button" onClick={() => setPage("home")}><X/></button>{nav.map(n => <button key={n.id} className={`mobile-nav-item nav-${n.id}`} onClick={() => setPage(n.id)}><n.icon size={18}/>{n.label}</button>)}</section>}
 
       {page === "home" && <>
         <section className="hero">
