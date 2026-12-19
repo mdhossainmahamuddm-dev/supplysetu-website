@@ -1,6 +1,6 @@
-// SupplySetu demo wholesale catalog (30 products, researched 19 Dec 2026).
+// SupplySetu wholesale catalog (40 products, updated 19 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
-export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; moq:number; stock:string; description:string; image:string; keywords:string };
+export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; moq:number; stock:string; description:string; image:string; keywords:string };
 
 export const catalogProductsData: CatalogProduct[] = [
   {
@@ -362,5 +362,155 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Spray Massage Comb (স্প্রে ম্যাসাজ চিরুনি) — Bangladesh online seller-der jonno wholesale product. MOQ 20 pcs. Demo price, real price by quotation.",
     "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
     "keywords": "Spray Massage Comb স্প্রে ম্যাসাজ চিরুনি wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing"
+  },
+  {
+    "id": 31,
+    "name": "মিনি রুম হিটার",
+    "en": "Mini Room Heater PTC",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳680–760",
+    "marketPrice": "৳990–1,190",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar paikari lot, Dhaka (backup Nawabpur)",
+    "moq": 12,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Room Heater PTC (মিনি রুম হিটার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳680–760, market price ৳990–1,190. MOQ 12 pcs. Best jaga: Chawkbazar paikari lot, Dhaka (backup Nawabpur). Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Mini Room Heater PTC মিনি রুম হিটার wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট winter gadget শীতের গ্যাজেট paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar paikari lot, Dhaka (backup Nawabpur)"
+  },
+  {
+    "id": 32,
+    "name": "ইলেকট্রিক হট ওয়াটার ব্যাগ",
+    "en": "Electric Hot Water Bag",
+    "category": "Home & Kitchen",
+    "price": "৳90–120",
+    "marketPrice": "৳170–220",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar / Mitford, Dhaka",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Hot Water Bag (ইলেকট্রিক হট ওয়াটার ব্যাগ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳90–120, market price ৳170–220. MOQ 30 pcs. Best jaga: Chawkbazar / Mitford, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Electric Hot Water Bag ইলেকট্রিক হট ওয়াটার ব্যাগ wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford, Dhaka"
+  },
+  {
+    "id": 33,
+    "name": "লিন্ট রিমুভার",
+    "en": "Rechargeable Lint Remover",
+    "category": "Home & Kitchen",
+    "price": "৳170–210",
+    "marketPrice": "৳450–550",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "China direct importer (urgent: Motaleb Plaza, Hatirpool)",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Lint Remover (লিন্ট রিমুভার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳170–210, market price ৳450–550. MOQ 30 pcs. Best jaga: China direct importer (urgent: Motaleb Plaza, Hatirpool). Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Rechargeable Lint Remover লিন্ট রিমুভার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing China direct importer (urgent: Motaleb Plaza, Hatirpool)"
+  },
+  {
+    "id": 34,
+    "name": "হ্যান্ড ওয়ার্মার পাওয়ার ব্যাংক",
+    "en": "Hand Warmer Power Bank",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳420–480",
+    "marketPrice": "৳950–1,050",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Motaleb Plaza, Hatirpool, Dhaka",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Hand Warmer Power Bank (হ্যান্ড ওয়ার্মার পাওয়ার ব্যাংক) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳420–480, market price ৳950–1,050. MOQ 20 pcs. Best jaga: Motaleb Plaza, Hatirpool, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Hand Warmer Power Bank হ্যান্ড ওয়ার্মার পাওয়ার ব্যাংক wholesale Bangladesh paikari পাইকারি gadget wholesale Bangladesh পাইকারি গ্যাজেট winter gadget শীতের গ্যাজেট paikari MOQ supplier Bangladesh online seller product sourcing Motaleb Plaza, Hatirpool, Dhaka"
+  },
+  {
+    "id": 35,
+    "name": "ইলেকট্রিক লাঞ্চ বক্স",
+    "en": "Electric Lunch Box",
+    "category": "Home & Kitchen",
+    "price": "৳750–850",
+    "marketPrice": "৳1,250–1,450",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Nawabpur / Chawkbazar, Dhaka",
+    "moq": 12,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Lunch Box (ইলেকট্রিক লাঞ্চ বক্স) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳750–850, market price ৳1,250–1,450. MOQ 12 pcs. Best jaga: Nawabpur / Chawkbazar, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Electric Lunch Box ইলেকট্রিক লাঞ্চ বক্স wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Nawabpur / Chawkbazar, Dhaka"
+  },
+  {
+    "id": 36,
+    "name": "ইউএসবি হিউমিডিফায়ার",
+    "en": "USB Humidifier",
+    "category": "Home & Kitchen",
+    "price": "৳250–290",
+    "marketPrice": "৳690–890",
+    "priceNote": "Verified BD paikari price — final price quotation-e confirm hbe",
+    "location": "Gulistan Sundarban Square Market, Dhaka",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "USB Humidifier (ইউএসবি হিউমিডিফায়ার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳250–290, market price ৳690–890. MOQ 20 pcs. Best jaga: Gulistan Sundarban Square Market, Dhaka. Verified BD paikari price — final price quotation-e confirm hbe.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "keywords": "USB Humidifier ইউএসবি হিউমিডিফায়ার wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Gulistan Sundarban Square Market, Dhaka"
+  },
+  {
+    "id": 37,
+    "name": "মিনি ওয়াশিং মেশিন",
+    "en": "Mini Washing Machine",
+    "category": "Home & Kitchen",
+    "price": "৳1,450–1,600",
+    "marketPrice": "৳1,990–2,290",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar / Gulistan ready stock, Dhaka",
+    "moq": 6,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Washing Machine (মিনি ওয়াশিং মেশিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,450–1,600, market price ৳1,990–2,290. MOQ 6 pcs. Best jaga: Chawkbazar / Gulistan ready stock, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Mini Washing Machine মিনি ওয়াশিং মেশিন wholesale Bangladesh paikari পাইকারি kitchen product wholesale Bangladesh পাইকারি কিচেন home kitchen wholesale winter product শীতের পণ্য paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Gulistan ready stock, Dhaka"
+  },
+  {
+    "id": 38,
+    "name": "হিটেড আইল্যাশ কার্লার",
+    "en": "Heated Eyelash Curler",
+    "category": "Beauty Tools",
+    "price": "৳220–280",
+    "marketPrice": "৳790–890",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "China direct importer (instant: Chawkbazar, Dhaka)",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Heated Eyelash Curler (হিটেড আইল্যাশ কার্লার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳220–280, market price ৳790–890. MOQ 20 pcs. Best jaga: China direct importer (instant: Chawkbazar, Dhaka). Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Heated Eyelash Curler হিটেড আইল্যাশ কার্লার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing China direct importer (instant: Chawkbazar, Dhaka)"
+  },
+  {
+    "id": 39,
+    "name": "স্ক্যাল্প ম্যাসাজ ব্রাশ",
+    "en": "Silicone Scalp Massager Brush",
+    "category": "Beauty Tools",
+    "price": "৳35–55",
+    "marketPrice": "৳150–220",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "China bulk / Chawkbazar, Dhaka",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Silicone Scalp Massager Brush (স্ক্যাল্প ম্যাসাজ ব্রাশ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳35–55, market price ৳150–220. MOQ 50 pcs. Best jaga: China bulk / Chawkbazar, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "keywords": "Silicone Scalp Massager Brush স্ক্যাল্প ম্যাসাজ ব্রাশ wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing China bulk / Chawkbazar, Dhaka"
+  },
+  {
+    "id": 40,
+    "name": "কসমেটিক অর্গানাইজার",
+    "en": "360° Cosmetic Organizer",
+    "category": "Beauty Tools",
+    "price": "৳650–750",
+    "marketPrice": "৳990–1,090",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar, Dhaka",
+    "moq": 12,
+    "stock": "Quotation-e confirm hbe",
+    "description": "360° Cosmetic Organizer (কসমেটিক অর্গানাইজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳650–750, market price ৳990–1,090. MOQ 12 pcs. Best jaga: Chawkbazar, Dhaka. Estimate — quotation-e final.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85",
+    "keywords": "360° Cosmetic Organizer কসমেটিক অর্গানাইজার wholesale Bangladesh paikari পাইকারি beauty tools wholesale Bangladesh পাইকারি বিউটি টুলস personal care tools wholesale paikari MOQ supplier Bangladesh online seller product sourcing Chawkbazar, Dhaka"
   }
 ];

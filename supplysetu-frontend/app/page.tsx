@@ -11,7 +11,7 @@ import { catalogProductsData } from "./products-data";
 
 type Product = {
   id: string | number; name: string; en: string; category: string; price: string;
-  moq: number; stock: string; description: string; image: string; categoryId?: string; keywords?: string;
+  moq: number; stock: string; description: string; image: string; categoryId?: string; keywords?: string; marketPrice?: string; priceNote?: string; location?: string;
 };
 type SessionUser = { id: string; email: string; name: string; role: "BUYER" | "SUPPLIER" | "ADMIN"; status: string };
 type ApiCategory = { id: string; name: string; nameBn?: string; slug: string };
@@ -97,7 +97,7 @@ export default function HomePage() {
     return catalogProducts.filter(p => {
       if (category !== "সব" && p.category !== category) return false;
       if (!tokens.length) return true;
-      const hay = `${p.name} ${p.en} ${p.category} ${p.description} ${p.keywords || ""}`.toLowerCase();
+      const hay = `${p.name} ${p.en} ${p.category} ${p.description} ${p.keywords || ""} ${p.location || ""} ${p.marketPrice || ""} wholesale paikari পাইকারি`.toLowerCase();
       return tokens.some(t => hay.includes(t));
     });
   }, [query, category, catalogProducts]);
@@ -210,7 +210,7 @@ export default function HomePage() {
         </section>
 
                 <section className="section" id="wholesale-catalog">
-          <div className="section-heading"><div><span className="section-kicker">WHOLESALE CATALOG BANGLADESH</span><h2>{bn ? "পাইকারি পণ্যের ক্যাটালগ — Wholesale Product Bangladesh" : "Wholesale product catalog Bangladesh"}</h2><p>{bn ? "Gadget wholesale, kitchen product wholesale ও beauty tools wholesale — online seller-দের product sourcing-এর জন্য ৩০টি পণ্য, MOQ ও demo price range সহ। আসল দাম quotation-এ confirm হবে।" : "30 wholesale products for online sellers in Bangladesh — gadget, kitchen and beauty tools with MOQ and demo price ranges. Real price by quotation."}</p></div></div>
+          <div className="section-heading"><div><span className="section-kicker">WHOLESALE CATALOG BANGLADESH</span><h2>{bn ? "পাইকারি পণ্যের ক্যাটালগ — Wholesale Product Bangladesh" : "Wholesale product catalog Bangladesh"}</h2><p>{bn ? "Gadget wholesale, kitchen product wholesale ও beauty tools wholesale — online seller-দের product sourcing-এর জন্য ৪০টি পণ্য, MOQ ও demo price range সহ। আসল দাম quotation-এ confirm হবে।" : "40 wholesale products for online sellers in Bangladesh — gadget, kitchen and beauty tools with MOQ and demo price ranges. Real price by quotation."}</p></div></div>
           <ProductGrid items={catalogProducts} bn={bn} onOpen={openProduct}/>
           <p className="seo-note">{bn ? "SupplySetu বাংলাদেশের B2B wholesale marketplace: manufacturer ও China-direct importer থেকে সরাসরি online seller-দের কাছে পাইকারি পণ্য, মাঝে middleman নেই। Paikari bazar-এর gadget, home & kitchen এবং beauty tools পণ্যের জন্য quotation request করুন।" : "SupplySetu is a B2B wholesale marketplace in Bangladesh connecting manufacturers and China-direct importers with online sellers — no middleman. Request a quotation for paikari gadget, home & kitchen and beauty tools products."}</p>
         </section>
@@ -233,7 +233,7 @@ export default function HomePage() {
         <button className="back-link" onClick={()=>setPage("products")}>← {bn?"পণ্য তালিকায় ফিরুন":"Back to products"}</button>
         <div className="detail-layout">
           <div className="detail-image"><img src={selected.image} alt={selected.en}/><span className="image-label"><BadgeCheck size={15}/> {bn?"পাইকারি পণ্য":"Wholesale listing"}</span></div>
-          <div className="detail-info"><span className="section-kicker">{selected.category}</span><h1>{bn?selected.name:selected.en}</h1><p>{selected.description}</p><div className="price-range">{selected.price}<small> / {bn?"প্রতি পিস — Demo price, real price by quotation":"piece — Demo price, real price by quotation"}</small></div><div className="detail-facts"><div><small>MOQ</small><b>{selected.moq} pcs</b></div><div><small>{bn?"স্টক অবস্থা":"Stock status"}</small><b>{bn?selected.stock:"Sample availability"}</b></div><div><small>{bn?"সরবরাহকারী":"Supplier"}</small><b>{bn?"পরিচয় গোপন":"Identity private"}</b></div></div>
+          <div className="detail-info"><span className="section-kicker">{selected.category}</span><h1>{bn?selected.name:selected.en}</h1><p>{selected.description}</p><div className="price-range">{bn?"পাইকারি price: ":"Paikari price: "}{selected.price}<small> / {bn?"প্রতি পিস":"piece"} — {selected.priceNote || "Demo price, real price by quotation"}</small></div>{selected.marketPrice && <p className="market-price">{bn?"Market price: ":"Market price: "}<b>{selected.marketPrice}</b></p>}{selected.location && <p className="best-location">{bn?"Best jaga (valo price): ":"Best place (good price): "}<b>{selected.location}</b></p>}<div className="detail-facts"><div><small>MOQ</small><b>{selected.moq} pcs</b></div><div><small>{bn?"স্টক অবস্থা":"Stock status"}</small><b>{bn?selected.stock:"Sample availability"}</b></div><div><small>{bn?"সরবরাহকারী":"Supplier"}</small><b>{bn?"পরিচয় গোপন":"Identity private"}</b></div></div>
             <div className="quote-form"><h3>{bn?"কোটেশন রিকোয়েস্ট পাঠান":"Request a quotation"}</h3><label>{bn?"পরিমাণ (পিস)":"Quantity (pcs)"}</label><input type="number" min={selected.moq} value={quantity} onChange={e=>setQuantity(e.target.value)}/>{Number(quantity)<selected.moq&&<small className="validation">{bn?`সর্বনিম্ন অর্ডার ${selected.moq} পিস`:`Minimum order is ${selected.moq} pcs`}</small>}<label>{bn?"ডেলিভারি লোকেশন":"Delivery location"}</label><input value={location} onChange={e=>setLocation(e.target.value)}/><button className="primary-button full" disabled={!quantity||Number(quantity)<selected.moq} onClick={requestQuote}>{bn?"কোটেশন রিকোয়েস্ট করুন":"Request quotation"} <Send size={16}/></button>{toast&&<div className="success-message"><Check size={17}/>{toast}</div>}<small className="form-note">{bn?"চূড়ান্ত দাম, স্টক ও ডেলিভারি অ্যাডমিন নিশ্চিত করবেন।":"Final price, stock and delivery are subject to admin confirmation."}</small></div>
           </div>
         </div>
@@ -253,7 +253,7 @@ export default function HomePage() {
 }
 
 function ProductGrid({items,bn,onOpen}:{items:Product[];bn:boolean;onOpen:(p:Product)=>void}) {
-  return <div className="product-grid">{items.map(p=><button className="product-card" key={p.id} onClick={()=>onOpen(p)}><div className="product-image"><img src={p.image} alt={p.en}/><span className="product-badge">Wholesale</span></div><div className="product-body"><span className="product-category">{p.category}</span><b>{bn?p.name:p.en}</b><div className="product-price">{p.price}</div><small className="demo-label">Demo price — real price by quotation</small><div className="product-meta"><span>MOQ: {p.moq} pcs</span><span className="stock-dot">● {bn?p.stock:"Available"}</span></div><span className="product-link">{bn?"বিস্তারিত দেখুন":"View details"} <ArrowRight size={14}/></span></div></button>)}</div>;
+  return <div className="product-grid">{items.map(p=><button className="product-card" key={p.id} onClick={()=>onOpen(p)}><div className="product-image"><img src={p.image} alt={p.en}/><span className="product-badge">Wholesale</span></div><div className="product-body"><span className="product-category">{p.category}</span><b>{bn?p.name:p.en}</b><div className="product-price">{bn?"পাইকারি price: ":"Paikari price: "}{p.price}</div>{p.marketPrice && <div className="market-price">Market price: {p.marketPrice}</div>}<small className="demo-label">{p.priceNote || "Demo price — real price by quotation"}</small>{p.location && <small className="best-location">Best jaga: {p.location}</small>}<div className="product-meta"><span>MOQ: {p.moq} pcs</span><span className="stock-dot">● {bn?p.stock:"Available"}</span></div><span className="product-link">{bn?"বিস্তারিত দেখুন":"View details"} <ArrowRight size={14}/></span></div></button>)}</div>;
 }
 function Benefit({icon,title,text}:{icon:React.ReactNode;title:string;text:string}) { return <div className="benefit"><span>{icon}</span><b>{title}</b><p>{text}</p></div>; }
 function Dashboard({title,subtitle,stats,children}:{title:string;subtitle:string;stats:string[][];children:React.ReactNode}) { return <section className="page-content dashboard"><div className="page-title"><span className="section-kicker">WORKSPACE</span><h1>{title}</h1><p>{subtitle}</p></div><div className="stats-grid">{stats.map(([label,value,tone])=><div className={`stat-card ${tone}`} key={label}><small>{label}</small><strong>{value}</strong></div>)}</div><div className="dashboard-panel">{children}</div></section>; }
