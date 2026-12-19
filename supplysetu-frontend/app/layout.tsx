@@ -1,15 +1,98 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { catalogProductsData } from "./products-data";
+
+const SITE_URL = "https://supplysetu.pages.dev";
+const TITLE = "SupplySetu | পাইকারি পণ্য Wholesale Product Bangladesh — Gadget, Kitchen & Beauty Tools";
+const DESCRIPTION =
+  "SupplySetu বাংলাদেশের B2B wholesale marketplace: paikari bazar থেকে gadget wholesale, kitchen product wholesale ও beauty tools wholesale পণ্য সরাসরি manufacturer ও China-direct importer-এর কাছ থেকে online seller-দের জন্য। MOQ ও demo price সহ ৩০টি পণ্য, quotation-এ আসল দাম। Wholesale products in Bangladesh with no middleman.";
 
 export const metadata: Metadata = {
-  title: "SupplySetu | Bangladesh Wholesale Marketplace",
-  description: "Discover wholesale products and request quotations through SupplySetu.",
+  metadataBase: new URL(SITE_URL),
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "wholesale Bangladesh",
+    "wholesale product Bangladesh",
+    "paikari bazar",
+    "পাইকারি",
+    "পাইকারি পণ্য",
+    "পাইকারি বাজার",
+    "gadget wholesale Bangladesh",
+    "kitchen product wholesale",
+    "beauty tools wholesale",
+    "online seller product sourcing Bangladesh",
+    "China product import Bangladesh",
+    "supplier Bangladesh",
+    "B2B marketplace Bangladesh",
+    "MOQ wholesale",
+  ],
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: "SupplySetu",
+    title: TITLE,
+    description: DESCRIPTION,
+    locale: "bn_BD",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: "SupplySetu",
+      url: SITE_URL,
+      description:
+        "Bangladesh B2B wholesale marketplace connecting manufacturers and China-direct importers with online sellers, no middleman.",
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "SupplySetu",
+      url: SITE_URL,
+      inLanguage: ["bn", "en"],
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+    {
+      "@type": "ItemList",
+      name: "Wholesale product catalog Bangladesh — পাইকারি পণ্য",
+      description:
+        "Demo wholesale catalog: gadget, home & kitchen and beauty tools products with MOQ and indicative price ranges. Real price by quotation.",
+      numberOfItems: catalogProductsData.length,
+      itemListElement: catalogProductsData.map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "Product",
+          name: `${p.en} — ${p.name}`,
+          category: p.category,
+          description: p.description,
+        },
+      })),
+    },
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="bn">
-      <body>{children}</body>
+      <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }

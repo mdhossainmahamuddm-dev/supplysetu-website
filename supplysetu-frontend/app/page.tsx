@@ -7,10 +7,11 @@ import {
   Smartphone, Sparkles, Store, Utensils, X, Send, LayoutDashboard,
   CircleDollarSign, Truck, Users, ChartNoAxesCombined
 } from "lucide-react";
+import { catalogProductsData } from "./products-data";
 
 type Product = {
   id: string | number; name: string; en: string; category: string; price: string;
-  moq: number; stock: string; description: string; image: string; categoryId?: string;
+  moq: number; stock: string; description: string; image: string; categoryId?: string; keywords?: string;
 };
 type SessionUser = { id: string; email: string; name: string; role: "BUYER" | "SUPPLIER" | "ADMIN"; status: string };
 type ApiCategory = { id: string; name: string; nameBn?: string; slug: string };
@@ -23,14 +24,7 @@ async function apiRequest(path: string, options: RequestInit = {}, token?: strin
   return data;
 }
 
-const products: Product[] = [
-  { id: 1, name: "স্মার্ট ওয়াচ", en: "Smart Watch", category: "Gadgets & Mobile Accessories", price: "৳450–650", moq: 20, stock: "স্টক যাচাই হবে", description: "অনলাইন সেলারদের জন্য নমুনা স্মার্ট ওয়াচ অফার।", image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=85" },
-  { id: 2, name: "Bluetooth TWS Earbuds", en: "Bluetooth TWS Earbuds", category: "Gadgets & Mobile Accessories", price: "৳280–450", moq: 20, stock: "স্টকে আছে", description: "রিটেইল ও অনলাইন স্টোরের জন্য TWS ইয়ারবাডসের নমুনা পাইকারি অফার।", image: "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=900&q=85" },
-  { id: 3, name: "Mini Electric Grinder", en: "Mini Electric Grinder", category: "Home & Kitchen", price: "৳650–850", moq: 10, stock: "সীমিত স্টক", description: "কিচেন গ্যাজেট ও হোম অ্যাপ্লায়েন্স বিক্রেতাদের জন্য কমপ্যাক্ট গ্রাইন্ডার।", image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=85" },
-  { id: 4, name: "Vegetable Cutter", en: "Vegetable Cutter", category: "Home & Kitchen", price: "৳120–220", moq: 24, stock: "স্টকে আছে", description: "দৈনন্দিন রান্নার কাজে ব্যবহারযোগ্য ম্যানুয়াল ভেজিটেবল কাটার।", image: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=900&q=85" },
-  { id: 5, name: "হেয়ার স্ট্রেইটনার কম্ব", en: "Hair Straightener Comb", category: "Beauty Tools", price: "৳350–550", moq: 12, stock: "স্টক যাচাই হবে", description: "অনলাইন সেলারদের জন্য নমুনা বিউটি টুল অফার।", image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85" },
-  { id: 6, name: "ইলেকট্রিক ট্রিমার", en: "Electric Trimmer", category: "Beauty Tools", price: "৳280–420", moq: 20, stock: "স্টক যাচাই হবে", description: "অনলাইন সেলারদের জন্য নমুনা ট্রিমার অফার।", image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" }
-];
+const products: Product[] = catalogProductsData;
 
 const categories = ["সব", "Gadgets & Mobile Accessories", "Home & Kitchen", "Beauty Tools"];
 
@@ -79,9 +73,9 @@ export default function HomePage() {
         const offers = p.offers || []; const min = offers.length ? Math.min(...offers.map((o:any)=>o.minPrice)) : null; const max = offers.length ? Math.max(...offers.map((o:any)=>o.maxPrice)) : null;
         return { id:p.id, name:p.nameBn || p.name, en:p.name, category:p.category?.name || "Wholesale", categoryId:p.categoryId, price:min === null ? (bn ? "দাম জানতে কোটেশন" : "Request quote") : `৳${min}–${max}`, moq:offers.length ? Math.min(...offers.map((o:any)=>o.moq)) : 1, stock:offers.some((o:any)=>o.stockQty>0) ? "স্টকে আছে" : "স্টক যাচাই হবে", description:p.descriptionBn || p.description || "", image:p.images?.[0]?.url || API_IMAGE_FALLBACK };
       });
-      setCatalogProducts(mapped); setCategoriesApi(cats); setApiStatus("online");
+      setCatalogProducts([...mapped, ...products.filter(d => !mapped.some((m:any) => m.en.toLowerCase() === d.en.toLowerCase()))]); setCategoriesApi(cats); setApiStatus("online");
       if (cats.length && !supplierCategoryId) setSupplierCategoryId(cats[0].id);
-      if (mapped.length) setSelected(mapped[0]);
+      
     }).catch(() => setApiStatus("offline"));
   }, []);
 
@@ -98,10 +92,15 @@ export default function HomePage() {
   const reviewOffer = async (id:string, approve:boolean) => { try { await apiRequest(`/admin/offers/${id}/review?approve=${approve}`,{method:"PATCH"},token); setAdminOfferRows(rows=>rows.filter(r=>r.id!==id)); setToast(bn?"অফারের approval status আপডেট হয়েছে।":"Offer review updated."); } catch(e:any){setToast(e.message);} };
   const sendQuotation = async (inquiryId:string) => { const price=Number(quoteInputs[inquiryId]); if(!price || price<1){setToast(bn?"একটি বৈধ প্রতি-পিস মূল্য দিন।":"Enter a valid unit price.");return;} try { await apiRequest("/admin/quotations",{method:"POST",body:JSON.stringify({inquiryId,unitPrice:price,deliveryCharge:0,validityNote:"Price and stock subject to confirmation"})},token); setAdminInquiryRows(rows=>rows.filter(r=>r.id!==inquiryId)); setToast(bn?"ক্রেতাকে কোটেশন পাঠানো হয়েছে।":"Quotation created for the buyer."); } catch(e:any){setToast(e.message);} };
 
-  const filtered = useMemo(() => catalogProducts.filter(p =>
-    (category === "সব" || p.category === category) &&
-    `${p.name} ${p.en} ${p.category}`.toLowerCase().includes(query.toLowerCase())
-  ), [query, category, catalogProducts]);
+  const filtered = useMemo(() => {
+    const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+    return catalogProducts.filter(p => {
+      if (category !== "সব" && p.category !== category) return false;
+      if (!tokens.length) return true;
+      const hay = `${p.name} ${p.en} ${p.category} ${p.description} ${p.keywords || ""}`.toLowerCase();
+      return tokens.some(t => hay.includes(t));
+    });
+  }, [query, category, catalogProducts]);
 
   const openProduct = (p: Product) => { setSelected(p); setPage("detail"); setToast(""); };
   const requestQuote = async () => {
@@ -174,7 +173,7 @@ export default function HomePage() {
             <p>{bn ? "পাইকারি পণ্য খুঁজুন, দাম তুলনা করুন এবং সহজেই কোটেশন রিকোয়েস্ট পাঠান।" : "Discover wholesale products, compare indicative prices and request quotations with ease."}</p>
             <div className="hero-search">
               <Search size={20}/>
-              <input value={query} onChange={e => setQuery(e.target.value)} onKeyDown={e => e.key === "Enter" && setPage("products")} placeholder={bn ? "কোন পণ্য খুঁজছেন?" : "What are you looking for?"}/>
+              <input value={query} onChange={e => setQuery(e.target.value)} onKeyDown={e => e.key === "Enter" && setPage("products")} placeholder={bn ? "পণ্য খুঁজুন: earbuds, কেটলি, wholesale..." : "Search: earbuds, kettle, wholesale..."}/>
               <button onClick={() => setPage("products")}>{bn ? "খুঁজুন" : "Search"} <ArrowRight size={16}/></button>
             </div>
             <div className="hero-tags"><span>✓ {bn ? "পাইকারি দাম" : "Wholesale pricing"}</span><span>✓ {bn ? "সহজ কোটেশন" : "Easy quotations"}</span><span>✓ {bn ? "গোপনীয়তা সুরক্ষা" : "Privacy-first"}</span></div>
@@ -207,7 +206,13 @@ export default function HomePage() {
 
         <section className="section">
           <div className="section-heading"><div><span className="section-kicker">HANDPICKED FOR BUSINESS</span><h2>{bn ? "জনপ্রিয় পাইকারি পণ্য" : "Popular wholesale products"}</h2><p>{bn ? "নমুনা মূল্য ও ন্যূনতম অর্ডার পরিমাণসহ" : "Sample price ranges and minimum order quantities"}</p></div><button className="text-button" onClick={() => setPage("products")}>{bn ? "আরও দেখুন" : "View all"} <ArrowRight size={16}/></button></div>
-          <ProductGrid items={catalogProducts.slice(0,4)} bn={bn} onOpen={openProduct}/>
+          <ProductGrid items={catalogProducts.slice(0,8)} bn={bn} onOpen={openProduct}/>
+        </section>
+
+                <section className="section" id="wholesale-catalog">
+          <div className="section-heading"><div><span className="section-kicker">WHOLESALE CATALOG BANGLADESH</span><h2>{bn ? "পাইকারি পণ্যের ক্যাটালগ — Wholesale Product Bangladesh" : "Wholesale product catalog Bangladesh"}</h2><p>{bn ? "Gadget wholesale, kitchen product wholesale ও beauty tools wholesale — online seller-দের product sourcing-এর জন্য ৩০টি পণ্য, MOQ ও demo price range সহ। আসল দাম quotation-এ confirm হবে।" : "30 wholesale products for online sellers in Bangladesh — gadget, kitchen and beauty tools with MOQ and demo price ranges. Real price by quotation."}</p></div></div>
+          <ProductGrid items={catalogProducts} bn={bn} onOpen={openProduct}/>
+          <p className="seo-note">{bn ? "SupplySetu বাংলাদেশের B2B wholesale marketplace: manufacturer ও China-direct importer থেকে সরাসরি online seller-দের কাছে পাইকারি পণ্য, মাঝে middleman নেই। Paikari bazar-এর gadget, home & kitchen এবং beauty tools পণ্যের জন্য quotation request করুন।" : "SupplySetu is a B2B wholesale marketplace in Bangladesh connecting manufacturers and China-direct importers with online sellers — no middleman. Request a quotation for paikari gadget, home & kitchen and beauty tools products."}</p>
         </section>
 
         <section className="why-section">
@@ -228,7 +233,7 @@ export default function HomePage() {
         <button className="back-link" onClick={()=>setPage("products")}>← {bn?"পণ্য তালিকায় ফিরুন":"Back to products"}</button>
         <div className="detail-layout">
           <div className="detail-image"><img src={selected.image} alt={selected.en}/><span className="image-label"><BadgeCheck size={15}/> {bn?"পাইকারি পণ্য":"Wholesale listing"}</span></div>
-          <div className="detail-info"><span className="section-kicker">{selected.category}</span><h1>{bn?selected.name:selected.en}</h1><p>{selected.description}</p><div className="price-range">{selected.price}<small> / {bn?"প্রতি পিস (নমুনা)":"piece (sample)"}</small></div><div className="detail-facts"><div><small>MOQ</small><b>{selected.moq} pcs</b></div><div><small>{bn?"স্টক অবস্থা":"Stock status"}</small><b>{bn?selected.stock:"Sample availability"}</b></div><div><small>{bn?"সরবরাহকারী":"Supplier"}</small><b>{bn?"পরিচয় গোপন":"Identity private"}</b></div></div>
+          <div className="detail-info"><span className="section-kicker">{selected.category}</span><h1>{bn?selected.name:selected.en}</h1><p>{selected.description}</p><div className="price-range">{selected.price}<small> / {bn?"প্রতি পিস — Demo price, real price by quotation":"piece — Demo price, real price by quotation"}</small></div><div className="detail-facts"><div><small>MOQ</small><b>{selected.moq} pcs</b></div><div><small>{bn?"স্টক অবস্থা":"Stock status"}</small><b>{bn?selected.stock:"Sample availability"}</b></div><div><small>{bn?"সরবরাহকারী":"Supplier"}</small><b>{bn?"পরিচয় গোপন":"Identity private"}</b></div></div>
             <div className="quote-form"><h3>{bn?"কোটেশন রিকোয়েস্ট পাঠান":"Request a quotation"}</h3><label>{bn?"পরিমাণ (পিস)":"Quantity (pcs)"}</label><input type="number" min={selected.moq} value={quantity} onChange={e=>setQuantity(e.target.value)}/>{Number(quantity)<selected.moq&&<small className="validation">{bn?`সর্বনিম্ন অর্ডার ${selected.moq} পিস`:`Minimum order is ${selected.moq} pcs`}</small>}<label>{bn?"ডেলিভারি লোকেশন":"Delivery location"}</label><input value={location} onChange={e=>setLocation(e.target.value)}/><button className="primary-button full" disabled={!quantity||Number(quantity)<selected.moq} onClick={requestQuote}>{bn?"কোটেশন রিকোয়েস্ট করুন":"Request quotation"} <Send size={16}/></button>{toast&&<div className="success-message"><Check size={17}/>{toast}</div>}<small className="form-note">{bn?"চূড়ান্ত দাম, স্টক ও ডেলিভারি অ্যাডমিন নিশ্চিত করবেন।":"Final price, stock and delivery are subject to admin confirmation."}</small></div>
           </div>
         </div>
@@ -248,7 +253,7 @@ export default function HomePage() {
 }
 
 function ProductGrid({items,bn,onOpen}:{items:Product[];bn:boolean;onOpen:(p:Product)=>void}) {
-  return <div className="product-grid">{items.map(p=><button className="product-card" key={p.id} onClick={()=>onOpen(p)}><div className="product-image"><img src={p.image} alt={p.en}/><span className="product-badge">Wholesale</span></div><div className="product-body"><span className="product-category">{p.category}</span><b>{bn?p.name:p.en}</b><div className="product-price">{p.price}</div><div className="product-meta"><span>MOQ: {p.moq} pcs</span><span className="stock-dot">● {bn?p.stock:"Available"}</span></div><span className="product-link">{bn?"বিস্তারিত দেখুন":"View details"} <ArrowRight size={14}/></span></div></button>)}</div>;
+  return <div className="product-grid">{items.map(p=><button className="product-card" key={p.id} onClick={()=>onOpen(p)}><div className="product-image"><img src={p.image} alt={p.en}/><span className="product-badge">Wholesale</span></div><div className="product-body"><span className="product-category">{p.category}</span><b>{bn?p.name:p.en}</b><div className="product-price">{p.price}</div><small className="demo-label">Demo price — real price by quotation</small><div className="product-meta"><span>MOQ: {p.moq} pcs</span><span className="stock-dot">● {bn?p.stock:"Available"}</span></div><span className="product-link">{bn?"বিস্তারিত দেখুন":"View details"} <ArrowRight size={14}/></span></div></button>)}</div>;
 }
 function Benefit({icon,title,text}:{icon:React.ReactNode;title:string;text:string}) { return <div className="benefit"><span>{icon}</span><b>{title}</b><p>{text}</p></div>; }
 function Dashboard({title,subtitle,stats,children}:{title:string;subtitle:string;stats:string[][];children:React.ReactNode}) { return <section className="page-content dashboard"><div className="page-title"><span className="section-kicker">WORKSPACE</span><h1>{title}</h1><p>{subtitle}</p></div><div className="stats-grid">{stats.map(([label,value,tone])=><div className={`stat-card ${tone}`} key={label}><small>{label}</small><strong>{value}</strong></div>)}</div><div className="dashboard-panel">{children}</div></section>; }
