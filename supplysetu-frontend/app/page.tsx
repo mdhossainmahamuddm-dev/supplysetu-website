@@ -11,7 +11,7 @@ import { catalogProductsData } from "./products-data";
 
 type Product = {
   id: string | number; name: string; en: string; category: string; price: string;
-  moq: number; stock: string; description: string; image: string; categoryId?: string; keywords?: string; marketPrice?: string; priceNote?: string; location?: string;
+  moq: number; stock: string; description: string; image: string; categoryId?: string; keywords?: string; marketPrice?: string; priceNote?: string; location?: string; features?: string[]; audience?: string;
 };
 type SessionUser = { id: string; email: string; name: string; role: "BUYER" | "SUPPLIER" | "ADMIN"; status: string };
 type ApiCategory = { id: string; name: string; nameBn?: string; slug: string };
@@ -233,9 +233,35 @@ export default function HomePage() {
         <button className="back-link" onClick={()=>setPage("products")}>← {bn?"পণ্য তালিকায় ফিরুন":"Back to products"}</button>
         <div className="detail-layout">
           <div className="detail-image"><img src={selected.image} alt={selected.en}/><span className="image-label"><BadgeCheck size={15}/> {bn?"পাইকারি পণ্য":"Wholesale listing"}</span></div>
-          <div className="detail-info"><span className="section-kicker">{selected.category}</span><h1>{bn?selected.name:selected.en}</h1><p>{selected.description}</p><div className="price-range">{bn?"পাইকারি price: ":"Paikari price: "}{selected.price}<small> / {bn?"প্রতি পিস":"piece"} — {selected.priceNote || "Demo price, real price by quotation"}</small></div>{selected.marketPrice && <p className="market-price">{bn?"Market price: ":"Market price: "}<b>{selected.marketPrice}</b></p>}{selected.location && <p className="best-location">{bn?"Best jaga (valo price): ":"Best place (good price): "}<b>{selected.location}</b></p>}<div className="detail-facts"><div><small>MOQ</small><b>{selected.moq} pcs</b></div><div><small>{bn?"স্টক অবস্থা":"Stock status"}</small><b>{bn?selected.stock:"Sample availability"}</b></div><div><small>{bn?"সরবরাহকারী":"Supplier"}</small><b>{bn?"পরিচয় গোপন":"Identity private"}</b></div></div>
-            <div className="quote-form"><h3>{bn?"কোটেশন রিকোয়েস্ট পাঠান":"Request a quotation"}</h3><label>{bn?"পরিমাণ (পিস)":"Quantity (pcs)"}</label><input type="number" min={selected.moq} value={quantity} onChange={e=>setQuantity(e.target.value)}/>{Number(quantity)<selected.moq&&<small className="validation">{bn?`সর্বনিম্ন অর্ডার ${selected.moq} পিস`:`Minimum order is ${selected.moq} pcs`}</small>}<label>{bn?"ডেলিভারি লোকেশন":"Delivery location"}</label><input value={location} onChange={e=>setLocation(e.target.value)}/><button className="primary-button full" disabled={!quantity||Number(quantity)<selected.moq} onClick={requestQuote}>{bn?"কোটেশন রিকোয়েস্ট করুন":"Request quotation"} <Send size={16}/></button>{toast&&<div className="success-message"><Check size={17}/>{toast}</div>}<small className="form-note">{bn?"চূড়ান্ত দাম, স্টক ও ডেলিভারি অ্যাডমিন নিশ্চিত করবেন।":"Final price, stock and delivery are subject to admin confirmation."}</small></div>
+          <div className="detail-info">
+            <span className="section-kicker">{selected.category} · SupplySetu Wholesale</span>
+            <h1>{bn?selected.name:selected.en}</h1>
+            <p className="detail-en">{selected.en} — {bn?"বাংলাদেশে পাইকারি দামে কিনুন, middleman ছাড়া":"Wholesale in Bangladesh, no middleman"}</p>
+            <div className="price-box">
+              <div className="price-range">{bn?"পাইকারি price: ":"Paikari price: "}{selected.price}<small> / {bn?"প্রতি পিস":"piece"}</small></div>
+              {selected.marketPrice && <p className="market-price">Market price: <b>{selected.marketPrice}</b></p>}
+              <small className="price-note">{selected.priceNote || "Demo price — real price by quotation"}</small>
+            </div>
+            <h3 className="feature-title">{bn?"এই পণ্যে যা পাবেন":"About this product"}</h3>
+            <ul className="feature-list">{(selected.features||[]).map(f=><li key={f}><Check size={15}/>{f}</li>)}</ul>
+            <div className="spec-table">
+              <div><span>{bn?"পণ্যের নাম":"Product"}</span><b>{selected.en}</b></div>
+              <div><span>{bn?"ক্যাটাগরি":"Category"}</span><b>{selected.category}</b></div>
+              <div><span>MOQ</span><b>{selected.moq} pcs</b></div>
+              <div><span>{bn?"কার জন্য":"Best for"}</span><b>{selected.audience || (bn?"Online seller":"Online sellers")}</b></div>
+              {selected.location && <div><span>{bn?"Best জায়গা (ভালো price)":"Best place (good price)"}</span><b>{selected.location}</b></div>}
+              <div><span>{bn?"স্টক অবস্থা":"Stock status"}</span><b>{selected.stock}</b></div>
+              <div><span>{bn?"সরবরাহকারী":"Supplier"}</span><b>{bn?"পরিচয় গোপন — quotation-এ confirm":"Identity private — confirmed by quotation"}</b></div>
+            </div>
+            <p className="detail-desc">{selected.description}</p>
           </div>
+          <aside className="buy-box">
+            <div className="buy-price">{selected.price}<small> / {bn?"পিস":"pc"}</small></div>
+            {selected.marketPrice && <p className="market-price">Market price: <b>{selected.marketPrice}</b></p>}
+            <p className="buy-moq">MOQ: <b>{selected.moq} pcs</b></p>
+            {selected.location && <p className="best-location">{bn?"Best জায়গা: ":"Best place: "}<b>{selected.location}</b></p>}
+            <div className="quote-form"><h3>{bn?"কোটেশন রিকোয়েস্ট পাঠান":"Request a quotation"}</h3><label>{bn?"পরিমাণ (পিস)":"Quantity (pcs)"}</label><input type="number" min={selected.moq} value={quantity} onChange={e=>setQuantity(e.target.value)}/>{Number(quantity)<selected.moq&&<small className="validation">{bn?`সর্বনিম্ন অর্ডার ${selected.moq} পিস`:`Minimum order is ${selected.moq} pcs`}</small>}<label>{bn?"ডেলিভারি লোকেশন":"Delivery location"}</label><input value={location} onChange={e=>setLocation(e.target.value)}/><button className="primary-button full" disabled={!quantity||Number(quantity)<selected.moq} onClick={requestQuote}>{bn?"কোটেশন রিকোয়েস্ট করুন":"Request quotation"} <Send size={16}/></button>{toast&&<div className="success-message"><Check size={17}/>{toast}</div>}<small className="form-note">{bn?"চূড়ান্ত দাম, স্টক ও ডেলিভারি অ্যাডমিন নিশ্চিত করবেন।":"Final price, stock and delivery are subject to admin confirmation."}</small></div>
+          </aside>
         </div>
       </section>}
 
