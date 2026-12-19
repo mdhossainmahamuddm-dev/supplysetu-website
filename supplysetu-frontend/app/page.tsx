@@ -215,6 +215,45 @@ export default function HomePage() {
           <p className="seo-note">{bn ? "SupplySetu বাংলাদেশের B2B wholesale marketplace: manufacturer ও China-direct importer থেকে সরাসরি online seller-দের কাছে পাইকারি পণ্য, মাঝে middleman নেই। Paikari bazar-এর gadget, home & kitchen এবং beauty tools পণ্যের জন্য quotation request করুন।" : "SupplySetu is a B2B wholesale marketplace in Bangladesh connecting manufacturers and China-direct importers with online sellers — no middleman. Request a quotation for paikari gadget, home & kitchen and beauty tools products."}</p>
         </section>
 
+        <section className="section">
+          <div className="section-heading"><div><span className="section-kicker">WINTER DEAL BANGLADESH</span><h2>{bn ? "শীতের পণ্য — এখনই sell হবে" : "Winter essentials — selling now"}</h2><p>{bn ? "Room heater, hot water bag, lint remover সহ শীতের ১০টি পণ্য, পাইকারি price ও market price সহ" : "10 winter products with paikari and market prices"}</p></div><button className="text-button" onClick={() => setPage("products")}>{bn ? "সব পণ্য" : "All products"} <ArrowRight size={16}/></button></div>
+          <ProductGrid items={catalogProducts.filter(p=>Number(p.id)>=31)} bn={bn} onOpen={openProduct}/>
+        </section>
+
+        <section className="section">
+          <div className="section-heading"><div><span className="section-kicker">BUDGET WHOLESALE</span><h2>{bn ? "কম পুঁজিতে শুরু — ৳৫০০-এর নিচে পাইকারি পণ্য" : "Start small — wholesale under ৳500"}</h2><p>{bn ? "ছোট seller-দের জন্য কম দামের পণ্য, MOQ কম, risk কম" : "Low-price products for small sellers"}</p></div></div>
+          <ProductGrid items={catalogProducts.filter(p=>[1,7,8,10,17,18,19,20,27,29,32,33,36,38,39].includes(Number(p.id)))} bn={bn} onOpen={openProduct}/>
+        </section>
+
+        <section className="section">
+          <div className="section-heading"><div><span className="section-kicker">TRUSTED SUPPLIERS</span><h2>{bn ? "কারা SupplySetu-তে sell করবে" : "Who sells on SupplySetu"}</h2><p>{bn ? "Middleman ছাড়া সরাসরি source থেকে কিনুন" : "Buy direct from the source, no middleman"}</p></div><button className="text-button" onClick={() => setPage("supplier")}>{bn ? "Free supplier profile খুলুন" : "Open free supplier profile"} <ArrowRight size={16}/></button></div>
+          <div className="supplier-type-grid">
+            {[
+              {t:bn?"Manufacturer":"Manufacturer",d:bn?"নিজে product বানায়, factory price-এ sell করে":"Makes the product, sells at factory price"},
+              {t:bn?"China Direct Importer":"China Direct Importer",d:bn?"China থেকে সরাসরি আনে, মাঝে agent নেই":"Imports direct from China, no agent in between"},
+              {t:bn?"পাইকারি দোকান / Lot Seller":"Wholesale Shop / Lot Seller",d:bn?"Chawkbazar, Gulistan, Motaleb Plaza-র ready stock":"Ready stock from Chawkbazar, Gulistan, Motaleb Plaza"}
+            ].map(x=><div className="supplier-type" key={x.t}><span className="category-icon mint"><Store size={22}/></span><b>{x.t}</b><p>{x.d}</p><small>{bn?"Admin review-এর পর profile live হবে, contact তথ্য গোপন থাকবে":"Profile goes live after admin review, contact stays private"}</small></div>)}
+          </div>
+        </section>
+
+        <section className="requirement-section">
+          <div><span className="section-kicker">BUYER REQUIREMENT</span><h2>{bn ? "যে পণ্য খুঁজছেন, পাচ্ছেন না?" : "Can't find the product you need?"}</h2><p>{bn ? "Buyer requirement পাঠান — কোন পণ্য, কত পিস, কোন এলাকায় ডেলিভারি। Admin যাচাই করে supplier-এর কাছ থেকে quotation এনে দেবে।" : "Post a buyer requirement — product, quantity and delivery area. Admin brings you a supplier quotation."}</p></div>
+          <button className="primary-button" onClick={() => setPage("account")}>{bn ? "Requirement পাঠান" : "Post requirement"} <ArrowRight size={16}/></button>
+        </section>
+
+        <section className="section">
+          <div className="section-heading"><div><span className="section-kicker">FAQ</span><h2>{bn ? "সাধারণ প্রশ্ন" : "Frequently asked questions"}</h2></div></div>
+          <div className="faq-list">
+            {[
+              {q:bn?"পাইকারি price কি final?":"Is the paikari price final?",a:bn?"না। Website-এর price estimate/demo range, আসল final price supplier quotation-এ confirm হবে।":"No. Website prices are estimate ranges; final price is confirmed by supplier quotation."},
+              {q:bn?"MOQ মানে কী?":"What is MOQ?",a:bn?"Minimum Order Quantity — সর্বনিম্ন যত পিস কিনতে হবে। প্রতিটি পণ্যের পাশে MOQ দেওয়া আছে।":"Minimum Order Quantity — shown with every product."},
+              {q:bn?"Supplier-এর phone number কেন দেখা যায় না?":"Why is supplier contact hidden?",a:bn?"Supplier-এর পরিচয় ও contact গোপন থাকে। Quotation admin-এর মাধ্যমে আসে, যাতে দাম ও stock যাচাই করা থাকে।":"Supplier identity stays private; quotations come through admin after price and stock checks."},
+              {q:bn?"কীভাবে কিনব?":"How do I buy?",a:bn?"পণ্যে click করে পরিমাণ ও ডেলিভারি এলাকা দিয়ে quotation request পাঠান। Admin দাম confirm করে জানাবে।":"Open a product, enter quantity and delivery area, and request a quotation."},
+              {q:bn?"Supplier হিসেবে কীভাবে যোগ দেব?":"How do I join as a supplier?",a:bn?"Free supplier profile খুলে পণ্য জমা দিন। Admin approval-এর পর পণ্য catalog-এ দেখা যাবে।":"Open a free supplier profile and submit products for admin approval."}
+            ].map(x=><details className="faq-item" key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>)}
+          </div>
+        </section>
+
         <section className="why-section">
           <div><span className="section-kicker">WHY SUPPLYSETU</span><h2>{bn ? "পাইকারি সোর্সিং হোক আরও সহজ" : "Wholesale sourcing, made simpler"}</h2><p>{bn ? "ক্রেতা ও সরবরাহকারীর মাঝে একটি সংগঠিত, স্বচ্ছ এবং সহজ যোগাযোগের অভিজ্ঞতা।" : "A more organized, transparent and simple sourcing experience for buyers and suppliers."}</p></div>
           <div className="benefit-grid"><Benefit icon={<ShieldCheck/>} title={bn?"গোপনীয়তা সুরক্ষা":"Privacy by design"} text={bn?"ক্রেতার কাছে সরবরাহকারীর ব্যক্তিগত তথ্য প্রকাশ করা হয় না।":"Supplier identity and contact details are kept private from buyers."}/><Benefit icon={<ClipboardList/>} title={bn?"কেন্দ্রীয় কোটেশন":"Centralized quotations"} text={bn?"অ্যাডমিন যাচাই করে ক্রেতাকে কোটেশন পাঠান।":"Admin reviews offers and coordinates quotations."}/><Benefit icon={<BadgeCheck/>} title={bn?"অনুমোদিত পণ্য":"Reviewed listings"} text={bn?"পণ্য ও অফার প্রকাশের আগে অ্যাডমিন রিভিউ।":"Listings and offers go through admin review."}/></div>
