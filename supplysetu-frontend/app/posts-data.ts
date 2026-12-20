@@ -12,7 +12,7 @@ export type Post = {
   source?: { label: string; url: string };
 };
 
-// Protidin notun post ekhane add hobe (Blogs + News). Newest first.
+// Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
     id: "blog-2026-12-20-hoodie-sweatshirt-paiki",
