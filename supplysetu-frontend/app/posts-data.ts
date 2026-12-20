@@ -8,6 +8,7 @@ export type Post = {
   excerpt: string;
   body: string[];
   keywords: string;
+  image: string;
   source?: { label: string; url: string };
 };
 
@@ -15,6 +16,7 @@ export type Post = {
 export const postsData: Post[] = [
   {
     id: "blog-2026-12-20-hoodie-sweatshirt-paiki",
+    image: "/posts/blog-hoodie.svg",
     type: "blog",
     title: "শীতে হুডি ও সোয়েটশার্ট পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
     titleEn: "Hoodie and sweatshirt wholesale buying guide for online sellers in Bangladesh",
@@ -34,6 +36,7 @@ export const postsData: Post[] = [
   },
   {
     id: "news-2026-12-20-shopup-export",
+    image: "/posts/news-shopup.svg",
     type: "news",
     title: "B2B প্ল্যাটফর্ম ShopUp-এর রপ্তানি আয় ১০ মাসে ৪.৬ মিলিয়ন ডলার",
     titleEn: "B2B platform ShopUp earns $4.6 million from exports in 10 months",
@@ -55,6 +58,7 @@ export const postsData: Post[] = [
   },
   {
     id: "blog-2026-12-19-paiki-product-online-seller",
+    image: "/posts/blog-paiki-guide.svg",
     type: "blog",
     title: "অনলাইন সেলারদের জন্য পাইকারি পণ্য কেনার সহজ গাইড — middleman ছাড়া",
     titleEn: "Wholesale product buying guide for online sellers in Bangladesh",
@@ -74,6 +78,7 @@ export const postsData: Post[] = [
   },
   {
     id: "news-2026-12-19-winter-product-demand",
+    image: "/posts/news-winter.svg",
     type: "news",
     title: "শীত বাড়তেই রুম হিটার ও গরম পানির ব্যাগের চাহিদা বেড়েছে",
     titleEn: "Winter product demand rises in Bangladesh — room heater, hot water bag",

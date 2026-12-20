@@ -261,7 +261,7 @@ export default function HomePage() {
 
         <section className="section">
           <div className="section-heading"><div><span className="section-kicker">BLOGS & NEWS</span><h2>{bn ? "প্রতিদিনের Blog ও News" : "Daily Blogs & News"}</h2><p>{bn ? "Online seller-দের জন্য পাইকারি পণ্যের গাইড আর বাজারের খবর, প্রতিদিন update" : "Daily wholesale guides and market news for online sellers"}</p></div></div>
-          <div className="post-grid">{postsData.slice(0,2).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}><span className="post-type">{post.type==="blog"?"Blog":"News"} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পড়ুন":"Read"} <ArrowRight size={14}/></span></button>)}</div>
+          <div className="post-grid">{postsData.slice(0,2).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}>{post.image && <img className="post-card-image" src={post.image} alt={post.titleEn} loading="lazy"/>}<span className="post-type">{post.type==="blog"?"Blog":"News"} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পড়ুন":"Read"} <ArrowRight size={14}/></span></button>)}</div>
         </section>
 
         <section className="why-section">
@@ -316,7 +316,7 @@ export default function HomePage() {
 
       {(page === "blogs" || page === "news") && <section className="page-content">
         <div className="page-title"><span className="section-kicker">{page==="blogs"?"SUPPLYSETU BLOGS":"SUPPLYSETU NEWS"}</span><h1>{page==="blogs"?(bn?"Blogs — পাইকারি পণ্যের গাইড":"Blogs — wholesale guides"):(bn?"News — বাজারের খবর":"News — market updates")}</h1><p>{bn?"প্রতিদিন নতুন post update হয়।":"New posts are updated daily."}</p></div>
-        <div className="post-grid">{postsData.filter(post=>post.type===(page==="blogs"?"blog":"news")).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}><span className="post-type">{post.category} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পুরোটা পড়ুন":"Read full post"} <ArrowRight size={14}/></span></button>)}</div>
+        <div className="post-grid">{postsData.filter(post=>post.type===(page==="blogs"?"blog":"news")).map(post=><button className="post-card" key={post.id} onClick={()=>{setSelectedPost(post);setPage(post.type==="blog"?"blog-detail":"news-detail");}}>{post.image && <img className="post-card-image" src={post.image} alt={post.titleEn} loading="lazy"/>}<span className="post-type">{post.category} · {post.date}</span><b>{post.title}</b><p>{post.excerpt}</p><span className="product-link">{bn?"পুরোটা পড়ুন":"Read full post"} <ArrowRight size={14}/></span></button>)}</div>
       </section>}
 
       {(page === "blog-detail" || page === "news-detail") && <section className="page-content">
@@ -325,6 +325,7 @@ export default function HomePage() {
           <span className="section-kicker">{selectedPost.type==="blog"?"BLOG":"NEWS"} · {selectedPost.category} · {selectedPost.date}</span>
           <h1>{selectedPost.title}</h1>
           <p className="post-subtitle">{selectedPost.titleEn}</p>
+          {selectedPost.image && <img className="post-hero-image" src={selectedPost.image} alt={selectedPost.titleEn}/>}
           {selectedPost.body.map((para,i)=><p key={i}>{para}</p>)}
           {selectedPost.source && <p className="post-source">{bn?"তথ্যসূত্র: ":"Source: "}<a href={selectedPost.source.url} target="_blank" rel="noopener noreferrer">{selectedPost.source.label}</a></p>}
           <p className="post-keywords">{selectedPost.keywords}</p>
