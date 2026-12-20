@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (43 products, updated 19 Dec 2026).
+// SupplySetu wholesale catalog (53 products, updated 20 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -653,5 +653,216 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Full Face Cover Winter Mask Polar Fleece 3-in-1 (ফুল ফেস কভার শীতের মাস্ক) — Bangladesh online seller-der jonno wholesale product. Paikari target ≤৳200, market price ৳349–390. MOQ quotation-e confirm hbe. Estimate — quotation-e final.",
   "image": "/products/product-43.svg",
   "keywords": "Full Face Cover Winter Mask Polar Fleece 3-in-1 ফুল ফেস কভার শীতের মাস্ক winter mask wholesale Bangladesh paikari পাইকারি winter fashion wholesale শীতের পোশাক balaclava mask paikari MOQ supplier Bangladesh online seller product sourcing"
+}
+,
+{
+  "id": 44,
+  "name": "হিটিং নেকব্যান্ড",
+  "en": "Rechargeable Heating Neckband",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳950–1,050",
+  "marketPrice": "৳1,350–1,450",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motaleb Plaza, Hatirpool, Dhaka (ready stock) / China importer bulk",
+  "features": [
+    "6000mAh rechargeable, golay pore haat free thake",
+    "Temperature level model onujayi",
+    "Shit-e ghar gorom rakhar personal device"
+  ],
+  "audience": "Gadget/winter product online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Heating Neckband (হিটিং নেকব্যান্ড) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳950–1,050, market price ৳1,350–1,450. MOQ 20 pcs. Best jaga: Motaleb Plaza, Hatirpool, Dhaka (ready stock) / China importer bulk. Estimate — quotation-e final.",
+  "image": "/products/product-44.svg",
+  "keywords": "Rechargeable Heating Neckband হিটিং নেকব্যান্ড wholesale Bangladesh paikari পাইকারি Rechargeable Heating Neckband paikari price পাইকারি হিটিং নেকব্যান্ড হিটিং নেকব্যান্ড পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motaleb Plaza, Hatirpool, Dhaka (ready stock) / China importer bulk"
+},
+{
+  "id": 45,
+  "name": "মিনি ভ্যাকুয়াম ক্লিনার",
+  "en": "Cordless Mini Vacuum Cleaner 3-in-1",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳380–450",
+  "marketPrice": "৳590–750",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Gulistan Sundarban Square, Dhaka (lot seller) — dam market-er niche confirm kre tobei",
+  "features": [
+    "USB rechargeable cordless design",
+    "Suction + blower + narrow nozzle",
+    "Car, sofa, keyboard porishkarer jonno"
+  ],
+  "audience": "Gadget/home product online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Cordless Mini Vacuum Cleaner 3-in-1 (মিনি ভ্যাকুয়াম ক্লিনার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳380–450, market price ৳590–750. MOQ 20 pcs. Best jaga: Gulistan Sundarban Square, Dhaka (lot seller) — dam market-er niche confirm kre tobei. Estimate — quotation-e final.",
+  "image": "/products/product-45.svg",
+  "keywords": "Cordless Mini Vacuum Cleaner 3-in-1 মিনি ভ্যাকুয়াম ক্লিনার wholesale Bangladesh paikari পাইকারি Cordless Mini Vacuum Cleaner 3-in-1 paikari price পাইকারি মিনি ভ্যাকুয়াম ক্লিনার মিনি ভ্যাকুয়াম ক্লিনার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Gulistan Sundarban Square, Dhaka (lot seller) — dam market-er niche confirm kre tobei"
+},
+{
+  "id": 46,
+  "name": "পকেট ওয়াইফাই রাউটার",
+  "en": "4G Pocket WiFi Router",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,400–1,550",
+  "marketPrice": "৳1,950–2,250",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motaleb Plaza / Eastern Plaza, Hatirpool, Dhaka (gadget importer)",
+  "features": [
+    "4G SIM diye portable WiFi",
+    "Travel, remote work ar load-shedding-e chole",
+    "Pocket size, bohon sohoj"
+  ],
+  "audience": "Gadget online seller, mobile accessories dokan",
+  "moq": 10,
+  "stock": "Quotation-e confirm hbe",
+  "description": "4G Pocket WiFi Router (পকেট ওয়াইফাই রাউটার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,400–1,550, market price ৳1,950–2,250. MOQ 10 pcs. Best jaga: Motaleb Plaza / Eastern Plaza, Hatirpool, Dhaka (gadget importer). Estimate — quotation-e final.",
+  "image": "/products/product-46.svg",
+  "keywords": "4G Pocket WiFi Router পকেট ওয়াইফাই রাউটার wholesale Bangladesh paikari পাইকারি 4G Pocket WiFi Router paikari price পাইকারি পকেট ওয়াইফাই রাউটার পকেট ওয়াইফাই রাউটার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motaleb Plaza / Eastern Plaza, Hatirpool, Dhaka (gadget importer)"
+},
+{
+  "id": 47,
+  "name": "নেক ম্যাসাজার",
+  "en": "Neck & Shoulder Massager (Hot Compress)",
+  "category": "Beauty Tools",
+  "price": "৳480–560",
+  "marketPrice": "৳990–1,290",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "China direct importer / Chawkbazar, Dhaka (instant)",
+  "features": [
+    "Hot compress shoho neck-shoulder massager",
+    "Shit-e ghar-kadh stiffness-e aram",
+    "Halka, courier-e pathano sohoj"
+  ],
+  "audience": "Beauty/personal-care online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Neck & Shoulder Massager (Hot Compress) (নেক ম্যাসাজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳480–560, market price ৳990–1,290. MOQ 20 pcs. Best jaga: China direct importer / Chawkbazar, Dhaka (instant). Estimate — quotation-e final.",
+  "image": "/products/product-47.svg",
+  "keywords": "Neck & Shoulder Massager (Hot Compress) নেক ম্যাসাজার wholesale Bangladesh paikari পাইকারি Neck & Shoulder Massager (Hot Compress) paikari price পাইকারি নেক ম্যাসাজার নেক ম্যাসাজার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer / Chawkbazar, Dhaka (instant)"
+},
+{
+  "id": 48,
+  "name": "গার্মেন্ট স্টিমার",
+  "en": "Handheld Garment Steamer",
+  "category": "Home & Kitchen",
+  "price": "৳620–700",
+  "marketPrice": "৳990–1,190",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Nawabpur Road / Chawkbazar, Dhaka (ready stock); 100+ China importer",
+  "features": [
+    "Plug-in steam, iron chara kapor soja",
+    "Sweater/blazer ar biye season-er kaporer jonno",
+    "Foldable model quotation-e confirm hbe"
+  ],
+  "audience": "Home product online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Handheld Garment Steamer (গার্মেন্ট স্টিমার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳620–700, market price ৳990–1,190. MOQ 12 pcs. Best jaga: Nawabpur Road / Chawkbazar, Dhaka (ready stock); 100+ China importer. Estimate — quotation-e final.",
+  "image": "/products/product-48.svg",
+  "keywords": "Handheld Garment Steamer গার্মেন্ট স্টিমার wholesale Bangladesh paikari পাইকারি Handheld Garment Steamer paikari price পাইকারি গার্মেন্ট স্টিমার গার্মেন্ট স্টিমার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nawabpur Road / Chawkbazar, Dhaka (ready stock); 100+ China importer"
+},
+{
+  "id": 49,
+  "name": "ইলেকট্রিক ডিম সিদ্ধ মেশিন",
+  "en": "Electric Egg Boiler Steamer",
+  "category": "Home & Kitchen",
+  "price": "৳330–390",
+  "marketPrice": "৳590–750",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "China direct importer / Chawkbazar, Dhaka (test quantity)",
+  "features": [
+    "Ekbare ekadhik dim siddho/steam hoy",
+    "Hostel/mess ar sokaler breakfast-er jonno",
+    "Choto size, kitchen-e jayga kom lage"
+  ],
+  "audience": "Home & kitchen online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Egg Boiler Steamer (ইলেকট্রিক ডিম সিদ্ধ মেশিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳330–390, market price ৳590–750. MOQ 30 pcs. Best jaga: China direct importer / Chawkbazar, Dhaka (test quantity). Estimate — quotation-e final.",
+  "image": "/products/product-49.svg",
+  "keywords": "Electric Egg Boiler Steamer ইলেকট্রিক ডিম সিদ্ধ মেশিন wholesale Bangladesh paikari পাইকারি Electric Egg Boiler Steamer paikari price পাইকারি ইলেকট্রিক ডিম সিদ্ধ মেশিন ইলেকট্রিক ডিম সিদ্ধ মেশিন পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer / Chawkbazar, Dhaka (test quantity)"
+},
+{
+  "id": 50,
+  "name": "ভ্যাকুয়াম ফ্লাস্ক ১ লিটার",
+  "en": "Vacuum Flask 1 Litre",
+  "category": "Home & Kitchen",
+  "price": "৳320–380",
+  "marketPrice": "৳460–675",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "BD manufacturer/dealer (RFL/Kiam/Sharif type) — local-e sosta ar fast",
+  "features": [
+    "1 litre insulated vacuum flask",
+    "Cha/gorom pani dirgho somoy gorom thake",
+    "Shit-e office/yatraay dorkari"
+  ],
+  "audience": "Home & kitchen online seller",
+  "moq": 24,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Vacuum Flask 1 Litre (ভ্যাকুয়াম ফ্লাস্ক ১ লিটার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳320–380, market price ৳460–675. MOQ 24 pcs. Best jaga: BD manufacturer/dealer (RFL/Kiam/Sharif type) — local-e sosta ar fast. Estimate — quotation-e final.",
+  "image": "/products/product-50.svg",
+  "keywords": "Vacuum Flask 1 Litre ভ্যাকুয়াম ফ্লাস্ক ১ লিটার wholesale Bangladesh paikari পাইকারি Vacuum Flask 1 Litre paikari price পাইকারি ভ্যাকুয়াম ফ্লাস্ক ১ লিটার ভ্যাকুয়াম ফ্লাস্ক ১ লিটার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BD manufacturer/dealer (RFL/Kiam/Sharif type) — local-e sosta ar fast"
+},
+{
+  "id": 51,
+  "name": "পোর্টেবল মেশ নেবুলাইজার",
+  "en": "Portable Mesh Nebulizer",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳550–650",
+  "marketPrice": "৳850–1,200",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Mitford/Chawkbazar surgical market importer, Dhaka — quality check must",
+  "features": [
+    "USB rechargeable silent mesh nebulizer",
+    "Adult + child mask model onujayi",
+    "Doctor-er poramorshe use krte hbe"
+  ],
+  "audience": "Health tool online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Portable Mesh Nebulizer (পোর্টেবল মেশ নেবুলাইজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳550–650, market price ৳850–1,200. MOQ 12 pcs. Best jaga: Mitford/Chawkbazar surgical market importer, Dhaka — quality check must. Estimate — quotation-e final.",
+  "image": "/products/product-51.svg",
+  "keywords": "Portable Mesh Nebulizer পোর্টেবল মেশ নেবুলাইজার wholesale Bangladesh paikari পাইকারি Portable Mesh Nebulizer paikari price পাইকারি পোর্টেবল মেশ নেবুলাইজার পোর্টেবল মেশ নেবুলাইজার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford/Chawkbazar surgical market importer, Dhaka — quality check must"
+},
+{
+  "id": 52,
+  "name": "ইলেকট্রিক টুথব্রাশ",
+  "en": "Sonic Electric Toothbrush",
+  "category": "Beauty Tools",
+  "price": "৳560–640",
+  "marketPrice": "৳1,110–1,540",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "China direct importer — brush-head refill shoho anle repeat sell",
+  "features": [
+    "Sonic vibration electric toothbrush",
+    "USB rechargeable model",
+    "Refill head shoho nile repeat sell hbe"
+  ],
+  "audience": "Beauty/personal-care online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Sonic Electric Toothbrush (ইলেকট্রিক টুথব্রাশ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳560–640, market price ৳1,110–1,540. MOQ 30 pcs. Best jaga: China direct importer — brush-head refill shoho anle repeat sell. Estimate — quotation-e final.",
+  "image": "/products/product-52.svg",
+  "keywords": "Sonic Electric Toothbrush ইলেকট্রিক টুথব্রাশ wholesale Bangladesh paikari পাইকারি Sonic Electric Toothbrush paikari price পাইকারি ইলেকট্রিক টুথব্রাশ ইলেকট্রিক টুথব্রাশ পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer — brush-head refill shoho anle repeat sell"
+},
+{
+  "id": 53,
+  "name": "অটোমেটিক হেয়ার কার্লার",
+  "en": "Automatic Hair Curler",
+  "category": "Beauty Tools",
+  "price": "৳1,350–1,500",
+  "marketPrice": "৳2,300–3,100",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar, Dhaka beauty importer (ready stock) / China bulk",
+  "features": [
+    "Auto curler, ghore parlour-style curl",
+    "Temperature control model onujayi",
+    "Biye/party season-e demand beshi"
+  ],
+  "audience": "Beauty product online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Automatic Hair Curler (অটোমেটিক হেয়ার কার্লার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,500, market price ৳2,300–3,100. MOQ 12 pcs. Best jaga: Chawkbazar, Dhaka beauty importer (ready stock) / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-53.svg",
+  "keywords": "Automatic Hair Curler অটোমেটিক হেয়ার কার্লার wholesale Bangladesh paikari পাইকারি Automatic Hair Curler paikari price পাইকারি অটোমেটিক হেয়ার কার্লার অটোমেটিক হেয়ার কার্লার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar, Dhaka beauty importer (ready stock) / China bulk"
 }
 ];

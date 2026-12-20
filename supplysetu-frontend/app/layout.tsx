@@ -5,7 +5,7 @@ import { catalogProductsData } from "./products-data";
 const SITE_URL = "https://supplysetu.pages.dev";
 const TITLE = "SupplySetu | পাইকারি পণ্য Wholesale Product Bangladesh — Gadget, Kitchen, Beauty Tools & Winter Fashion";
 const DESCRIPTION =
-  "SupplySetu বাংলাদেশের B2B wholesale marketplace: paikari bazar থেকে gadget wholesale, kitchen product wholesale ও beauty tools ও winter fashion wholesale পণ্য সরাসরি manufacturer ও China-direct importer-এর কাছ থেকে online seller-দের জন্য। MOQ ও demo price সহ ৪৩টি পণ্য, quotation-এ আসল দাম। Wholesale products in Bangladesh with no middleman.";
+  "SupplySetu বাংলাদেশের B2B wholesale marketplace: paikari bazar থেকে gadget wholesale, kitchen product wholesale ও beauty tools ও winter fashion wholesale পণ্য সরাসরি manufacturer ও China-direct importer-এর কাছ থেকে online seller-দের জন্য। MOQ ও demo price সহ ৫৩টি পণ্য, quotation-এ আসল দাম। Wholesale products in Bangladesh with no middleman.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
