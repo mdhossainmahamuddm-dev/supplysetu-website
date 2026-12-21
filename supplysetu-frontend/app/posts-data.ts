@@ -15,6 +15,48 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    id: "blog-2026-12-21-lint-remover-paiki",
+    image: "/posts/blog-lint-remover.svg",
+    type: "blog",
+    title: "শীতে লিন্ট রিমুভার পাইকারি কিনবেন কেন — অনলাইন সেলারদের গাইড",
+    titleEn: "Lint remover wholesale buying guide for online sellers in Bangladesh",
+    date: "2026-12-21",
+    category: "Seller Guide",
+    excerpt:
+      "শীতে সোয়েটার-শালে রোঁয়া ওঠার সমস্যাই লিন্ট রিমুভারকে ডিসেম্বর–জানুয়ারির বিক্রির পণ্য বানায়। পাইকারি লিন্ট রিমুভার (lint remover wholesale Bangladesh) কেনার আগে ব্লেড, রিচার্জেবল কিনা আর ছোট ব্যাচ — এই ৩টা দেখুন।",
+    body: [
+      "শীত এলেই সোয়েটার, শাল আর ব্লেজার বের হয় — আর সঙ্গে আসে কাপড়ে রোঁয়া ওঠার সমস্যা। এই ছোট সমস্যাটাই লিন্ট রিমুভারকে ডিসেম্বর–জানুয়ারিতে অনলাইনে বিক্রির মতো পণ্য বানায়। আগে-পরের (before-after) ছোট ভিডিওতেই ক্রেতা বুঝে যায় পণ্যটা কী কাজ করে, তাই বিজ্ঞাপনে বোঝানোর খরচ কম।",
+      "১. ব্লেড আর সুরক্ষা জাল (protector net): সস্তা মডেলে পাতলা কাপড় কেটে গেলে রিটার্ন আর বাজে রিভিউ দুটোই বাড়ে। স্টেইনলেস ব্লেড ও সুরক্ষা জাল আছে এমন মডেল নিন, আর পণ্যের পেজে লিখুন কোন কাপড়ে ব্যবহার করা যাবে না।",
+      "২. রিচার্জেবল কিনা: ব্যাটারি-চালিত সস্তা মডেলের চেয়ে USB রিচার্জেবল মডেলে অভিযোগ কম আসে। কোটেশন নেওয়ার সময় ব্যাটারি ব্যাকআপ, চার্জিং পোর্ট আর অতিরিক্ত ব্লেড আছে কিনা লিখে নিন।",
+      "৩. ছোট ব্যাচে টেস্ট, সিজন শেষের আগেই শেষ: শীতের সিজন ছোট। বড় স্টক না নিয়ে ছোট ব্যাচে ১–২টা মডেল টেস্ট করুন, যেটা চলবে সেটাই আবার নিন। ফেব্রুয়ারির আগেই স্টক শেষ করার পরিকল্পনা রাখুন।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে লিন্ট রিমুভারসহ শীতের পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।",
+    ],
+    keywords:
+      "পাইকারি লিন্ট রিমুভার, lint remover wholesale Bangladesh, ফ্যাব্রিক শেভার পাইকারি, wholesale Bangladesh, শীতের পণ্য পাইকারি",
+  },
+  {
+    id: "news-2026-12-21-square-shc100",
+    image: "/posts/news-square-shc100.svg",
+    type: "news",
+    title: "ওষুধের দোকানের জন্য ডিজিটাল অর্ডার অ্যাপ আনল Square Pharmaceuticals",
+    titleEn: "Square Pharmaceuticals launches SHC100 digital ordering app for chemist shops",
+    date: "2026-12-21",
+    category: "Market Update",
+    excerpt:
+      "Square Pharmaceuticals কেমিস্ট শপগুলোর জন্য SHC100 ডিজিটাল অর্ডারিং অ্যাপ চালু করেছে, জানিয়েছে The Daily Star।",
+    body: [
+      "বাংলাদেশের শীর্ষ ওষুধ কোম্পানি Square Pharmaceuticals PLC দেশের কেমিস্ট শপগুলোর জন্য SHC100 নামে একটি ডিজিটাল অর্ডারিং অ্যাপ চালু করেছে, জানিয়েছে The Daily Star। এখন ওষুধের দোকানগুলো মোবাইল বা কম্পিউটার থেকে সরাসরি পণ্যের অর্ডার দিতে পারবে।",
+      "কোম্পানির লক্ষ্য রিয়েল-টাইমে অর্ডার প্রক্রিয়া ডিজিটাল করা এবং দূরের এলাকার ছোট দোকানগুলোকেও (pocket outlets) সরবরাহ নেটওয়ার্কে আনা। ভবিষ্যতে এই প্ল্যাটফর্মে হোম ডেলিভারি যোগ করার কথাও ভাবছে কোম্পানিটি, কর্মীদের জন্য পাইলট ইতিমধ্যে চলছে।",
+      "অনলাইন সেলারদের জন্য শিক্ষা: বড় কোম্পানিগুলোও এখন B2B অর্ডার অনলাইনে নিচ্ছে। পাইকারি কেনাকাটা ধীরে ধীরে ফোন/দোকান-নির্ভর থেকে অ্যাপ ও প্ল্যাটফর্ম-নির্ভর হচ্ছে — যারা আগে ডিজিটাল অর্ডারে অভ্যস্ত হবে, তারাই ভালো দাম ও দ্রুত সরবরাহ পাবে।",
+    ],
+    keywords:
+      "Square Pharmaceuticals, SHC100, B2B Bangladesh, digital ordering, wholesale Bangladesh, B2B news",
+    source: {
+      label: "The Daily Star (১৩ ডিসেম্বর ২০২৬)",
+      url: "https://www.thedailystar.net/business/news/square-pharmaceuticals-launches-digital-ordering-platform-chemist-shops-4359851",
+    },
+  },
+  {
     id: "blog-2026-12-20-hoodie-sweatshirt-paiki",
     image: "/posts/blog-hoodie.svg",
     type: "blog",
