@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (53 products, updated 20 Dec 2026).
+// SupplySetu wholesale catalog (63 products, updated 21 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -864,5 +864,216 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Automatic Hair Curler (অটোমেটিক হেয়ার কার্লার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,500, market price ৳2,300–3,100. MOQ 12 pcs. Best jaga: Chawkbazar, Dhaka beauty importer (ready stock) / China bulk. Estimate — quotation-e final.",
   "image": "/products/product-53.svg",
   "keywords": "Automatic Hair Curler অটোমেটিক হেয়ার কার্লার wholesale Bangladesh paikari পাইকারি Automatic Hair Curler paikari price পাইকারি অটোমেটিক হেয়ার কার্লার অটোমেটিক হেয়ার কার্লার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar, Dhaka beauty importer (ready stock) / China bulk"
+}
+,
+{
+  "id": 54,
+  "name": "রিচার্জেবল টর্চ লাইট",
+  "en": "Rechargeable LED Flashlight",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳420–480",
+  "marketPrice": "৳750–920",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motaleb Plaza Hatirpool / Gulistan lot, Dhaka — bulk-e China importer",
+  "features": [
+    "USB/Type-C rechargeable, zoom/side light model valo",
+    "Shit-e sondha age, kuyasha rastay dorkar",
+    "Battery mAh clear likhte hbe"
+  ],
+  "audience": "Gadget online seller, gram/bike rider customer",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable LED Flashlight (রিচার্জেবল টর্চ লাইট) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳420–480, market price ৳750–920. MOQ 20 pcs. Best jaga: Motaleb Plaza Hatirpool / Gulistan lot, Dhaka — bulk-e China importer. Estimate — quotation-e final.",
+  "image": "/products/product-54.svg",
+  "keywords": "Rechargeable LED Flashlight রিচার্জেবল টর্চ লাইট wholesale Bangladesh paikari পাইকারি Rechargeable LED Flashlight paikari price পাইকারি রিচার্জেবল টর্চ লাইট রিচার্জেবল টর্চ লাইট পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motaleb Plaza Hatirpool / Gulistan lot, Dhaka — bulk-e China importer"
+},
+{
+  "id": 55,
+  "name": "মোশন সেন্সর লাইট",
+  "en": "Motion Sensor LED Strip Light",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳140–170",
+  "marketPrice": "৳350",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "China direct importer — instant lagle Nawabpur electrical, Dhaka",
+  "features": [
+    "Manush aslei auto jole, wiring lage nah",
+    "Rate bathroom/siri-te safe light",
+    "Rechargeable model"
+  ],
+  "audience": "Gadget/home online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Motion Sensor LED Strip Light (মোশন সেন্সর লাইট) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳140–170, market price ৳350. MOQ 50 pcs. Best jaga: China direct importer — instant lagle Nawabpur electrical, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-55.svg",
+  "keywords": "Motion Sensor LED Strip Light মোশন সেন্সর লাইট wholesale Bangladesh paikari পাইকারি Motion Sensor LED Strip Light paikari price পাইকারি মোশন সেন্সর লাইট মোশন সেন্সর লাইট পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer — instant lagle Nawabpur electrical, Dhaka"
+},
+{
+  "id": 56,
+  "name": "পা গরম করার ম্যাট",
+  "en": "USB Electric Foot Warmer Mat",
+  "category": "Home & Kitchen",
+  "price": "৳780–860",
+  "marketPrice": "৳1,250–1,950",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Mitford Road home-care importer, Dhaka / China bulk",
+  "features": [
+    "USB 5V low-voltage foot warmer mat",
+    "Desk-e boshe pa gorom rakhe, shit peak-e chole",
+    "Sudhu gorom rakha — osudh/betha sarano claim nah"
+  ],
+  "audience": "Office/student product online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "USB Electric Foot Warmer Mat (পা গরম করার ম্যাট) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳780–860, market price ৳1,250–1,950. MOQ 12 pcs. Best jaga: Mitford Road home-care importer, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-56.svg",
+  "keywords": "USB Electric Foot Warmer Mat পা গরম করার ম্যাট wholesale Bangladesh paikari পাইকারি USB Electric Foot Warmer Mat paikari price পাইকারি পা গরম করার ম্যাট পা গরম করার ম্যাট পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford Road home-care importer, Dhaka / China bulk"
+},
+{
+  "id": 57,
+  "name": "ইলেকট্রিক কাপড় শুকানোর মেশিন",
+  "en": "Electric Clothes Dryer",
+  "category": "Home & Kitchen",
+  "price": "৳1,550–1,650",
+  "marketPrice": "৳2,490",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar ready stock check, Dhaka — bulk-e China importer",
+  "features": [
+    "Gorom batash-e kapor shukay, foldable type",
+    "Flat/hostel-e shit-e kapor shukano problem-e kajer",
+    "Capacity clear likhte hbe, boro kombol shukabe nah"
+  ],
+  "audience": "Home product online seller",
+  "moq": 6,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Clothes Dryer (ইলেকট্রিক কাপড় শুকানোর মেশিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,550–1,650, market price ৳2,490. MOQ 6 pcs. Best jaga: Chawkbazar ready stock check, Dhaka — bulk-e China importer. Estimate — quotation-e final.",
+  "image": "/products/product-57.svg",
+  "keywords": "Electric Clothes Dryer ইলেকট্রিক কাপড় শুকানোর মেশিন wholesale Bangladesh paikari পাইকারি Electric Clothes Dryer paikari price পাইকারি ইলেকট্রিক কাপড় শুকানোর মেশিন ইলেকট্রিক কাপড় শুকানোর মেশিন পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar ready stock check, Dhaka — bulk-e China importer"
+},
+{
+  "id": 58,
+  "name": "ইনস্ট্যান্ট গরম পানির কল",
+  "en": "Instant Hot Water Tap 3000W",
+  "category": "Home & Kitchen",
+  "price": "৳1,150–1,250",
+  "marketPrice": "৳1,750–2,399",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Nawabpur electrical/sanitary importer, Dhaka — quality+earthing check must",
+  "features": [
+    "3000W, 3-5 second-e gorom pani, LED display model",
+    "Basin/kitchen-e geyser-er cheye sosta upay",
+    "⚠️ Safety warning: earthing chara use krle shock risk — earthing must, installation clear likhte hbe"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 10,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Instant Hot Water Tap 3000W (ইনস্ট্যান্ট গরম পানির কল) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,150–1,250, market price ৳1,750–2,399. MOQ 10 pcs. Best jaga: Nawabpur electrical/sanitary importer, Dhaka — quality+earthing check must. Estimate — quotation-e final.",
+  "image": "/products/product-58.svg",
+  "keywords": "Instant Hot Water Tap 3000W ইনস্ট্যান্ট গরম পানির কল wholesale Bangladesh paikari পাইকারি Instant Hot Water Tap 3000W paikari price পাইকারি ইনস্ট্যান্ট গরম পানির কল ইনস্ট্যান্ট গরম পানির কল পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nawabpur electrical/sanitary importer, Dhaka — quality+earthing check must"
+},
+{
+  "id": 59,
+  "name": "মগ গরম রাখার প্যাড",
+  "en": "Electric Mug Warmer Set",
+  "category": "Home & Kitchen",
+  "price": "৳620–680",
+  "marketPrice": "৳1,190",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar gift/general wholesale, Dhaka / China bulk",
+  "features": [
+    "Cha/coffee gorom rakhe office desk-e",
+    "Shit-e gift item hisebe chole",
+    "Mug shoho set model valo"
+  ],
+  "audience": "Gift/home online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Mug Warmer Set (মগ গরম রাখার প্যাড) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳620–680, market price ৳1,190. MOQ 20 pcs. Best jaga: Chawkbazar gift/general wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-59.svg",
+  "keywords": "Electric Mug Warmer Set মগ গরম রাখার প্যাড wholesale Bangladesh paikari পাইকারি Electric Mug Warmer Set paikari price পাইকারি মগ গরম রাখার প্যাড মগ গরম রাখার প্যাড পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar gift/general wholesale, Dhaka / China bulk"
+},
+{
+  "id": 60,
+  "name": "স্যান্ডউইচ মেকার",
+  "en": "Sandwich Maker",
+  "category": "Home & Kitchen",
+  "price": "৳820–880",
+  "marketPrice": "৳1,288–1,407",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "BD manufacturer/dealer (Walton type) — local warranty+fast delivery",
+  "features": [
+    "Gorom breakfast minute-e ready",
+    "Hostel/mess + biye-bari guest-e chole",
+    "Local brand-e warranty subidha"
+  ],
+  "audience": "Kitchen product online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Sandwich Maker (স্যান্ডউইচ মেকার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳820–880, market price ৳1,288–1,407. MOQ 12 pcs. Best jaga: BD manufacturer/dealer (Walton type) — local warranty+fast delivery. Estimate — quotation-e final.",
+  "image": "/products/product-60.svg",
+  "keywords": "Sandwich Maker স্যান্ডউইচ মেকার wholesale Bangladesh paikari পাইকারি Sandwich Maker paikari price পাইকারি স্যান্ডউইচ মেকার স্যান্ডউইচ মেকার পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BD manufacturer/dealer (Walton type) — local warranty+fast delivery"
+},
+{
+  "id": 61,
+  "name": "চুল শুকানোর ক্যাপ",
+  "en": "Microfiber Hair Drying Cap",
+  "category": "Beauty Tools",
+  "price": "৳110–130",
+  "marketPrice": "৳285–450",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar cosmetics/general wholesale, Dhaka / China bulk",
+  "features": [
+    "Microfiber cap veja chul druto shukay",
+    "Dryer chara shit-e thanda kom lage",
+    "Kapor-er GSM/weight check krte hbe"
+  ],
+  "audience": "Beauty product online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Microfiber Hair Drying Cap (চুল শুকানোর ক্যাপ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳110–130, market price ৳285–450. MOQ 50 pcs. Best jaga: Chawkbazar cosmetics/general wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-61.svg",
+  "keywords": "Microfiber Hair Drying Cap চুল শুকানোর ক্যাপ wholesale Bangladesh paikari পাইকারি Microfiber Hair Drying Cap paikari price পাইকারি চুল শুকানোর ক্যাপ চুল শুকানোর ক্যাপ পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar cosmetics/general wholesale, Dhaka / China bulk"
+},
+{
+  "id": 62,
+  "name": "ওয়াটার ফ্লসার",
+  "en": "Portable Water Flosser",
+  "category": "Beauty Tools",
+  "price": "৳780–860",
+  "marketPrice": "৳1,490–1,890",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "China direct importer — nozzle refill shoho anle repeat sell",
+  "features": [
+    "Rechargeable, 200-300ml tank, 3-5 mode",
+    "Daat-er fank porishkar-e oral-care trend",
+    "Daat-er osukh sarano claim lekha jabe nah"
+  ],
+  "audience": "Personal-care online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Portable Water Flosser (ওয়াটার ফ্লসার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳780–860, market price ৳1,490–1,890. MOQ 20 pcs. Best jaga: China direct importer — nozzle refill shoho anle repeat sell. Estimate — quotation-e final.",
+  "image": "/products/product-62.svg",
+  "keywords": "Portable Water Flosser ওয়াটার ফ্লসার wholesale Bangladesh paikari পাইকারি Portable Water Flosser paikari price পাইকারি ওয়াটার ফ্লসার ওয়াটার ফ্লসার পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer — nozzle refill shoho anle repeat sell"
+},
+{
+  "id": 63,
+  "name": "বেবি নেইল ট্রিমার",
+  "en": "Electric Baby Nail Trimmer 6-in-1",
+  "category": "Beauty Tools",
+  "price": "৳180–210",
+  "marketPrice": "৳372",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar baby/general wholesale, Dhaka / China bulk",
+  "features": [
+    "6-in-1 safe baby nail trimmer set",
+    "Notun baba-ma-der jonno, baby gift hisebe chole",
+    "LED light + quiet motor model valo"
+  ],
+  "audience": "Baby product online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Baby Nail Trimmer 6-in-1 (বেবি নেইল ট্রিমার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳180–210, market price ৳372. MOQ 30 pcs. Best jaga: Chawkbazar baby/general wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-63.svg",
+  "keywords": "Electric Baby Nail Trimmer 6-in-1 বেবি নেইল ট্রিমার wholesale Bangladesh paikari পাইকারি Electric Baby Nail Trimmer 6-in-1 paikari price পাইকারি বেবি নেইল ট্রিমার বেবি নেইল ট্রিমার পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar baby/general wholesale, Dhaka / China bulk"
 }
 ];
