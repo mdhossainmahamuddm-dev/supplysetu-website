@@ -15,6 +15,49 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    id: "blog-2026-12-22-hair-dryer-paiki",
+    image: "/posts/blog-hair-dryer.svg",
+    type: "blog",
+    title: "শীতে হেয়ার ড্রায়ার পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
+    titleEn: "Hair dryer wholesale buying guide for online sellers in Bangladesh",
+    date: "2026-12-22",
+    category: "Seller Guide",
+    excerpt:
+      "শীতে ভেজা চুল শুকাতে দেরি হয়, ঠান্ডাও লাগে — তাই ডিসেম্বর–জানুয়ারিতে মিনি হেয়ার ড্রায়ারের চাহিদা বাড়ে। পাইকারি হেয়ার ড্রায়ার (hair dryer wholesale Bangladesh) কেনার আগে ওয়াট ও overheat protection, প্লাগ-ভোল্টেজ আর ছোট ব্যাচ টেস্ট — এই ৩টা দেখুন।",
+    body: [
+      "শীতে ভেজা চুল শুকাতে দেরি হয়, ঠান্ডাও লাগে — তাই ডিসেম্বর–জানুয়ারিতে মিনি হেয়ার ড্রায়ারের চাহিদা বাড়ে। ছোট, হালকা আর ভাঁজ করা যায় এমন মডেল অনলাইনে বিক্রির জন্য সুবিধাজনক, কারণ ডেলিভারি খরচ কম আর ছোট ভিডিওতেই পণ্যটা বোঝানো যায়।",
+      "পাইকারি কেনার সময় ৩টা জিনিস দেখুন:",
+      "১. গরম হওয়া আর সুরক্ষা: সস্তা মডেলে অতিরিক্ত গরম হয়ে বন্ধ হয়ে যাওয়া বা পোড়া গন্ধের অভিযোগ আসে। কোটেশন নেওয়ার সময় ওয়াট, হিট সেটিং কয়টা, আর overheat protection আছে কিনা লিখে নিন। পণ্যের পেজে ব্যবহারের সতর্কতা স্পষ্ট লিখুন।",
+      "২. প্লাগ আর ভোল্টেজ: বাংলাদেশের সকেটে চলবে এমন প্লাগ ও 220V সাপোর্ট আছে কিনা confirm করুন। ভুল প্লাগের স্টক এলে রিটার্ন বাড়ে, লাভ কমে।",
+      "৩. ছোট ব্যাচে টেস্ট, ওয়ারেন্টি শর্ত পরিষ্কার: প্রথমে ছোট ব্যাচে ১–২টা মডেল টেস্ট করুন। সাপ্লায়ারের কাছে ডেড/ত্রুটিপূর্ণ পণ্য বদলির শর্ত আগেই লিখিত নিন, যাতে ক্রেতার অভিযোগে নিজের পকেট থেকে ক্ষতি না হয়।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে শীতের পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।",
+    ],
+    keywords:
+      "পাইকারি হেয়ার ড্রায়ার, hair dryer wholesale Bangladesh, মিনি হেয়ার ড্রায়ার পাইকারি, wholesale Bangladesh, শীতের পণ্য পাইকারি",
+  },
+  {
+    id: "news-2026-12-22-daraz-1212-sale",
+    image: "/posts/news-daraz-1212.svg",
+    type: "news",
+    title: "Daraz-এর 12.12 year-end sale: clearance-এ 80% পর্যন্ত ছাড় ছিল",
+    titleEn: "Daraz 12.12 year-end sale offered up to 80% off on clearance items",
+    date: "2026-12-22",
+    category: "Market Update",
+    excerpt:
+      "Daraz Bangladesh-এর 12.12 Grand Year-End Sale চলেছে ১১ ডিসেম্বর রাত ৮টা থেকে ২০ ডিসেম্বর পর্যন্ত, জানিয়েছে The Business Standard। clearance পণ্যে 80% পর্যন্ত ছাড় ছিল।",
+    body: [
+      "Daraz Bangladesh-এর 12.12 Grand Year-End Sale চলেছে ১১ ডিসেম্বর রাত ৮টা থেকে ২০ ডিসেম্বর পর্যন্ত, জানিয়েছে The Business Standard। ক্যাম্পেইনে clearance পণ্যে 80% পর্যন্ত ছাড়, Hot Deals-এ 75% পর্যন্ত ছাড় এবং eligible payment-এ 15% পর্যন্ত discount/cashback ছিল।",
+      "Electronics, fashion, home appliance, health & beauty আর নিত্যপ্রয়োজনীয় পণ্যে flash sale ও Mega Deals ছিল। Daraz Choice-এ ৩টা eligible পণ্য কিনলে free delivery, ৫টা কিনলে free gift ও free delivery-র অফারও ছিল। Payment partner হিসেবে bKash, Nagadসহ একাধিক ব্যাংক ছিল।",
+      "অনলাইন সেলারদের জন্য শিক্ষা: বড় প্ল্যাটফর্ম বছর শেষে clearance আর bundle অফার দিয়ে স্টক খালি করে। ছোট সেলাররাও শীতের সিজন শেষের আগে bundle (২–৩টা পণ্য একসাথে) আর delivery অফার দিয়ে আটকে থাকা স্টক দ্রুত শেষ করতে পারে — তবে ছাড় দেওয়ার আগে পাইকারি দামে মার্জিন হিসাব করে নিতে হবে।",
+    ],
+    keywords:
+      "Daraz 12.12, year-end sale Bangladesh, clearance sale, online seller Bangladesh, e-commerce news, wholesale Bangladesh",
+    source: {
+      label: "The Business Standard (৯ ডিসেম্বর ২০২৬)",
+      url: "https://www.tbsnews.net/economy/corporates/daraz-1212-year-end-sale-begins-11-december-80-clearance-items-1628111",
+    },
+  },
+  {
     id: "blog-2026-12-21-lint-remover-paiki",
     image: "/posts/blog-lint-remover.svg",
     type: "blog",
