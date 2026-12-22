@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (63 products, updated 21 Dec 2026).
+// SupplySetu wholesale catalog (73 products, updated 22 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -1075,5 +1075,215 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Electric Baby Nail Trimmer 6-in-1 (বেবি নেইল ট্রিমার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳180–210, market price ৳372. MOQ 30 pcs. Best jaga: Chawkbazar baby/general wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
   "image": "/products/product-63.svg",
   "keywords": "Electric Baby Nail Trimmer 6-in-1 বেবি নেইল ট্রিমার wholesale Bangladesh paikari পাইকারি Electric Baby Nail Trimmer 6-in-1 paikari price পাইকারি বেবি নেইল ট্রিমার বেবি নেইল ট্রিমার পাইকারি দাম শীতের গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar baby/general wholesale, Dhaka / China bulk"
-}
+},
+  {
+    "id": 64,
+    "name": "এয়ার ফ্রায়ার",
+    "en": "Air Fryer 6L",
+    "category": "Home & Kitchen",
+    "price": "৳3,900–4,300",
+    "marketPrice": "৳4,990–6,990",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "BD dealer/importer (warranty shoho) / Chawkbazar ready stock check, Dhaka",
+    "features": [
+      "6L basket, 1500-1800W, digital/manual, auto-off",
+      "Kom tele gorom khabar, shit/biye-bari guest-er jonno",
+      "Basket size/watt ar warranty clear kre kinun"
+    ],
+    "audience": "Family/kitchen product online seller",
+    "moq": 6,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Air Fryer 6L (এয়ার ফ্রায়ার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳3,900–4,300, market price ৳4,990–6,990. MOQ 6 pcs. Best jaga: BD dealer/importer (warranty shoho) / Chawkbazar ready stock check, Dhaka. Estimate — quotation-e final.",
+    "image": "/products/product-64.svg",
+    "keywords": "Air Fryer 6L এয়ার ফ্রায়ার wholesale Bangladesh paikari পাইকারি Air Fryer 6L paikari price পাইকারি এয়ার ফ্রায়ার এয়ার ফ্রায়ার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BD dealer/importer (warranty shoho) / Chawkbazar ready stock check, Dhaka"
+  },
+  {
+    "id": 65,
+    "name": "ইলেকট্রিক বারবিকিউ গ্রিল",
+    "en": "Electric BBQ Grill Pan",
+    "category": "Home & Kitchen",
+    "price": "৳1,650–1,850",
+    "marketPrice": "৳2,490+",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar kitchen wholesale, Dhaka / bulk-e China importer",
+    "features": [
+      "Non-stick plate, temperature control, oil tray, 220V",
+      "Winter picnic/rooftop BBQ season-er hit product",
+      "Plate coating ar heat check kre kinun"
+    ],
+    "audience": "Kitchen/party product online seller",
+    "moq": 10,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric BBQ Grill Pan (ইলেকট্রিক বারবিকিউ গ্রিল) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,650–1,850, market price ৳2,490+. MOQ 10 pcs. Best jaga: Chawkbazar kitchen wholesale, Dhaka / bulk-e China importer. Estimate — quotation-e final.",
+    "image": "/products/product-65.svg",
+    "keywords": "Electric BBQ Grill Pan ইলেকট্রিক বারবিকিউ গ্রিল wholesale Bangladesh paikari পাইকারি Electric BBQ Grill Pan paikari price পাইকারি ইলেকট্রিক বারবিকিউ গ্রিল ইলেকট্রিক বারবিকিউ গ্রিল পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar kitchen wholesale, Dhaka / bulk-e China importer"
+  },
+  {
+    "id": 66,
+    "name": "ফেসিয়াল স্টিমার",
+    "en": "Facial Steamer",
+    "category": "Beauty Tools",
+    "price": "৳720–820",
+    "marketPrice": "৳1,550",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar cosmetics wholesale, Dhaka / China bulk",
+    "features": [
+      "Hot mist, 50-100ml tank, auto-off, nose/face cover",
+      "Shit-e dry skin, biye season-e ghore facial",
+      "Safety instruction clear likhun, skin sarano claim nah"
+    ],
+    "audience": "Beauty tools online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Facial Steamer (ফেসিয়াল স্টিমার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳720–820, market price ৳1,550. MOQ 20 pcs. Best jaga: Chawkbazar cosmetics wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
+    "image": "/products/product-66.svg",
+    "keywords": "Facial Steamer ফেসিয়াল স্টিমার wholesale Bangladesh paikari পাইকারি Facial Steamer paikari price পাইকারি ফেসিয়াল স্টিমার ফেসিয়াল স্টিমার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar cosmetics wholesale, Dhaka / China bulk"
+  },
+  {
+    "id": 67,
+    "name": "এলইডি মেকআপ আয়না",
+    "en": "Foldable LED Makeup Mirror",
+    "category": "Beauty Tools",
+    "price": "৳320–380",
+    "marketPrice": "৳1,420–1,550",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Chawkbazar gift/cosmetics wholesale, Dhaka / China bulk",
+    "features": [
+      "Foldable LED light mirror, dressing table/hostel-er jonno",
+      "Biye/party saj-e khub chole",
+      "Light brightness ar battery/USB model check krun"
+    ],
+    "audience": "Beauty/gift product online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Foldable LED Makeup Mirror (এলইডি মেকআপ আয়না) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳320–380, market price ৳1,420–1,550. MOQ 30 pcs. Best jaga: Chawkbazar gift/cosmetics wholesale, Dhaka / China bulk. Estimate — quotation-e final.",
+    "image": "/products/product-67.svg",
+    "keywords": "Foldable LED Makeup Mirror এলইডি মেকআপ আয়না wholesale Bangladesh paikari পাইকারি Foldable LED Makeup Mirror paikari price পাইকারি এলইডি মেকআপ আয়না এলইডি মেকআপ আয়না পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar gift/cosmetics wholesale, Dhaka / China bulk"
+  },
+  {
+    "id": 68,
+    "name": "হেয়ার ওয়েভার ক্রিম্পার",
+    "en": "4-in-1 Hair Waver & Crimper",
+    "category": "Beauty Tools",
+    "price": "৳1,050–1,200",
+    "marketPrice": "৳1,890–2,260",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "New Elephant Road salon-tool dokan / Chawkbazar, Dhaka / China bulk",
+    "features": [
+      "Ek tool-e straight/curl/crimp/wave",
+      "Biye season-e ghore parlour look",
+      "220V model must, 110V hole return"
+    ],
+    "audience": "Beauty tools online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "4-in-1 Hair Waver & Crimper (হেয়ার ওয়েভার ক্রিম্পার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,050–1,200, market price ৳1,890–2,260. MOQ 20 pcs. Best jaga: New Elephant Road salon-tool dokan / Chawkbazar, Dhaka / China bulk. Estimate — quotation-e final.",
+    "image": "/products/product-68.svg",
+    "keywords": "4-in-1 Hair Waver & Crimper হেয়ার ওয়েভার ক্রিম্পার wholesale Bangladesh paikari পাইকারি 4-in-1 Hair Waver & Crimper paikari price পাইকারি হেয়ার ওয়েভার ক্রিম্পার হেয়ার ওয়েভার ক্রিম্পার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing New Elephant Road salon-tool dokan / Chawkbazar, Dhaka / China bulk"
+  },
+  {
+    "id": 69,
+    "name": "ইলেকট্রিক হিটিং প্যাড",
+    "en": "Electric Heating Pad",
+    "category": "Home & Kitchen",
+    "price": "৳980–1,100",
+    "marketPrice": "৳1,600–1,980",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Mitford Road surgical/home-care importer, Dhaka / China bulk",
+    "features": [
+      "3-heat controller, auto-off timer, washable cover hole valo",
+      "Shit-e boyosko/kamar-ghar gorom rakha",
+      "Warning + auto-off clear, osukh sarano claim nah"
+    ],
+    "audience": "Home-care product online seller",
+    "moq": 12,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Heating Pad (ইলেকট্রিক হিটিং প্যাড) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳980–1,100, market price ৳1,600–1,980. MOQ 12 pcs. Best jaga: Mitford Road surgical/home-care importer, Dhaka / China bulk. Estimate — quotation-e final.",
+    "image": "/products/product-69.svg",
+    "keywords": "Electric Heating Pad ইলেকট্রিক হিটিং প্যাড wholesale Bangladesh paikari পাইকারি Electric Heating Pad paikari price পাইকারি ইলেকট্রিক হিটিং প্যাড ইলেকট্রিক হিটিং প্যাড পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford Road surgical/home-care importer, Dhaka / China bulk"
+  },
+  {
+    "id": 70,
+    "name": "ইউএসবি গরম গ্লাভস",
+    "en": "USB Heated Gloves",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳620–720",
+    "marketPrice": "৳1,190–1,490",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "China direct importer / Gulistan winter lot check, Dhaka",
+    "features": [
+      "USB heating gloves, bike rider/office desk-er jonno",
+      "Shit-e haat thanda theke bache",
+      "Power bank shoho kina clear likhte hbe"
+    ],
+    "audience": "Winter gadget online seller",
+    "moq": "30 pair",
+    "stock": "Quotation-e confirm hbe",
+    "description": "USB Heated Gloves (ইউএসবি গরম গ্লাভস) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳620–720, market price ৳1,190–1,490. MOQ 30 pair. Best jaga: China direct importer / Gulistan winter lot check, Dhaka. Estimate — quotation-e final.",
+    "image": "/products/product-70.svg",
+    "keywords": "USB Heated Gloves ইউএসবি গরম গ্লাভস wholesale Bangladesh paikari পাইকারি USB Heated Gloves paikari price পাইকারি ইউএসবি গরম গ্লাভস ইউএসবি গরম গ্লাভস পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing China direct importer / Gulistan winter lot check, Dhaka"
+  },
+  {
+    "id": 71,
+    "name": "ওয়াইফাই সিসিটিভি ক্যামেরা",
+    "en": "WiFi CCTV Camera Pan/Tilt",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳1,350–1,500",
+    "marketPrice": "৳1,900–2,700",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Motalib Plaza Hatirpool / BCS Computer City Agargaon importer, Dhaka (warranty shoho)",
+    "features": [
+      "2-3MP, pan/tilt, night vision, two-way audio",
+      "Bochor-shesh travel-e basha/dokan pahara",
+      "Bangla setup guide + warranty must"
+    ],
+    "audience": "Gadget/security product online seller",
+    "moq": 10,
+    "stock": "Quotation-e confirm hbe",
+    "description": "WiFi CCTV Camera Pan/Tilt (ওয়াইফাই সিসিটিভি ক্যামেরা) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,500, market price ৳1,900–2,700. MOQ 10 pcs. Best jaga: Motalib Plaza Hatirpool / BCS Computer City Agargaon importer, Dhaka (warranty shoho). Estimate — quotation-e final.",
+    "image": "/products/product-71.svg",
+    "keywords": "WiFi CCTV Camera Pan/Tilt ওয়াইফাই সিসিটিভি ক্যামেরা wholesale Bangladesh paikari পাইকারি WiFi CCTV Camera Pan/Tilt paikari price পাইকারি ওয়াইফাই সিসিটিভি ক্যামেরা ওয়াইফাই সিসিটিভি ক্যামেরা পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / BCS Computer City Agargaon importer, Dhaka (warranty shoho)"
+  },
+  {
+    "id": 72,
+    "name": "পোর্টেবল টায়ার হাওয়া পাম্প",
+    "en": "Portable Tire Inflator",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳1,350–1,550",
+    "marketPrice": "৳2,250–3,100",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "Motalib Plaza Hatirpool gadget dokan, Dhaka / China bulk",
+    "features": [
+      "Portable electric air pump, bike-car emergency",
+      "Winter travel/long drive-e dorkari",
+      "Pressure accuracy ar cable length check krun"
+    ],
+    "audience": "Gadget/auto accessories online seller",
+    "moq": 12,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Portable Tire Inflator (পোর্টেবল টায়ার হাওয়া পাম্প) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,550, market price ৳2,250–3,100. MOQ 12 pcs. Best jaga: Motalib Plaza Hatirpool gadget dokan, Dhaka / China bulk. Estimate — quotation-e final.",
+    "image": "/products/product-72.svg",
+    "keywords": "Portable Tire Inflator পোর্টেবল টায়ার হাওয়া পাম্প wholesale Bangladesh paikari পাইকারি Portable Tire Inflator paikari price পাইকারি পোর্টেবল টায়ার হাওয়া পাম্প পোর্টেবল টায়ার হাওয়া পাম্প পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool gadget dokan, Dhaka / China bulk"
+  },
+  {
+    "id": 73,
+    "name": "মিনি প্রজেক্টর",
+    "en": "Mini Android Projector",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳3,200–3,600",
+    "marketPrice": "৳4,290–4,500",
+    "priceNote": "Estimate — quotation-e final",
+    "location": "BCS Computer City Agargaon / Motalib Plaza Hatirpool importer, Dhaka",
+    "features": [
+      "Mini Android projector, ghore movie/biye-bari video",
+      "Shit-er rate entertainment product",
+      "ANSI lumen barano claim hole return, asol spec likhun"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 6,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Android Projector (মিনি প্রজেক্টর) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳3,200–3,600, market price ৳4,290–4,500. MOQ 6 pcs. Best jaga: BCS Computer City Agargaon / Motalib Plaza Hatirpool importer, Dhaka. Estimate — quotation-e final.",
+    "image": "/products/product-73.svg",
+    "keywords": "Mini Android Projector মিনি প্রজেক্টর wholesale Bangladesh paikari পাইকারি Mini Android Projector paikari price পাইকারি মিনি প্রজেক্টর মিনি প্রজেক্টর পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BCS Computer City Agargaon / Motalib Plaza Hatirpool importer, Dhaka"
+  }
 ];
