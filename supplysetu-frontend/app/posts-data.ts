@@ -15,6 +15,49 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    id: "blog-2026-12-23-electric-kettle-paiki",
+    image: "/posts/blog-electric-kettle.svg",
+    type: "blog",
+    title: "শীতে ইলেকট্রিক কেটলি পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
+    titleEn: "Electric kettle wholesale buying guide for online sellers in Bangladesh",
+    date: "2026-12-23",
+    category: "Seller Guide",
+    excerpt:
+      "শীতে সকালে আর রাতে গরম চা-কফির চাহিদা বাড়ে, তাই ডিসেম্বর–জানুয়ারিতে ইলেকট্রিক কেটলি অনলাইনে ভালো চলে। পাইকারি ইলেকট্রিক কেটলি (electric kettle wholesale Bangladesh) কেনার আগে বডি ও নিরাপত্তা, ধারণক্ষমতা ও ওয়াট আর প্যাকেজিং — এই ৩টা দেখুন।",
+    body: [
+      "শীতে সকালে আর রাতে গরম চা-কফির চাহিদা বাড়ে, তাই ডিসেম্বর–জানুয়ারিতে ইলেকট্রিক কেটলি অনলাইনে ভালো চলে। ছোট ভিডিওতে পানি গরম হওয়ার গতি দেখানো যায় বলে ক্রেতা সহজে বোঝে, আর পরিবার ও ব্যাচেলর — দুই ধরনের ক্রেতাই কেনে।",
+      "পাইকারি কেনার সময় ৩টা জিনিস দেখুন:",
+      "১. বডি আর নিরাপত্তা: স্টেইনলেস স্টিল নাকি প্লাস্টিক বডি, auto shut-off আর boil-dry protection আছে কিনা কোটেশনে লিখে নিন। সস্তা মডেলে পানি লিক বা অতিরিক্ত গরমের অভিযোগ এলে রিটার্ন বাড়ে।",
+      "২. ধারণক্ষমতা আর ওয়াট: 1.8L–2L পরিবারের জন্য ভালো, ছোট 0.8L–1L ব্যাচেলর/অফিসের জন্য। ওয়াট বেশি হলে পানি দ্রুত গরম হয় — পণ্যের পেজে লিটার আর ওয়াট দুটোই স্পষ্ট লিখুন, যাতে ক্রেতার ভুল ধারণা না হয়।",
+      "৩. প্যাকেজিং আর বদলির শর্ত: কেটলি ডেলিভারিতে আঘাত পেলে বডি বেঁকে যায় বা ঢাকনা ভাঙে। শক্ত বক্স/ফোম প্যাকেজিং আছে কিনা দেখুন, আর ডেড/ত্রুটিপূর্ণ পণ্য বদলির শর্ত সাপ্লায়ারের কাছে আগেই লিখিত নিন। প্রথমে ছোট ব্যাচে টেস্ট করে তারপর বড় স্টক নিন।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে শীতের পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।",
+    ],
+    keywords:
+      "পাইকারি ইলেকট্রিক কেটলি, electric kettle wholesale Bangladesh, কেটলি পাইকারি, wholesale Bangladesh, শীতের পণ্য পাইকারি",
+  },
+  {
+    id: "news-2026-12-23-creative-economy-budget",
+    image: "/posts/news-creative-economy.svg",
+    type: "news",
+    title: "ক্রিয়েটিভ ইকোনমিতে বাজেটে ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা, e-commerce-এ সহায়তার কথা",
+    titleEn: "Government plans Tk500 crore budget allocation for creative economy, e-commerce support mentioned",
+    date: "2026-12-23",
+    category: "Market Update",
+    excerpt:
+      "সরকার প্রথমবারের মতো বাংলাদেশের ক্রিয়েটিভ ইকোনমি উন্নয়নে বাজেটে ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা করেছে, জানিয়েছে The Business Standard (UNB)। এটি এখনো পরিকল্পনার পর্যায়ে।",
+    body: [
+      "সরকার প্রথমবারের মতো বাংলাদেশের ক্রিয়েটিভ ইকোনমি উন্নয়নে বাজেটে ৫০০ কোটি টাকা বরাদ্দের পরিকল্পনা করেছে, জানিয়েছেন অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরী (২২ ডিসেম্বর)। খবরটি জানিয়েছে The Business Standard (UNB)।",
+      "মন্ত্রীর কথায়, কারিগর, স্বর্ণকারসহ ক্রিয়েটিভ উদ্যোক্তারা পণ্যের ডিজাইন, অর্থায়ন, ব্র্যান্ডিং এবং global e-commerce প্ল্যাটফর্মে যুক্ত হওয়ার ক্ষেত্রে সহায়তা পাবেন। গ্রামীণ কারিগরদের জীবিকা উন্নত করা এবং দেশীয় শিল্পকর্মকে মূল অর্থনীতিতে আনার লক্ষ্যের কথাও বলা হয়েছে।",
+      "অনলাইন সেলারদের জন্য শিক্ষা: হস্তশিল্প, গহনা বা নিজস্ব ডিজাইনের পণ্য বিক্রি করলে ব্র্যান্ডিং আর e-commerce সহায়তার সুযোগ আসতে পারে। এখন থেকেই পণ্যের ভালো ছবি, নিজস্ব ব্র্যান্ড নাম আর প্যাকেজিং গুছিয়ে রাখলে সুযোগ এলে দ্রুত কাজে লাগানো যাবে। এটি এখনো পরিকল্পনার পর্যায়ে — বরাদ্দ চূড়ান্ত হলে বিস্তারিত জানা যাবে।",
+    ],
+    keywords:
+      "creative economy Bangladesh, e-commerce Bangladesh, online seller Bangladesh, wholesale Bangladesh, B2B news",
+    source: {
+      label: "The Business Standard / UNB (২২ ডিসেম্বর ২০২৬)",
+      url: "https://www.tbsnews.net/economy/govt-plans-tk500cr-allocation-develop-creative-economy-khosru-1640326",
+    },
+  },
+  {
     id: "blog-2026-12-22-hair-dryer-paiki",
     image: "/posts/blog-hair-dryer.svg",
     type: "blog",
