@@ -1496,5 +1496,215 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Electric Nail Drill Manicure Set (ইলেকট্রিক নেইল ড্রিল সেট) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳780–860, market price ৳1,350–1,390. MOQ 30 pcs. Best jaga: Chawkbazar cosmetics wholesale, Old Dhaka / China bulk. Estimate — quotation-e final.",
     "image": "/products/product-83.svg",
     "keywords": "Electric Nail Drill Manicure Set ইলেকট্রিক নেইল ড্রিল সেট wholesale Bangladesh paikari পাইকারি Electric Nail Drill Manicure Set paikari price পাইকারি ইলেকট্রিক নেইল ড্রিল সেট ইলেকট্রিক নেইল ড্রিল সেট পাইকারি দাম বিয়ের সাজ wedding season Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar cosmetics wholesale, Old Dhaka / China bulk"
-  }
+  },
+{
+  "id": 84,
+  "name": "ইলেকট্রিক হিটেড ডেস্ক প্যাড",
+  "en": "Electric Heated Desk Pad",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳560–640",
+  "marketPrice": "৳990–1,290",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool / Nawabpur electrical, Dhaka / China bulk",
+  "features": [
+    "80x33cm desk pad, 220V, timer/auto-off model",
+    "Shit-e office/study table-e haat gorom",
+    "Auto-off/watt clear, kagoj rekhe ghumano claim nah"
+  ],
+  "audience": "Gadget/office online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Heated Desk Pad (ইলেকট্রিক হিটেড ডেস্ক প্যাড) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳560–640, market price ৳990–1,290. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool / Nawabpur electrical, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-84.svg",
+  "keywords": "Electric Heated Desk Pad ইলেকট্রিক হিটেড ডেস্ক প্যাড wholesale Bangladesh paikari পাইকারি Electric Heated Desk Pad paikari price পাইকারি ইলেকট্রিক হিটেড ডেস্ক প্যাড ইলেকট্রিক হিটেড ডেস্ক প্যাড পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Nawabpur electrical, Dhaka / China bulk"
+},
+{
+  "id": 85,
+  "name": "মিনি ওয়াফেল মেকার",
+  "en": "Mini Electric Waffle Maker 350W",
+  "category": "Home & Kitchen",
+  "price": "৳620–700",
+  "marketPrice": "৳998–1,199",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar kitchen wholesale, Old Dhaka / New Market City Complex, Dhaka",
+  "features": [
+    "350W non-stick plate, indicator light",
+    "Shit-e gorom waffle/pancake snack",
+    "220V model + plate coating care clear"
+  ],
+  "audience": "Kitchen online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Mini Electric Waffle Maker 350W (মিনি ওয়াফেল মেকার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳620–700, market price ৳998–1,199. MOQ 20 pcs. Best jaga: Chawkbazar kitchen wholesale, Old Dhaka / New Market City Complex, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-85.svg",
+  "keywords": "Mini Electric Waffle Maker 350W মিনি ওয়াফেল মেকার wholesale Bangladesh paikari পাইকারি Mini Electric Waffle Maker 350W paikari price পাইকারি মিনি ওয়াফেল মেকার মিনি ওয়াফেল মেকার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar kitchen wholesale, Old Dhaka / New Market City Complex, Dhaka"
+},
+{
+  "id": 86,
+  "name": "ইলেকট্রিক ক্লিনিং ব্রাশ",
+  "en": "Cordless Electric Spin Scrubber 5-in-1",
+  "category": "Home & Kitchen",
+  "price": "৳480–550",
+  "marketPrice": "৳860–890",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar household wholesale, Old Dhaka / China bulk",
+  "features": [
+    "5-in-1 cordless spin scrubber, brush heads",
+    "Bochor-shesh basha deep-clean, thanda panite kom kosto",
+    "Waterproof rating clear, panite dubano claim nah"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Cordless Electric Spin Scrubber 5-in-1 (ইলেকট্রিক ক্লিনিং ব্রাশ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳480–550, market price ৳860–890. MOQ 30 pcs. Best jaga: Chawkbazar household wholesale, Old Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-86.svg",
+  "keywords": "Cordless Electric Spin Scrubber 5-in-1 ইলেকট্রিক ক্লিনিং ব্রাশ wholesale Bangladesh paikari পাইকারি Cordless Electric Spin Scrubber 5-in-1 paikari price পাইকারি ইলেকট্রিক ক্লিনিং ব্রাশ ইলেকট্রিক ক্লিনিং ব্রাশ পাইকারি দাম year end sale Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar household wholesale, Old Dhaka / China bulk"
+},
+{
+  "id": 87,
+  "name": "মিনি ডিহিউমিডিফায়ার",
+  "en": "Mini Desktop Dehumidifier 1L",
+  "category": "Home & Kitchen",
+  "price": "৳2,600–2,900",
+  "marketPrice": "৳3,850–5,550",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "BD dealer/importer warranty shoho / Motalib Plaza check, Dhaka",
+  "features": [
+    "1L tank, auto-off full hole, compact",
+    "Almari/shoe cabinet syatsyate gondho komano",
+    "Puro bedroom shukano claim nah, choto jaga only"
+  ],
+  "audience": "Home online seller",
+  "moq": 6,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Mini Desktop Dehumidifier 1L (মিনি ডিহিউমিডিফায়ার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,600–2,900, market price ৳3,850–5,550. MOQ 6 pcs. Best jaga: BD dealer/importer warranty shoho / Motalib Plaza check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-87.svg",
+  "keywords": "Mini Desktop Dehumidifier 1L মিনি ডিহিউমিডিফায়ার wholesale Bangladesh paikari পাইকারি Mini Desktop Dehumidifier 1L paikari price পাইকারি মিনি ডিহিউমিডিফায়ার মিনি ডিহিউমিডিফায়ার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BD dealer/importer warranty shoho / Motalib Plaza check, Dhaka"
+},
+{
+  "id": 88,
+  "name": "ব্লুটুথ ট্র্যাকার ট্যাগ",
+  "en": "Bluetooth Smart Tracker Tag",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳450–520",
+  "marketPrice": "৳800–1,150",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool, Dhaka / China bulk",
+  "features": [
+    "Bluetooth tracker tag, buzzer, keyring size",
+    "Travel-e bag/chabi/wallet khuje paoa",
+    "iPhone/Android support clear, GPS claim nah"
+  ],
+  "audience": "Gadget/travel online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Bluetooth Smart Tracker Tag (ব্লুটুথ ট্র্যাকার ট্যাগ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳450–520, market price ৳800–1,150. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool, Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-88.svg",
+  "keywords": "Bluetooth Smart Tracker Tag ব্লুটুথ ট্র্যাকার ট্যাগ wholesale Bangladesh paikari পাইকারি Bluetooth Smart Tracker Tag paikari price পাইকারি ব্লুটুথ ট্র্যাকার ট্যাগ ব্লুটুথ ট্র্যাকার ট্যাগ পাইকারি দাম year end sale Bangladesh travel wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool, Dhaka / China bulk"
+},
+{
+  "id": 89,
+  "name": "ওয়্যারলেস বারকোড স্ক্যানার",
+  "en": "Wireless Barcode Scanner 1D/2D",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳2,300–2,600",
+  "marketPrice": "৳3,350–4,500",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "BCS Computer City IDB Agargaon / ECS Multiplan importer, Dhaka",
+  "features": [
+    "Wireless 1D/2D barcode scanner",
+    "Bochor-shesh sale/stock-count, seller+dokan",
+    "1D na 2D/QR + warranty clear"
+  ],
+  "audience": "Seller-tools/gadget online seller",
+  "moq": 10,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Wireless Barcode Scanner 1D/2D (ওয়্যারলেস বারকোড স্ক্যানার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,300–2,600, market price ৳3,350–4,500. MOQ 10 pcs. Best jaga: BCS Computer City IDB Agargaon / ECS Multiplan importer, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-89.svg",
+  "keywords": "Wireless Barcode Scanner 1D/2D ওয়্যারলেস বারকোড স্ক্যানার wholesale Bangladesh paikari পাইকারি Wireless Barcode Scanner 1D/2D paikari price পাইকারি ওয়্যারলেস বারকোড স্ক্যানার ওয়্যারলেস বারকোড স্ক্যানার পাইকারি দাম year end sale Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing BCS Computer City IDB Agargaon / ECS Multiplan importer, Dhaka"
+},
+{
+  "id": 90,
+  "name": "ওয়াইফাই স্মার্ট বাল্ব",
+  "en": "WiFi Smart LED Bulb RGB",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳520–600",
+  "marketPrice": "৳820–1,950",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool / Nawabpur electrical wholesale, Dhaka",
+  "features": [
+    "RGB smart bulb, app + timer control",
+    "Party/biye basha sajano, lomba shit-er rat",
+    "2.4GHz WiFi + E27/B22 holder clear"
+  ],
+  "audience": "Gadget/smart home online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "WiFi Smart LED Bulb RGB (ওয়াইফাই স্মার্ট বাল্ব) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳520–600, market price ৳820–1,950. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / Nawabpur electrical wholesale, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-90.svg",
+  "keywords": "WiFi Smart LED Bulb RGB ওয়াইফাই স্মার্ট বাল্ব wholesale Bangladesh paikari পাইকারি WiFi Smart LED Bulb RGB paikari price পাইকারি ওয়াইফাই স্মার্ট বাল্ব ওয়াইফাই স্মার্ট বাল্ব পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Nawabpur electrical wholesale, Dhaka"
+},
+{
+  "id": 91,
+  "name": "অটোমেটিক সাবান ডিসপেনসার",
+  "en": "Automatic Foam Soap Dispenser",
+  "category": "Home & Kitchen",
+  "price": "৳1,050–1,200",
+  "marketPrice": "৳1,890–2,480",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar household wholesale, Old Dhaka / Motalib Plaza check, Dhaka",
+  "features": [
+    "Touchless foam dispenser, sensor",
+    "Shit-e flu season-e haat dhoa, baccha+boyosko",
+    "Foam liquid alada lage kina clear"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Automatic Foam Soap Dispenser (অটোমেটিক সাবান ডিসপেনসার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,050–1,200, market price ৳1,890–2,480. MOQ 30 pcs. Best jaga: Chawkbazar household wholesale, Old Dhaka / Motalib Plaza check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-91.svg",
+  "keywords": "Automatic Foam Soap Dispenser অটোমেটিক সাবান ডিসপেনসার wholesale Bangladesh paikari পাইকারি Automatic Foam Soap Dispenser paikari price পাইকারি অটোমেটিক সাবান ডিসপেনসার অটোমেটিক সাবান ডিসপেনসার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar household wholesale, Old Dhaka / Motalib Plaza check, Dhaka"
+},
+{
+  "id": 92,
+  "name": "আয়নিক ডিট্যাংলিং হেয়ার ব্রাশ",
+  "en": "Ionic Detangling Hair Brush",
+  "category": "Beauty Tools",
+  "price": "৳900–1,000",
+  "marketPrice": "৳1,650",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar cosmetics wholesale, Old Dhaka / China bulk",
+  "features": [
+    "Ionic detangling brush, battery model",
+    "Shit-e jorano chul, biye/party quick saj",
+    "Eta straightener nah, chul soja claim nah"
+  ],
+  "audience": "Beauty tools online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Ionic Detangling Hair Brush (আয়নিক ডিট্যাংলিং হেয়ার ব্রাশ) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳900–1,000, market price ৳1,650. MOQ 30 pcs. Best jaga: Chawkbazar cosmetics wholesale, Old Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-92.svg",
+  "keywords": "Ionic Detangling Hair Brush আয়নিক ডিট্যাংলিং হেয়ার ব্রাশ wholesale Bangladesh paikari পাইকারি Ionic Detangling Hair Brush paikari price পাইকারি আয়নিক ডিট্যাংলিং হেয়ার ব্রাশ আয়নিক ডিট্যাংলিং হেয়ার ব্রাশ পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh বিয়ের সাজ wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar cosmetics wholesale, Old Dhaka / China bulk"
+},
+{
+  "id": 93,
+  "name": "বেবি ওয়াইপস ওয়ার্মার",
+  "en": "Baby Wet Wipes Warmer",
+  "category": "Home & Kitchen",
+  "price": "৳2,900–3,200",
+  "marketPrice": "৳4,600",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Mitford baby-item importer, Dhaka / China bulk safety test shoho",
+  "features": [
+    "Constant temperature, moisture-retention lid",
+    "Shit-e newborn wipe gorom, rate diaper change",
+    "Temperature limit/auto-off must, wipe shukano clear"
+  ],
+  "audience": "Baby/home online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Baby Wet Wipes Warmer (বেবি ওয়াইপস ওয়ার্মার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,900–3,200, market price ৳4,600. MOQ 12 pcs. Best jaga: Mitford baby-item importer, Dhaka / China bulk safety test shoho. Estimate — quotation-e final.",
+  "image": "/products/product-93.svg",
+  "keywords": "Baby Wet Wipes Warmer বেবি ওয়াইপস ওয়ার্মার wholesale Bangladesh paikari পাইকারি Baby Wet Wipes Warmer paikari price পাইকারি বেবি ওয়াইপস ওয়ার্মার বেবি ওয়াইপস ওয়ার্মার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer, Dhaka / China bulk safety test shoho"
+}
 ];
