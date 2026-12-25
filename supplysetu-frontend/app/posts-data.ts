@@ -15,6 +15,42 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    id: "blog-2026-12-25-baby-warm-snow-shoes-paiki",
+    image: "/posts/blog-baby-snow-shoes.svg",
+    type: "blog",
+    title: "শীতে বেবি ওয়ার্ম স্নো শু পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
+    titleEn: "Baby warm snow shoes wholesale buying guide for online sellers in Bangladesh",
+    date: "2026-12-25",
+    category: "Seller Guide",
+    excerpt: "শীতে ছোট বাচ্চার পা ঠান্ডা হয়ে যাওয়া নিয়ে বাবা-মায়ের চিন্তা সবচেয়ে বেশি। পাইকারি বেবি শু (baby warm snow shoes wholesale Bangladesh) কেনার আগে বয়স ও সাইজ, কাপড় ও আস্তরণ আর রঙ ও প্যাকেজিং — এই ৩টা দেখুন।",
+    body: [
+      "শীতে ছোট বাচ্চার পা ঠান্ডা হয়ে যাওয়া নিয়ে বাবা-মায়ের চিন্তা সবচেয়ে বেশি। তাই ডিসেম্বর–জানুয়ারিতে নবজাতক ও ছোট বাচ্চাদের নরম ওয়ার্ম স্নো শু অনলাইনে ভালো চলে — হালকা পণ্য, ডেলিভারি খরচ কম, আর ছবি/ভিডিওতে নরম ও গরম ভাবটা সহজে বোঝানো যায়।",
+      "পাইকারি কেনার সময় ৩টা জিনিস দেখুন:",
+      "১. বয়স আর সাইজ: ০–১৫ মাসের মতো বয়স অনুযায়ী সাইজ আলাদা করে কোটেশনে লিখে নিন। পণ্যের পেজে বয়স ও পায়ের মাপ স্পষ্ট দিলে ভুল সাইজের অর্ডার ও রিটার্ন কমে।",
+      "২. কাপড় আর ভেতরের আস্তরণ: বাইরের কাপড় নরম কিনা, ভেতরে গরম আস্তরণ আছে কিনা, সেলাই বাচ্চার পায়ে ঘষা দেবে কিনা — স্যাম্পল হাতে নিয়ে দেখুন। বাচ্চাদের পণ্যে মান খারাপ হলে রিভিউ খারাপ হয় দ্রুত।",
+      "৩. রঙ আর প্যাকেজিং: ৩–৪টা জনপ্রিয় রঙ রাখলে ক্রেতার পছন্দ বাড়ে। জোড়া ঠিকমতো বাঁধা ও আলাদা প্যাকেজিং থাকলে ডেলিভারিতে পণ্য পরিষ্কার থাকে। প্রথমে ছোট ব্যাচে টেস্ট করে, রিভিউ দেখে তারপর বড় স্টক নিন।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে শীতের পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।",
+    ],
+    keywords: "পাইকারি বেবি শু, baby warm snow shoes wholesale Bangladesh, বেবি স্নো শু পাইকারি, wholesale Bangladesh, শীতের পণ্য পাইকারি",
+  },
+  {
+    id: "news-2026-12-25-bkash-amazing-deals",
+    image: "/posts/news-bkash-amazing-deals.svg",
+    type: "news",
+    title: "বছরের শেষে bKash ‘Amazing Deals’: অনলাইন শপে ৩০০ টাকা পর্যন্ত ক্যাশব্যাক, ৩১ ডিসেম্বর পর্যন্ত",
+    titleEn: "bKash Amazing Deals year-end cashback for online shops in Bangladesh",
+    date: "2026-12-25",
+    category: "Market Update",
+    excerpt: "বছরের শেষে bKash ‘Amazing Deals’ ক্যাম্পেইনে নির্বাচিত অনলাইন শপে ৩০০ টাকা পর্যন্ত ক্যাশব্যাক রয়েছে, জানিয়েছে The Business Standard। ক্যাম্পেইন চলবে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত।",
+    body: [
+      "বছরের শেষে bKash সারা দেশে ‘Amazing Deals’ ক্যাম্পেইন চালু করেছে, যেখানে অংশগ্রহণকারী মার্চেন্ট ও সেবায় মোট ১৬,০০০ টাকার বেশি ছাড় ও ক্যাশব্যাকের অফার রয়েছে, জানিয়েছে The Business Standard (২৩ ডিসেম্বর)। ক্যাম্পেইনটি চলবে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত।",
+      "অনলাইন সেলারদের জন্য গুরুত্বপূর্ণ অংশ হলো অনলাইন শপের অফার: Rokomari, Cartup, Fabrilife ও Apex4U-সহ নির্বাচিত অনলাইন শপে ৩০০ টাকা পর্যন্ত ক্যাশব্যাক রয়েছে। এছাড়া নির্বাচিত ইলেকট্রনিক্স ও ফার্নিচার আউটলেটে ১,০০০ টাকা পর্যন্ত ক্যাশব্যাক এবং অংশগ্রহণকারী লাইফস্টাইল স্টোরে ২০০ টাকা পর্যন্ত ছাড়ের কথা বলা হয়েছে। কোন আউটলেটে কোন কুপন কোড প্রযোজ্য, তার পুরো তালিকা ও শর্ত ক্যাম্পেইনের offer finder-এ পাওয়া যাবে বলে প্রতিবেদনে বলা হয়েছে।",
+      "অনলাইন সেলারদের জন্য শিক্ষা: বছরের শেষের এই সময়ে ক্রেতারা ছাড় ও ক্যাশব্যাক খোঁজেন। নিজের শপে bKash পেমেন্ট থাকলে কোন অফার প্রযোজ্য তা আগে যাচাই করে ক্রেতাকে স্পষ্ট জানান — যাচাই না করে ছাড়ের প্রতিশ্রুতি দিলে অর্ডার বাতিল ও রিটার্ন বাড়তে পারে।",
+    ],
+    keywords: "bKash Amazing Deals, online shop cashback Bangladesh, e-commerce Bangladesh, year end sale, wholesale Bangladesh",
+    source: { label: "The Business Standard (২৩ ডিসেম্বর ২০২৬)", url: "https://www.tbsnews.net/economy/corporates/bkash-offers-over-tk16000-discounts-cashback-through-year-end-amazing-deals" },
+  },
+  {
     id: "blog-2026-12-24-hair-drying-cap-paiki",
     image: "/posts/blog-hair-drying-cap.svg",
     type: "blog",
