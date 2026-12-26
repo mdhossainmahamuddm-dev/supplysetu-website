@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "MOQ wholesale",
   ],
   alternates: { canonical: "/" },
+  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg", apple: "/apple-touch-icon.svg" },
   robots: { index: true, follow: true },
   openGraph: {
     type: "website",
@@ -40,11 +41,13 @@ export const metadata: Metadata = {
     title: TITLE,
     description: DESCRIPTION,
     locale: "bn_BD",
+    images: [{ url: "/og-image.svg", width: 1200, height: 630, alt: "SupplySetu — Bangladesh B2B Marketplace" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
+    images: ["/og-image.svg"],
   },
 };
 
@@ -56,6 +59,8 @@ const jsonLd = {
       "@id": `${SITE_URL}/#organization`,
       name: "SupplySetu",
       url: SITE_URL,
+      logo: `${SITE_URL}/logo.svg`,
+      image: `${SITE_URL}/og-image.svg`,
       description:
         "Bangladesh B2B wholesale marketplace connecting manufacturers and China-direct importers with online sellers, no middleman.",
     },

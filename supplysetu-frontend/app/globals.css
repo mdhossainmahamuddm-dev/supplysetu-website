@@ -90,3 +90,5 @@
 .top-actions .icon-button{color:#d97706;background:#fff7e8;border-color:#f3e2bd}
 .top-actions .icon-button:hover{background:#ffefcf}
 .mobile-nav-item{font-weight:700;border-radius:8px}
+
+.brand-mark{background:#fff;overflow:hidden;padding:2px}.brand-mark img{width:100%;height:100%;object-fit:contain;display:block}.mini-logo{display:inline-grid;place-items:center;width:32px;height:32px;background:#fff;overflow:hidden}.mini-logo img{width:100%;height:100%;object-fit:contain}.auth-logo{display:flex;justify-content:center;margin-bottom:10px}.auth-logo img{width:180px;height:180px;object-fit:contain}.dashboard-logo{display:inline-grid;place-items:center;width:52px;height:52px;background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;margin-bottom:12px}.dashboard-logo img{width:100%;height:100%;object-fit:contain}
