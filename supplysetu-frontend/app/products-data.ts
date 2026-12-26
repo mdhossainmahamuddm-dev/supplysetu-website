@@ -1916,5 +1916,215 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Rechargeable Baby Bottle Warmer (রিচার্জেবল বেবি বোতল ওয়ার্মার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳950–1,050, market price ৳1,550–1,950. MOQ 20 pcs. Best jaga: Mitford baby-item importer, Dhaka / Chawkbazar baby goods check. Estimate — quotation-e final.",
   "image": "/products/product-103.svg",
   "keywords": "Rechargeable Baby Bottle Warmer রিচার্জেবল বেবি বোতল ওয়ার্মার wholesale Bangladesh paikari পাইকারি baby bottle warmer wholesale Bangladesh feeder warmer paikari বেবি বোতল ওয়ার্মার পাইকারি দাম শীতের বেবি পণ্য wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer, Dhaka / Chawkbazar baby goods check"
+},
+{
+  "id": 104,
+  "name": "মিনি কারাওকে স্পিকার",
+  "en": "Mini Karaoke Speaker with Wireless Mic",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,450–1,550",
+  "marketPrice": "৳2,400–2,800",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool check, Dhaka",
+  "features": [
+    "Wireless mic shoho mini karaoke speaker",
+    "Bochor-shesh party/picnic, bacchader entertainment",
+    "Mic 1ta na 2ta + watt clear, boro party speaker bole sell nah"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Mini Karaoke Speaker with Wireless Mic (মিনি কারাওকে স্পিকার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,450–1,550, market price ৳2,400–2,800. MOQ 20 pcs. Best jaga: Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-104.svg",
+  "keywords": "Mini Karaoke Speaker with Wireless Mic মিনি কারাওকে স্পিকার wholesale Bangladesh paikari পাইকারি karaoke speaker wholesale Bangladesh karaoke mic paikari price কারাওকে স্পিকার পাইকারি দাম new year party gadget Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool check, Dhaka"
+},
+{
+  "id": 105,
+  "name": "মনিটর লাইট বার",
+  "en": "USB Monitor Light Bar",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,350–1,450",
+  "marketPrice": "৳2,250–2,900",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool, Dhaka",
+  "features": [
+    "USB monitor light bar, desk-e screen glare chara alo",
+    "Shit-e taratari sondha, January desk setup",
+    "Monitor thickness 10-35mm, laptop lid-e hbe nah clear"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "USB Monitor Light Bar (মনিটর লাইট বার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,450, market price ৳2,250–2,900. MOQ 20 pcs. Best jaga: Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-105.svg",
+  "keywords": "USB Monitor Light Bar মনিটর লাইট বার wholesale Bangladesh paikari পাইকারি monitor light bar wholesale Bangladesh monitor light paikari মনিটর লাইট বার পাইকারি দাম desk setup gadget Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Multiplan Center, New Elephant Road / Motalib Plaza Hatirpool, Dhaka"
+},
+{
+  "id": 106,
+  "name": "রিচার্জেবল ক্যাম্পিং লণ্ঠন",
+  "en": "Rechargeable LED Camping Lantern",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳500–560",
+  "marketPrice": "৳849–1,370",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool gadget dokan / Nawabpur electrical check, Dhaka",
+  "features": [
+    "Rechargeable LED camping lantern, warm light",
+    "Shit-er picnic/camping + load-shedding backup",
+    "Battery mAh + backup hour model onujayi, solar claim barabari nah"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable LED Camping Lantern (রিচার্জেবল ক্যাম্পিং লণ্ঠন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳500–560, market price ৳849–1,370. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool gadget dokan / Nawabpur electrical check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-106.svg",
+  "keywords": "Rechargeable LED Camping Lantern রিচার্জেবল ক্যাম্পিং লণ্ঠন wholesale Bangladesh paikari পাইকারি camping lantern wholesale Bangladesh rechargeable lantern paikari ক্যাম্পিং লণ্ঠন পাইকারি দাম শীতের পিকনিক গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool gadget dokan / Nawabpur electrical check, Dhaka"
+},
+{
+  "id": 107,
+  "name": "কর্ডলেস কার ভ্যাকুয়াম",
+  "en": "Cordless Car Vacuum Cleaner",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,450–1,550",
+  "marketPrice": "৳2,550–3,100",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool / car accessories importer check, Dhaka",
+  "features": [
+    "Cordless handheld car vacuum cleaner",
+    "Bochor-shesh travel, garir dhula-bali porishkar",
+    "Suction Pa claim + filter washable kina clear"
+  ],
+  "audience": "Gadget/car accessories online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Cordless Car Vacuum Cleaner (কর্ডলেস কার ভ্যাকুয়াম) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,450–1,550, market price ৳2,550–3,100. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool / car accessories importer check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-107.svg",
+  "keywords": "Cordless Car Vacuum Cleaner কর্ডলেস কার ভ্যাকুয়াম wholesale Bangladesh paikari পাইকারি car vacuum cleaner wholesale Bangladesh car vacuum paikari price কার ভ্যাকুয়াম পাইকারি দাম car accessories Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / car accessories importer check, Dhaka"
+},
+{
+  "id": 108,
+  "name": "ইলেকট্রিক মাংস গ্রাইন্ডার",
+  "en": "Electric Meat Grinder 2L",
+  "category": "Home & Kitchen",
+  "price": "৳950–1,050",
+  "marketPrice": "৳1,890–2,490",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar kitchen wholesale, Old Dhaka / Motalib Plaza Hatirpool",
+  "features": [
+    "Electric meat grinder 2L bowl, 4-blade model onujayi",
+    "Shit-e kebab/mince party, bashay fresh mince",
+    "Haddi grind hbe nah, bowl glass na steel + blade set clear"
+  ],
+  "audience": "Home & kitchen online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Meat Grinder 2L (ইলেকট্রিক মাংস গ্রাইন্ডার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳950–1,050, market price ৳1,890–2,490. MOQ 12 pcs. Best jaga: Chawkbazar kitchen wholesale, Old Dhaka / Motalib Plaza Hatirpool. Estimate — quotation-e final.",
+  "image": "/products/product-108.svg",
+  "keywords": "Electric Meat Grinder 2L ইলেকট্রিক মাংস গ্রাইন্ডার wholesale Bangladesh paikari পাইকারি meat grinder wholesale Bangladesh meat grinder paikari মাংস গ্রাইন্ডার পাইকারি দাম electric mincer Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar kitchen wholesale, Old Dhaka / Motalib Plaza Hatirpool"
+},
+{
+  "id": 109,
+  "name": "ডিজিটাল কিচেন স্কেল",
+  "en": "Digital Kitchen Scale 10kg",
+  "category": "Home & Kitchen",
+  "price": "৳170–200",
+  "marketPrice": "৳305–580",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar household wholesale, Old Dhaka / Nawabpur check",
+  "features": [
+    "Digital kitchen scale 10kg",
+    "Shit-e pitha/cake baking, parcel ojon",
+    "Accuracy 1g na 0.1g + battery/rechargeable clear, combo sell valo"
+  ],
+  "audience": "Home & kitchen online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Digital Kitchen Scale 10kg (ডিজিটাল কিচেন স্কেল) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳170–200, market price ৳305–580. MOQ 50 pcs. Best jaga: Chawkbazar household wholesale, Old Dhaka / Nawabpur check. Estimate — quotation-e final.",
+  "image": "/products/product-109.svg",
+  "keywords": "Digital Kitchen Scale 10kg ডিজিটাল কিচেন স্কেল wholesale Bangladesh paikari পাইকারি kitchen scale wholesale Bangladesh digital scale paikari price কিচেন স্কেল পাইকারি দাম baking scale Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar household wholesale, Old Dhaka / Nawabpur check"
+},
+{
+  "id": 110,
+  "name": "সেন্সর ডাস্টবিন",
+  "en": "Smart Motion Sensor Trash Bin 12L",
+  "category": "Home & Kitchen",
+  "price": "৳1,250–1,350",
+  "marketPrice": "৳2,490–2,780",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar plastic/household wholesale, Old Dhaka",
+  "features": [
+    "Motion sensor trash bin 12L, haat na diye lid khola",
+    "Notun bochor basha sajano/hygiene",
+    "Litre size + battery/rechargeable clear, boro carton courier cost beshi"
+  ],
+  "audience": "Home online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Smart Motion Sensor Trash Bin 12L (সেন্সর ডাস্টবিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,250–1,350, market price ৳2,490–2,780. MOQ 12 pcs. Best jaga: Chawkbazar plastic/household wholesale, Old Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-110.svg",
+  "keywords": "Smart Motion Sensor Trash Bin 12L সেন্সর ডাস্টবিন wholesale Bangladesh paikari পাইকারি sensor trash bin wholesale Bangladesh smart dustbin paikari সেন্সর ডাস্টবিন পাইকারি দাম smart home Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar plastic/household wholesale, Old Dhaka"
+},
+{
+  "id": 111,
+  "name": "পোষা প্রাণীর অটো ফিডার",
+  "en": "2-in-1 Gravity Pet Feeder & Waterer",
+  "category": "Home & Kitchen",
+  "price": "৳720–800",
+  "marketPrice": "৳1,550",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar pet/general wholesale check, Old Dhaka",
+  "features": [
+    "2-in-1 gravity pet feeder + waterer",
+    "Chuti/travel-e biral-kukur-er khabar-pani ready",
+    "Electric/smart nah gravity, app/timer claim nah, litre clear"
+  ],
+  "audience": "Pet/home online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "2-in-1 Gravity Pet Feeder & Waterer (পোষা প্রাণীর অটো ফিডার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳720–800, market price ৳1,550. MOQ 30 pcs. Best jaga: Chawkbazar pet/general wholesale check, Old Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-111.svg",
+  "keywords": "2-in-1 Gravity Pet Feeder & Waterer পোষা প্রাণীর অটো ফিডার wholesale Bangladesh paikari পাইকারি pet feeder wholesale Bangladesh cat feeder paikari পোষা প্রাণীর ফিডার পাইকারি দাম pet accessories Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar pet/general wholesale check, Old Dhaka"
+},
+{
+  "id": 112,
+  "name": "ফোল্ডিং ফুট স্পা",
+  "en": "Folding Foot Spa Massager with Heat",
+  "category": "Beauty Tools",
+  "price": "৳1,650–1,750",
+  "marketPrice": "৳2,790–3,290",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar personal-care wholesale, Old Dhaka / China bulk",
+  "features": [
+    "Folding foot spa massager with heat, roller",
+    "Shit-e paa thanda/shokto, rate gorom panite relax",
+    "Pani+electricity safety warning, diabetes/neuropathy thakle doctor chara nah"
+  ],
+  "audience": "Beauty/personal-care online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Folding Foot Spa Massager with Heat (ফোল্ডিং ফুট স্পা) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,650–1,750, market price ৳2,790–3,290. MOQ 12 pcs. Best jaga: Chawkbazar personal-care wholesale, Old Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-112.svg",
+  "keywords": "Folding Foot Spa Massager with Heat ফোল্ডিং ফুট স্পা wholesale Bangladesh paikari পাইকারি foot spa wholesale Bangladesh foot massager paikari ফুট স্পা পাইকারি দাম শীতের পায়ের যত্ন wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar personal-care wholesale, Old Dhaka / China bulk"
+},
+{
+  "id": 113,
+  "name": "বেবি নাক পরিষ্কারক",
+  "en": "Electric Baby Nasal Aspirator",
+  "category": "Beauty Tools",
+  "price": "৳420–470",
+  "marketPrice": "৳790–1,300",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Mitford baby-item importer check / Chawkbazar baby goods, Dhaka",
+  "features": [
+    "Electric baby nasal aspirator, silicone tip",
+    "Shit-e bacchar sordi-nak bondho",
+    "Suction level + tip koyta clear, rog sarano claim nah, tip wash guide must"
+  ],
+  "audience": "Baby/personal-care online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Electric Baby Nasal Aspirator (বেবি নাক পরিষ্কারক) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳420–470, market price ৳790–1,300. MOQ 50 pcs. Best jaga: Mitford baby-item importer check / Chawkbazar baby goods, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-113.svg",
+  "keywords": "Electric Baby Nasal Aspirator বেবি নাক পরিষ্কারক wholesale Bangladesh paikari পাইকারি baby nasal aspirator wholesale Bangladesh nasal aspirator paikari বেবি নাক পরিষ্কারক পাইকারি দাম শীতের বেবি পণ্য wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer check / Chawkbazar baby goods, Dhaka"
 }
 ];
