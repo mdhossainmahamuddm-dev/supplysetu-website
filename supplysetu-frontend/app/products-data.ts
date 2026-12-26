@@ -1706,5 +1706,215 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Baby Wet Wipes Warmer (বেবি ওয়াইপস ওয়ার্মার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,900–3,200, market price ৳4,600. MOQ 12 pcs. Best jaga: Mitford baby-item importer, Dhaka / China bulk safety test shoho. Estimate — quotation-e final.",
   "image": "/products/product-93.svg",
   "keywords": "Baby Wet Wipes Warmer বেবি ওয়াইপস ওয়ার্মার wholesale Bangladesh paikari পাইকারি Baby Wet Wipes Warmer paikari price পাইকারি বেবি ওয়াইপস ওয়ার্মার বেবি ওয়াইপস ওয়ার্মার পাইকারি দাম শীতের গ্যাজেট winter product Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer, Dhaka / China bulk safety test shoho"
+},
+{
+  "id": 94,
+  "name": "পোর্টেবল ইন্ডাকশন কুকার",
+  "en": "Portable Induction Cooktop 2000W",
+  "category": "Home & Kitchen",
+  "price": "৳2,150–2,300",
+  "marketPrice": "৳2,950–4,490",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Nawabpur electrical wholesale, Old Dhaka / BD dealer warranty shoho",
+  "features": [
+    "2000W portable induction cooktop, glass top, timer",
+    "Shit-e gas-er chap-e gorom ranna backup, choto family/bachelor",
+    "Sudhu magnetic-base hari chole, 15A socket lagbe clear"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 6,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Portable Induction Cooktop 2000W (পোর্টেবল ইন্ডাকশন কুকার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,150–2,300, market price ৳2,950–4,490. MOQ 6 pcs. Best jaga: Nawabpur electrical wholesale, Old Dhaka / BD dealer warranty shoho. Estimate — quotation-e final.",
+  "image": "/products/product-94.svg",
+  "keywords": "Portable Induction Cooktop 2000W পোর্টেবল ইন্ডাকশন কুকার wholesale Bangladesh paikari পাইকারি induction cooker wholesale Bangladesh induction cooker paikari price ইন্ডাকশন কুকার পাইকারি দাম শীতের কিচেন গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nawabpur electrical wholesale, Old Dhaka / BD dealer warranty shoho"
+},
+{
+  "id": 95,
+  "name": "রিচার্জেবল মিল্ক ফ্রদার",
+  "en": "Rechargeable Milk Frother",
+  "category": "Home & Kitchen",
+  "price": "৳240–280",
+  "marketPrice": "৳450–990",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool gadget dokan / Chawkbazar kitchen wholesale, Dhaka",
+  "features": [
+    "Rechargeable handheld milk frother",
+    "Shit-e coffee/hot chocolate foam, cafe-style demo",
+    "Battery/model clear, kom-dami USB model alada"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Milk Frother (রিচার্জেবল মিল্ক ফ্রদার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳240–280, market price ৳450–990. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool gadget dokan / Chawkbazar kitchen wholesale, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-95.svg",
+  "keywords": "Rechargeable Milk Frother রিচার্জেবল মিল্ক ফ্রদার wholesale Bangladesh paikari পাইকারি milk frother wholesale Bangladesh milk frother paikari মিল্ক ফ্রদার পাইকারি দাম coffee frother Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool gadget dokan / Chawkbazar kitchen wholesale, Dhaka"
+},
+{
+  "id": 96,
+  "name": "মিনি ডোনাট মেকার",
+  "en": "Mini Electric Donut Maker",
+  "category": "Home & Kitchen",
+  "price": "৳680–750",
+  "marketPrice": "৳1,150–1,490",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar kitchen wholesale, Old Dhaka / New Market area check",
+  "features": [
+    "Mini electric donut maker, tel chara bake",
+    "Bochor-shesh party/bacchader gorom snack",
+    "Ekbare koyta hoy + plate size clear, waffle maker theke alada"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Mini Electric Donut Maker (মিনি ডোনাট মেকার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳680–750, market price ৳1,150–1,490. MOQ 20 pcs. Best jaga: Chawkbazar kitchen wholesale, Old Dhaka / New Market area check. Estimate — quotation-e final.",
+  "image": "/products/product-96.svg",
+  "keywords": "Mini Electric Donut Maker মিনি ডোনাট মেকার wholesale Bangladesh paikari পাইকারি donut maker wholesale Bangladesh donut maker paikari price ডোনাট মেকার পাইকারি mini donut maker Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar kitchen wholesale, Old Dhaka / New Market area check"
+},
+{
+  "id": 97,
+  "name": "ভ্যাকুয়াম সিলার মেশিন",
+  "en": "Household Vacuum Sealer Machine",
+  "category": "Home & Kitchen",
+  "price": "৳850–950",
+  "marketPrice": "৳1,490–1,890",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar packaging/household wholesale, Old Dhaka / Motalib Plaza check",
+  "features": [
+    "Household vacuum sealer, food bag seal",
+    "Khabar fridge-e beshidin, online food seller packaging",
+    "Textured bag alada lage kina + wet food clear"
+  ],
+  "audience": "Home/kitchen online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Household Vacuum Sealer Machine (ভ্যাকুয়াম সিলার মেশিন) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳850–950, market price ৳1,490–1,890. MOQ 20 pcs. Best jaga: Chawkbazar packaging/household wholesale, Old Dhaka / Motalib Plaza check. Estimate — quotation-e final.",
+  "image": "/products/product-97.svg",
+  "keywords": "Household Vacuum Sealer Machine ভ্যাকুয়াম সিলার মেশিন wholesale Bangladesh paikari পাইকারি vacuum sealer wholesale Bangladesh vacuum sealer paikari ভ্যাকুয়াম সিলার পাইকারি দাম food vacuum sealer Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar packaging/household wholesale, Old Dhaka / Motalib Plaza check"
+},
+{
+  "id": 98,
+  "name": "৩-ইন-১ ওয়্যারলেস চার্জার স্ট্যান্ড",
+  "en": "3-in-1 Wireless Charger Stand",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,600–1,750",
+  "marketPrice": "৳2,550–3,299",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool mobile accessories / Gulistan mobile accessories check, Dhaka",
+  "features": [
+    "Phone+watch+earbuds ek sathe wireless charge stand",
+    "Bochor-shesh gift + desk sajano",
+    "Watch puck compatibility + adapter box-e ace kina clear"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "3-in-1 Wireless Charger Stand (৩-ইন-১ ওয়্যারলেস চার্জার স্ট্যান্ড) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,600–1,750, market price ৳2,550–3,299. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool mobile accessories / Gulistan mobile accessories check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-98.svg",
+  "keywords": "3-in-1 Wireless Charger Stand ৩-ইন-১ ওয়্যারলেস চার্জার স্ট্যান্ড wholesale Bangladesh paikari পাইকারি 3 in 1 wireless charger wholesale Bangladesh wireless charger paikari ওয়্যারলেস চার্জার পাইকারি দাম year end gift gadget Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool mobile accessories / Gulistan mobile accessories check, Dhaka"
+},
+{
+  "id": 99,
+  "name": "কর্ডলেস ইলেকট্রিক এয়ার ডাস্টার",
+  "en": "Cordless Electric Air Duster",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳1,350–1,500",
+  "marketPrice": "৳2,459–2,800",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool / BCS Computer City IDB Agargaon, Dhaka",
+  "features": [
+    "Cordless electric air duster, turbo hawa",
+    "PC/keyboard/camera deep-clean, shit-e dhula",
+    "RPM/battery model onujayi, chul shukano fan hisebe sell nah"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Cordless Electric Air Duster (কর্ডলেস ইলেকট্রিক এয়ার ডাস্টার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,350–1,500, market price ৳2,459–2,800. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool / BCS Computer City IDB Agargaon, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-99.svg",
+  "keywords": "Cordless Electric Air Duster কর্ডলেস ইলেকট্রিক এয়ার ডাস্টার wholesale Bangladesh paikari পাইকারি electric air duster wholesale Bangladesh air duster paikari price এয়ার ডাস্টার পাইকারি PC cleaning gadget Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / BCS Computer City IDB Agargaon, Dhaka"
+},
+{
+  "id": 100,
+  "name": "ওয়াইফাই গ্যাস লিক ডিটেক্টর",
+  "en": "WiFi Gas Leak Detector",
+  "category": "Gadgets & Mobile Accessories",
+  "price": "৳950–1,050",
+  "marketPrice": "৳1,600–2,800",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Nawabpur electrical wholesale, Old Dhaka / BD safety importer warranty shoho",
+  "features": [
+    "WiFi gas leak detector, app alert model onujayi",
+    "Shit-e bondho rannaghor-e gas safety",
+    "LPG na natural gas + bosanor uchchota clear, certification chara guarantee claim nah"
+  ],
+  "audience": "Gadget/home safety online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "WiFi Gas Leak Detector (ওয়াইফাই গ্যাস লিক ডিটেক্টর) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳950–1,050, market price ৳1,600–2,800. MOQ 20 pcs. Best jaga: Nawabpur electrical wholesale, Old Dhaka / BD safety importer warranty shoho. Estimate — quotation-e final.",
+  "image": "/products/product-100.svg",
+  "keywords": "WiFi Gas Leak Detector ওয়াইফাই গ্যাস লিক ডিটেক্টর wholesale Bangladesh paikari পাইকারি gas leak detector wholesale Bangladesh gas detector paikari গ্যাস লিক ডিটেক্টর পাইকারি দাম kitchen safety Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nawabpur electrical wholesale, Old Dhaka / BD safety importer warranty shoho"
+},
+{
+  "id": 101,
+  "name": "হিটেড নি মাসাজার",
+  "en": "Heated Knee Massager Brace",
+  "category": "Beauty Tools",
+  "price": "৳2,000–2,200",
+  "marketPrice": "৳3,560–4,999",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Chawkbazar personal-care wholesale, Old Dhaka / China bulk",
+  "features": [
+    "Heated knee massager brace, gorom compress + vibration",
+    "Shit-e boyoskoder hatu shokto/betha",
+    "Rog sarano claim nah, ekta na jora + temperature limit clear"
+  ],
+  "audience": "Beauty/personal-care online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Heated Knee Massager Brace (হিটেড নি মাসাজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳2,000–2,200, market price ৳3,560–4,999. MOQ 12 pcs. Best jaga: Chawkbazar personal-care wholesale, Old Dhaka / China bulk. Estimate — quotation-e final.",
+  "image": "/products/product-101.svg",
+  "keywords": "Heated Knee Massager Brace হিটেড নি মাসাজার wholesale Bangladesh paikari পাইকারি knee massager wholesale Bangladesh heated knee massager paikari নি মাসাজার পাইকারি দাম শীতের ব্যথা গ্যাজেট wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar personal-care wholesale, Old Dhaka / China bulk"
+},
+{
+  "id": 102,
+  "name": "হিটেড আই মাসাজার",
+  "en": "Rechargeable Heated Eye Massager",
+  "category": "Beauty Tools",
+  "price": "৳1,650–1,850",
+  "marketPrice": "৳2,990–3,490",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Motalib Plaza Hatirpool gadget dokan / Chawkbazar personal-care check, Dhaka",
+  "features": [
+    "Rechargeable heated eye massager",
+    "Screen-er kaj, ghum-er age chokh gorom compress",
+    "Chokher rog/glaucoma/operation thakle doctor chara use nah warning"
+  ],
+  "audience": "Beauty/personal-care online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Heated Eye Massager (হিটেড আই মাসাজার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳1,650–1,850, market price ৳2,990–3,490. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool gadget dokan / Chawkbazar personal-care check, Dhaka. Estimate — quotation-e final.",
+  "image": "/products/product-102.svg",
+  "keywords": "Rechargeable Heated Eye Massager হিটেড আই মাসাজার wholesale Bangladesh paikari পাইকারি eye massager wholesale Bangladesh heated eye massager paikari আই মাসাজার পাইকারি দাম eye massager Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool gadget dokan / Chawkbazar personal-care check, Dhaka"
+},
+{
+  "id": 103,
+  "name": "রিচার্জেবল বেবি বোতল ওয়ার্মার",
+  "en": "Rechargeable Baby Bottle Warmer",
+  "category": "Home & Kitchen",
+  "price": "৳950–1,050",
+  "marketPrice": "৳1,550–1,950",
+  "priceNote": "Estimate — quotation-e final",
+  "location": "Mitford baby-item importer, Dhaka / Chawkbazar baby goods check",
+  "features": [
+    "Rechargeable baby bottle warmer sleeve",
+    "Shit-e rate bacchar dudh gorom, travel feeder",
+    "Bottle size + temperature setting clear"
+  ],
+  "audience": "Baby/home online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Baby Bottle Warmer (রিচার্জেবল বেবি বোতল ওয়ার্মার) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳950–1,050, market price ৳1,550–1,950. MOQ 20 pcs. Best jaga: Mitford baby-item importer, Dhaka / Chawkbazar baby goods check. Estimate — quotation-e final.",
+  "image": "/products/product-103.svg",
+  "keywords": "Rechargeable Baby Bottle Warmer রিচার্জেবল বেবি বোতল ওয়ার্মার wholesale Bangladesh paikari পাইকারি baby bottle warmer wholesale Bangladesh feeder warmer paikari বেবি বোতল ওয়ার্মার পাইকারি দাম শীতের বেবি পণ্য wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer, Dhaka / Chawkbazar baby goods check"
 }
 ];
