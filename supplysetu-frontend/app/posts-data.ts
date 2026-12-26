@@ -15,6 +15,46 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    "id": "blog-2026-12-26-led-flashlight-paiki",
+    "image": "/posts/blog-led-flashlight.svg",
+    "type": "blog",
+    "title": "শীতের সন্ধ্যায় রিচার্জেবল LED ফ্ল্যাশলাইট পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
+    "titleEn": "Rechargeable LED flashlight wholesale buying guide for online sellers in Bangladesh",
+    "date": "2026-12-26",
+    "category": "Seller Guide",
+    "excerpt": "শীতে দিন ছোট, সন্ধ্যা নামে তাড়াতাড়ি, আর কুয়াশায় আলোর দরকার বাড়ে। পাইকারি ফ্ল্যাশলাইট (rechargeable flashlight wholesale Bangladesh) কেনার আগে ব্যাটারি, আলো ও বডি আর প্যাকেজিং — এই ৩টা দেখুন।",
+    "body": [
+      "শীতে দিন ছোট, সন্ধ্যা নামে তাড়াতাড়ি, আর কুয়াশায় গ্রাম-শহরের রাস্তায় আলোর দরকার বাড়ে। তাই ডিসেম্বর–জানুয়ারিতে রিচার্জেবল LED ফ্ল্যাশলাইট অনলাইনে ভালো চলে — হালকা পণ্য, ডেলিভারি খরচ কম, আর ভিডিওতে আলোর জোরটা সহজে দেখানো যায়।",
+      "পাইকারি কেনার সময় ৩টা জিনিস দেখুন:",
+      "১. ব্যাটারি আর চার্জ: কতক্ষণ ব্যাকআপ দেয়, USB/Type-C চার্জ হয় কিনা, ব্যাটারি ডিসপ্লে আছে কিনা — কোটেশনে স্পষ্ট লিখে নিন। পেজে যা লিখবেন, পণ্যে ঠিক তাই থাকতে হবে, নাহলে রিটার্ন বাড়বে।",
+      "২. আলো আর বডি: জুম/ফোকাস হয় কিনা, বডি মজবুত কিনা, সুইচ ঠিকমতো কাজ করে কিনা — স্যাম্পল হাতে নিয়ে অন্ধকারে টেস্ট করুন। শুধু বাক্সের লেখা দেখে বড় স্টক নেবেন না।",
+      "৩. প্যাকেজিং আর ওয়ারেন্টি: চার্জিং কেবলসহ আলাদা বাক্সে থাকলে ডেলিভারিতে পণ্য নিরাপদ থাকে। নষ্ট পণ্য বদলির নিয়ম সাপ্লায়ারের সঙ্গে আগে ঠিক করে নিন। প্রথমে ছোট ব্যাচে টেস্ট করে, রিভিউ দেখে তারপর বড় স্টক নিন।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে শীতের পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।"
+    ],
+    "keywords": "পাইকারি ফ্ল্যাশলাইট, rechargeable flashlight wholesale Bangladesh, LED টর্চ পাইকারি, wholesale Bangladesh, শীতের পণ্য পাইকারি"
+  },
+  {
+    "id": "news-2026-12-26-cod-returns-sellsull",
+    "image": "/posts/news-cod-returns.svg",
+    "type": "news",
+    "title": "২০২৬-এ অনলাইন অর্ডারের ৯৪% ক্যাশ অন ডেলিভারি, পাঠানো পার্সেলের ১২.৭% ফেরত — Sellsull রিপোর্ট",
+    "titleEn": "94% of online orders cash on delivery, 12.7% parcels returned in Bangladesh 2026 Sellsull report",
+    "date": "2026-12-26",
+    "category": "Market Update",
+    "excerpt": "Sellsull-এর Bangladesh E-commerce Report 2026 অনুযায়ী তাদের ২০২টি শপের অর্ডারের ৯৪% ছিল ক্যাশ অন ডেলিভারি, আর পাঠানো COD পার্সেলের ১২.৭% ফেরত এসেছে।",
+    "body": [
+      "বাংলাদেশের অনলাইন বিক্রির নতুন চিত্র উঠে এসেছে Sellsull-এর Bangladesh E-commerce Report 2026-এ। রিপোর্টে তাদের প্ল্যাটফর্মের ২০২টি অনলাইন শপের ৪৯,৩৭২টি অর্ডার বিশ্লেষণ করা হয়েছে (১ জানুয়ারি–২২ ডিসেম্বর ২০২৬)। এর মধ্যে ৯৪% অর্ডারই ছিল ক্যাশ অন ডেলিভারি (COD)।",
+      "রিপোর্ট অনুযায়ী, পাঠানো COD পার্সেলের ১২.৭% ফেরত এসেছে। অর্ডারের দাম বাড়লে ফেরতের হারও বেড়েছে: ১,০০০ টাকার নিচে প্রায় ১০%, ১,০০০–২,০০০ টাকায় ১৭.৭% এবং ২,০০০–৫,০০০ টাকায় ২৭.৪%। তবে মনে রাখতে হবে, এটা শুধু Sellsull-এর শপগুলোর তথ্য, পুরো বাংলাদেশের বাজারের হিসাব নয় — বড় শপগুলোর ওজন এতে বেশি।",
+      "অনলাইন সেলারদের জন্য শিক্ষা: COD-ই এখনো মূল ভরসা, তাই দামি পণ্যে অর্ডার confirm করা, ঠিকানা যাচাই আর ডেলিভারির আগে কল করা জরুরি। পাইকারি কেনার সময়ও রিটার্নের এই খরচ হিসাব করে দাম ঠিক করুন — শুধু কেনা দাম দেখলে লাভের হিসাব মিলবে না।",
+      "Source link: https://sellsull.com/blog/bangladesh-ecommerce-report-2026"
+    ],
+    "keywords": "ক্যাশ অন ডেলিভারি, COD Bangladesh, parcel return rate, ecommerce Bangladesh 2026, wholesale Bangladesh",
+    "source": {
+      "label": "Sellsull, Bangladesh E-commerce Report 2026",
+      "url": "https://sellsull.com/blog/bangladesh-ecommerce-report-2026"
+    }
+  },
+  {
     id: "blog-2026-12-25-baby-warm-snow-shoes-paiki",
     image: "/posts/blog-baby-snow-shoes.svg",
     type: "blog",
