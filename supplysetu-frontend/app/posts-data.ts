@@ -15,6 +15,46 @@ export type Post = {
 // Protidin notun post ekhane add hobe (Blogs + News), cover image shoho. Newest first.
 export const postsData: Post[] = [
   {
+    "id": "blog-2026-12-27-power-bank-paiki",
+    "image": "/posts/blog-power-bank.svg",
+    "type": "blog",
+    "title": "বছর-শেষের ভ্রমণে পাওয়ার ব্যাংক পাইকারি কিনবেন যেভাবে — অনলাইন সেলারদের গাইড",
+    "titleEn": "Power bank wholesale buying guide for year-end travel, online sellers Bangladesh",
+    "date": "2026-12-27",
+    "category": "Seller Guide",
+    "excerpt": "ডিসেম্বরের শেষে ভ্রমণ বাড়ে, সঙ্গে বাড়ে পাওয়ার ব্যাংকের চাহিদা। পাইকারি পাওয়ার ব্যাংক (power bank wholesale Bangladesh) কেনার আগে আসল ক্যাপাসিটি, ফাস্ট চার্জিং আর ওয়ারেন্টি — এই ৩টা দেখুন।",
+    "body": [
+      "ডিসেম্বরের শেষে ভ্রমণ, গ্রামের বাড়ি যাওয়া আর লম্বা জার্নি বাড়ে — সঙ্গে বাড়ে পাওয়ার ব্যাংকের চাহিদা। হালকা পণ্য, ভিডিওতে চার্জিং স্পিড সহজে দেখানো যায়, আর ক্যাশ অন ডেলিভারিতে ভালো চলে। তাই অনলাইন সেলারদের জন্য পাওয়ার ব্যাংক এখন ভালো পাইকারি পণ্য হতে পারে।",
+      "পাইকারি কেনার সময় ৩টা জিনিস দেখুন:",
+      "১. আসল ক্যাপাসিটি: বাক্সে 10000mAh লেখা থাকলেই হবে না — স্যাম্পল দিয়ে ফোন কয়বার ফুল চার্জ হয় টেস্ট করুন। পেজে যা লিখবেন, পণ্যে ঠিক তাই থাকতে হবে, নাহলে রিটার্ন বাড়বে।",
+      "২. ফাস্ট চার্জিং আর পোর্ট: Type-C ইনপুট/আউটপুট আছে কিনা, কত ওয়াট ফাস্ট চার্জ সাপোর্ট করে — কোটেশনে স্পষ্ট লিখে নিন। কেবল সঙ্গে আছে কিনা তাও জেনে নিন।",
+      "৩. ওয়ারেন্টি আর বদলি: ব্যাটারি পণ্যে নষ্ট হওয়ার ঝুঁকি থাকে। নষ্ট পণ্য বদলির নিয়ম সাপ্লায়ারের সঙ্গে আগে ঠিক করে নিন। প্রথমে ছোট ব্যাচে টেস্ট করে, রিভিউ দেখে তারপর বড় স্টক নিন।",
+      "ভালো দামে কিনতে middleman ছাড়া সরাসরি manufacturer/importer-এর কাছ থেকে কোটেশন নিন। SupplySetu-তে পাইকারি পণ্য দেখে কোটেশন রিকোয়েস্ট পাঠাতে পারবেন: https://supplysetu.pages.dev — ওয়েবসাইটের দাম estimate, আসল দাম কোটেশনে confirm হবে।"
+    ],
+    "keywords": "পাইকারি পাওয়ার ব্যাংক, power bank wholesale Bangladesh, 10000mAh power bank পাইকারি, wholesale Bangladesh"
+  },
+  {
+    "id": "news-2026-12-27-benapole-import-export-closed",
+    "image": "/posts/news-benapole-closed.svg",
+    "type": "news",
+    "title": "বেনাপোলে ২৭–২৮ ডিসেম্বর আমদানি-রপ্তানি বন্ধ — ভারত থেকে পণ্য আনা সেলারদের সতর্কতা",
+    "titleEn": "Benapole import export suspended 27-28 December 2026, warning for sellers importing from India",
+    "date": "2026-12-27",
+    "category": "Market Update",
+    "excerpt": "বেনাপোল কাস্টমস হাউস দিয়ে ২৭ ও ২৮ ডিসেম্বর ২০২৬ আমদানি-রপ্তানি বন্ধ থাকবে বলে জানিয়েছে বেনাপোল সিঅ্যান্ডএফ এজেন্টস অ্যাসোসিয়েশন।",
+    "body": [
+      "বেনাপোল কাস্টমস হাউস দিয়ে ২৭ ও ২৮ ডিসেম্বর ২০২৬ আমদানি-রপ্তানি কার্যক্রম বন্ধ থাকবে বলে জানিয়েছে বেনাপোল সিঅ্যান্ডএফ এজেন্টস অ্যাসোসিয়েশন। ২৬ ডিসেম্বর এই ঘোষণা দেওয়া হয়, The Business Standard-এর প্রতিবেদনে বলা হয়েছে।",
+      "অ্যাসোসিয়েশনের সাধারণ সম্পাদক মো. এমদাদুল হক লতা জানিয়েছেন, দেশের সার্বিক পরিস্থিতি বিবেচনায় দুই দিন সংশ্লিষ্ট কার্যক্রম বন্ধ থাকবে। পরিস্থিতি স্বাভাবিক হলে কাজ আবার শুরু হবে — অর্থাৎ বন্ধের সময় বাড়তেও পারে।",
+      "যেসব অনলাইন সেলার ভারত থেকে সড়কপথে পণ্য আনেন, তাদের জন্য পরামর্শ: সাপ্লায়ারের কাছে ডেলিভারির নতুন তারিখ জেনে নিন, ক্রেতাদের আগেই জানান, আর এই দুই দিনের জন্য স্টক হাতে রাখুন। দাম বাড়বে কিনা প্রতিবেদনে কিছু বলা হয়নি — শুধু দুই দিনের বিরতি দেখে দাম নিয়ে সিদ্ধান্ত নেওয়া ঠিক হবে না।",
+      "Source link: https://arthalabbd.com/news/benapole-import-export-suspended-27-28-december-c-and-f-agents-association-2026-12-26"
+    ],
+    "keywords": "বেনাপোল, আমদানি রপ্তানি বন্ধ, Benapole import export, India import Bangladesh, wholesale Bangladesh",
+    "source": {
+      "label": "The Business Standard (26 December 2026), ArthaLab report",
+      "url": "https://arthalabbd.com/news/benapole-import-export-suspended-27-28-december-c-and-f-agents-association-2026-12-26"
+    }
+  },
+  {
     "id": "blog-2026-12-26-led-flashlight-paiki",
     "image": "/posts/blog-led-flashlight.svg",
     "type": "blog",
