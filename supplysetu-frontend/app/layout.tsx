@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
 import { catalogProductsData } from "./products-data";
 
@@ -96,6 +97,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="bn">
       <body>
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-Z1KQ0T7J7E" strategy="afterInteractive" />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-Z1KQ0T7J7E');`}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
