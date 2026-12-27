@@ -2126,5 +2126,215 @@ export const catalogProductsData: CatalogProduct[] = [
   "description": "Electric Baby Nasal Aspirator (বেবি নাক পরিষ্কারক) — Bangladesh online seller-der jonno wholesale product. Paikari price ৳420–470, market price ৳790–1,300. MOQ 50 pcs. Best jaga: Mitford baby-item importer check / Chawkbazar baby goods, Dhaka. Estimate — quotation-e final.",
   "image": "/products/product-113.svg",
   "keywords": "Electric Baby Nasal Aspirator বেবি নাক পরিষ্কারক wholesale Bangladesh paikari পাইকারি baby nasal aspirator wholesale Bangladesh nasal aspirator paikari বেবি নাক পরিষ্কারক পাইকারি দাম শীতের বেবি পণ্য wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Mitford baby-item importer check / Chawkbazar baby goods, Dhaka"
+},
+{
+  "id": 114,
+  "name": "ইলেকট্রিক হিটেড ভেস্ট",
+  "en": "USB Electric Heated Vest 9-Zone",
+  "category": "Gadgets",
+  "price": "৳1,550–1,700",
+  "marketPrice": "৳2,490–2,990",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Motalib Plaza Hatirpool / China importer check",
+  "features": [
+    "9-zone USB heated vest, 3 temperature level",
+    "December shit peak, bike rider/outdoor worker",
+    "Power bank alada kina listing-e clear, size fit confirm"
+  ],
+  "audience": "Winter gadget online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "USB Electric Heated Vest 9-Zone (ইলেকট্রিক হিটেড ভেস্ট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,550–1,700, market price ৳2,490–2,990. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+  "image": "/products/product-114.svg",
+  "keywords": "USB Electric Heated Vest 9-Zone ইলেকট্রিক হিটেড ভেস্ট wholesale Bangladesh paikari পাইকারি heated vest wholesale Bangladesh হিটেড ভেস্ট পাইকারি দাম winter gadget Bangladesh wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+},
+{
+  "id": 115,
+  "name": "স্মার্ট হেলথ রিং",
+  "en": "Smart Health Ring with Display SR08",
+  "category": "Gadgets",
+  "price": "৳1,850–2,000",
+  "marketPrice": "৳3,180–3,500",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Motalib Plaza Hatirpool / Multiplan Center",
+  "features": [
+    "Display smart ring, sleep/step tracking claim",
+    "January fitness resolution + gift demand",
+    "Ring size exchange policy, medical claim nah"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 50,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Smart Health Ring with Display SR08 (স্মার্ট হেলথ রিং) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,850–2,000, market price ৳3,180–3,500. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / Multiplan Center. Estimate — quotation-e final.",
+  "image": "/products/product-115.svg",
+  "keywords": "Smart Health Ring with Display SR08 স্মার্ট হেলথ রিং wholesale Bangladesh paikari পাইকারি smart ring wholesale Bangladesh স্মার্ট রিং পাইকারি দাম health tracker ring BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Multiplan Center"
+},
+{
+  "id": 116,
+  "name": "ফুড ওয়ার্মিং ম্যাট",
+  "en": "Foldable Electric Food Warming Mat",
+  "category": "Home & Kitchen",
+  "price": "৳3,600–3,900",
+  "marketPrice": "৳4,990–5,990",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Chawkbazar Old Dhaka / China importer check",
+  "features": [
+    "Foldable silicone food warming mat, temperature control",
+    "Family dinner/party-te khabar gorom rakha",
+    "220V confirm must, bulky shipping cost beshi"
+  ],
+  "audience": "Home & kitchen online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Foldable Electric Food Warming Mat (ফুড ওয়ার্মিং ম্যাট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳3,600–3,900, market price ৳4,990–5,990. MOQ 20 pcs. Best jaga: Chawkbazar Old Dhaka / China importer check. Estimate — quotation-e final.",
+  "image": "/products/product-116.svg",
+  "keywords": "Foldable Electric Food Warming Mat ফুড ওয়ার্মিং ম্যাট wholesale Bangladesh paikari পাইকারি food warming mat wholesale Bangladesh ফুড ওয়ার্মার পাইকারি foldable warming tray BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar Old Dhaka / China importer check"
+},
+{
+  "id": 117,
+  "name": "পোর্টেবল ইলেকট্রিক বিডেট",
+  "en": "Rechargeable Portable Electric Travel Bidet",
+  "category": "Beauty Tools",
+  "price": "৳1,900–2,100",
+  "marketPrice": "৳2,990–3,490",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Chawkbazar/Mitford personal-care wholesale check",
+  "features": [
+    "USB-C rechargeable travel bidet, foldable nozzle",
+    "Hajj/Umrah + travel demand",
+    "Leak/hygiene return risk, tank size clear"
+  ],
+  "audience": "Personal-care online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Portable Electric Travel Bidet (পোর্টেবল ইলেকট্রিক বিডেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,900–2,100, market price ৳2,990–3,490. MOQ 30 pcs. Best jaga: Chawkbazar/Mitford personal-care wholesale check. Estimate — quotation-e final.",
+  "image": "/products/product-117.svg",
+  "keywords": "Rechargeable Portable Electric Travel Bidet পোর্টেবল ইলেকট্রিক বিডেট wholesale Bangladesh paikari পাইকারি portable bidet wholesale Bangladesh ট্রাভেল বিডেট পাইকারি দাম Hajj travel gadget wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar/Mitford personal-care wholesale check"
+},
+{
+  "id": 118,
+  "name": "এআই স্মার্ট গ্লাস",
+  "en": "AI Smart Glasses Camera+Bluetooth",
+  "category": "Gadgets",
+  "price": "৳2,600–2,800",
+  "marketPrice": "৳7,500–9,999",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Motalib Plaza Hatirpool / Multiplan Center",
+  "features": [
+    "Camera + Bluetooth audio smart glasses, charging case",
+    "Reels/vlog creator, travel, cycling",
+    "Privacy/app/warranty risk, camera quality sample check"
+  ],
+  "audience": "Gadget online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "AI Smart Glasses Camera+Bluetooth (এআই স্মার্ট গ্লাস) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,600–2,800, market price ৳7,500–9,999. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool / Multiplan Center. Estimate — quotation-e final.",
+  "image": "/products/product-118.svg",
+  "keywords": "AI Smart Glasses Camera+Bluetooth এআই স্মার্ট গ্লাস wholesale Bangladesh paikari পাইকারি ai smart glasses wholesale Bangladesh এআই গ্লাস পাইকারি দাম camera glasses BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Multiplan Center"
+},
+{
+  "id": 119,
+  "name": "ইলেকট্রিক স্পিন মপ",
+  "en": "Cordless Electric Spin Mop",
+  "category": "Home & Kitchen",
+  "price": "৳4,900–5,300",
+  "marketPrice": "৳6,990–7,990",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Chawkbazar / Nawabpur Old Dhaka check",
+  "features": [
+    "Cordless electric spin mop, rechargeable",
+    "New-year deep-clean angle",
+    "Bulky, battery/pad koyta clear"
+  ],
+  "audience": "Home online seller",
+  "moq": 12,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Cordless Electric Spin Mop (ইলেকট্রিক স্পিন মপ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳4,900–5,300, market price ৳6,990–7,990. MOQ 12 pcs. Best jaga: Chawkbazar / Nawabpur Old Dhaka check. Estimate — quotation-e final.",
+  "image": "/products/product-119.svg",
+  "keywords": "Cordless Electric Spin Mop ইলেকট্রিক স্পিন মপ wholesale Bangladesh paikari পাইকারি electric mop wholesale Bangladesh ইলেকট্রিক মপ পাইকারি দাম spin mop BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur Old Dhaka check"
+},
+{
+  "id": 120,
+  "name": "ইলেকট্রিক ফুট ফাইল",
+  "en": "Rechargeable Electric Callus Remover",
+  "category": "Beauty Tools",
+  "price": "৳580–650",
+  "marketPrice": "৳470–690",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Chawkbazar/Mitford beauty wholesale check",
+  "features": [
+    "Rechargeable electric callus remover, roller head",
+    "Shit-e paa fata/callus care",
+    "BD market dam kom, upgraded model/display hole valo, labh quotation-e check"
+  ],
+  "audience": "Beauty online seller",
+  "moq": 100,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Electric Callus Remover (ইলেকট্রিক ফুট ফাইল) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳580–650, market price ৳470–690. MOQ 100 pcs. Best jaga: Chawkbazar/Mitford beauty wholesale check. Estimate — quotation-e final.",
+  "image": "/products/product-120.svg",
+  "keywords": "Rechargeable Electric Callus Remover ইলেকট্রিক ফুট ফাইল wholesale Bangladesh paikari পাইকারি electric foot file wholesale Bangladesh ফুট ফাইল পাইকারি দাম callus remover BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar/Mitford beauty wholesale check"
+},
+{
+  "id": 121,
+  "name": "ব্লুটুথ মাংস থার্মোমিটার",
+  "en": "Bluetooth Wireless Meat Thermometer",
+  "category": "Home & Kitchen",
+  "price": "৳1,650–1,800",
+  "marketPrice": "৳2,490–2,990",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Chawkbazar kitchen wholesale / China importer check",
+  "features": [
+    "Bluetooth wireless meat thermometer probe",
+    "BBQ/restaurant B2B niche demand",
+    "Probe range + app support confirm"
+  ],
+  "audience": "Kitchen/BBQ online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Bluetooth Wireless Meat Thermometer (ব্লুটুথ মাংস থার্মোমিটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,650–1,800, market price ৳2,490–2,990. MOQ 30 pcs. Best jaga: Chawkbazar kitchen wholesale / China importer check. Estimate — quotation-e final.",
+  "image": "/products/product-121.svg",
+  "keywords": "Bluetooth Wireless Meat Thermometer ব্লুটুথ মাংস থার্মোমিটার wholesale Bangladesh paikari পাইকারি meat thermometer wholesale Bangladesh মাংস থার্মোমিটার পাইকারি BBQ gadget BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar kitchen wholesale / China importer check"
+},
+{
+  "id": 122,
+  "name": "স্মার্ট কার্টেন রোবট",
+  "en": "Smart Curtain Opener Robot Tuya",
+  "category": "Gadgets",
+  "price": "৳3,900–4,200",
+  "marketPrice": "৳5,990–6,990",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Multiplan Center / Motalib Plaza smart-home check",
+  "features": [
+    "Tuya smart curtain opener robot, app control",
+    "Premium flat smart-home upgrade",
+    "Rod compatibility confirm, return risk"
+  ],
+  "audience": "Smart-home online seller",
+  "moq": 20,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Smart Curtain Opener Robot Tuya (স্মার্ট কার্টেন রোবট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳3,900–4,200, market price ৳5,990–6,990. MOQ 20 pcs. Best jaga: Multiplan Center / Motalib Plaza smart-home check. Estimate — quotation-e final.",
+  "image": "/products/product-122.svg",
+  "keywords": "Smart Curtain Opener Robot Tuya স্মার্ট কার্টেন রোবট wholesale Bangladesh paikari পাইকারি smart curtain opener Bangladesh স্মার্ট কার্টেন পাইকারি দাম smart home BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Multiplan Center / Motalib Plaza smart-home check"
+},
+{
+  "id": 123,
+  "name": "ইলেকট্রিক হিটেড মোজা",
+  "en": "Rechargeable Electric Heated Socks",
+  "category": "Gadgets",
+  "price": "৳2,700–2,900",
+  "marketPrice": "৳3,990–4,490",
+  "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+  "location": "Motalib Plaza Hatirpool / China importer check",
+  "features": [
+    "Rechargeable heated socks, battery pack",
+    "Shit-e paa gorom, bike rider/boyosko",
+    "January pore stock risk, battery life clear"
+  ],
+  "audience": "Winter gadget online seller",
+  "moq": 30,
+  "stock": "Quotation-e confirm hbe",
+  "description": "Rechargeable Electric Heated Socks (ইলেকট্রিক হিটেড মোজা) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,700–2,900, market price ৳3,990–4,490. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+  "image": "/products/product-123.svg",
+  "keywords": "Rechargeable Electric Heated Socks ইলেকট্রিক হিটেড মোজা wholesale Bangladesh paikari পাইকারি heated socks wholesale Bangladesh হিটেড মোজা পাইকারি দাম winter socks BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
 }
 ];
