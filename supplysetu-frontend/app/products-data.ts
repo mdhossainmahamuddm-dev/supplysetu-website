@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (123 products, updated 27 Dec 2026).
+// SupplySetu wholesale catalog (132 products, updated 29 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -2556,5 +2556,195 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Rechargeable Electric Heated Socks (ইলেকট্রিক হিটেড মোজা) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,700–2,900, market price ৳3,990–4,490. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
     "image": "/products/product-123.svg",
     "keywords": "Rechargeable Electric Heated Socks ইলেকট্রিক হিটেড মোজা wholesale Bangladesh paikari পাইকারি heated socks wholesale Bangladesh হিটেড মোজা পাইকারি দাম winter socks BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+}
+,
+{
+    "id": 124,
+    "name": "ইউএসবি হিটেড ইনসোল",
+    "en": "USB Electric Heated Insoles",
+    "category": "Gadgets",
+    "price": "৳620–690",
+    "marketPrice": "৳990–1,190",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / China importer check",
+    "features": [
+        "Cut-to-fit USB heated insoles",
+        "USB/power bank lagbe, battery model na",
+        "Shit-e bike rider/boyosko paa gorom"
+    ],
+    "audience": "Winter gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "USB Electric Heated Insoles (ইউএসবি হিটেড ইনসোল) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳620–690, market price ৳990–1,190. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+    "image": "/products/product-124.svg",
+    "keywords": "USB Electric Heated Insoles ইউএসবি হিটেড ইনসোল wholesale Bangladesh paikari পাইকারি heated insoles wholesale Bangladesh হিটেড ইনসোল পাইকারি দাম usb foot warmer BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+},
+{
+    "id": 125,
+    "name": "স্মার্ট পশ্চার কারেক্টর",
+    "en": "Smart Posture Corrector with Vibration Sensor",
+    "category": "Gadgets",
+    "price": "৳750–820",
+    "marketPrice": "৳1,190–1,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / China importer check",
+    "features": [
+        "Adjustable strap, vibration reminder",
+        "USB rechargeable, model onujayi battery",
+        "Medical claim na, posture reminder"
+    ],
+    "audience": "Office/student product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Smart Posture Corrector with Vibration Sensor (স্মার্ট পশ্চার কারেক্টর) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳750–820, market price ৳1,190–1,490. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+    "image": "/products/product-125.svg",
+    "keywords": "Smart Posture Corrector with Vibration Sensor স্মার্ট পশ্চার কারেক্টর wholesale Bangladesh paikari পাইকারি smart posture corrector wholesale Bangladesh পশ্চার কারেক্টর পাইকারি দাম vibration posture belt BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+},
+{
+    "id": 126,
+    "name": "ইলেকট্রিক গুয়া শা ফেস ম্যাসাজার",
+    "en": "Electric Gua Sha Facial Massager",
+    "category": "Beauty Tools",
+    "price": "৳1,150–1,280",
+    "marketPrice": "৳1,790–2,190",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty tools check",
+    "features": [
+        "Heat + vibration facial massager",
+        "USB rechargeable, level model onujayi",
+        "Kom level theke suru, guarantee claim na"
+    ],
+    "audience": "Beauty tools online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Gua Sha Facial Massager (ইলেকট্রিক গুয়া শা ফেস ম্যাসাজার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,280, market price ৳1,790–2,190. MOQ 30 pcs. Best jaga: Chawkbazar / Mitford beauty tools check. Estimate — quotation-e final.",
+    "image": "/products/product-126.svg",
+    "keywords": "Electric Gua Sha Facial Massager ইলেকট্রিক গুয়া শা ফেস ম্যাসাজার wholesale Bangladesh paikari পাইকারি electric gua sha wholesale Bangladesh গুয়া শা ম্যাসাজার পাইকারি দাম facial massager BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty tools check"
+},
+{
+    "id": 127,
+    "name": "অটোমেটিক ইলেকট্রিক ক্যান ওপেনার",
+    "en": "Automatic Electric Can Opener One-Touch",
+    "category": "Home & Kitchen",
+    "price": "৳950–1,020",
+    "marketPrice": "৳1,490–1,790",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "One-touch automatic can opener",
+        "Canned food/jar buyer niche",
+        "Battery/USB type quotation-e confirm"
+    ],
+    "audience": "Kitchen gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Automatic Electric Can Opener One-Touch (অটোমেটিক ইলেকট্রিক ক্যান ওপেনার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳950–1,020, market price ৳1,490–1,790. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-127.svg",
+    "keywords": "Automatic Electric Can Opener One-Touch অটোমেটিক ইলেকট্রিক ক্যান ওপেনার wholesale Bangladesh paikari পাইকারি electric can opener wholesale Bangladesh ক্যান ওপেনার পাইকারি দাম automatic tin opener BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 128,
+    "name": "ইলেকট্রিক পাম্পসহ ভ্যাকুয়াম স্টোরেজ ব্যাগ সেট",
+    "en": "Vacuum Storage Bag Set with Electric Pump",
+    "category": "Home & Kitchen",
+    "price": "৳1,350–1,480",
+    "marketPrice": "৳1,990–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar household wholesale check",
+    "features": [
+        "Electric pump shoho vacuum bag set",
+        "Lep/kombol/sweater storage",
+        "Bag count+size quotation-e confirm"
+    ],
+    "audience": "Home storage online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Vacuum Storage Bag Set with Electric Pump (ইলেকট্রিক পাম্পসহ ভ্যাকুয়াম স্টোরেজ ব্যাগ সেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,350–1,480, market price ৳1,990–2,490. MOQ 50 pcs. Best jaga: Chawkbazar household wholesale check. Estimate — quotation-e final.",
+    "image": "/products/product-128.svg",
+    "keywords": "Vacuum Storage Bag Set with Electric Pump ইলেকট্রিক পাম্পসহ ভ্যাকুয়াম স্টোরেজ ব্যাগ সেট wholesale Bangladesh paikari পাইকারি vacuum storage bag wholesale Bangladesh ভ্যাকুয়াম ব্যাগ পাইকারি দাম quilt storage bag BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar household wholesale check"
+},
+{
+    "id": 129,
+    "name": "পোষা প্রাণীর ইলেকট্রিক নখ গ্রাইন্ডার",
+    "en": "Electric Pet Nail Grinder Low Noise",
+    "category": "Home & Kitchen",
+    "price": "৳650–720",
+    "marketPrice": "৳990–1,300",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar pet product check",
+    "features": [
+        "Low-noise electric pet nail grinder",
+        "Cat/dog nail care",
+        "Pet ovvas guide, sound clear"
+    ],
+    "audience": "Pet product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Pet Nail Grinder Low Noise (পোষা প্রাণীর ইলেকট্রিক নখ গ্রাইন্ডার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳650–720, market price ৳990–1,300. MOQ 50 pcs. Best jaga: Chawkbazar pet product check. Estimate — quotation-e final.",
+    "image": "/products/product-129.svg",
+    "keywords": "Electric Pet Nail Grinder Low Noise পোষা প্রাণীর ইলেকট্রিক নখ গ্রাইন্ডার wholesale Bangladesh paikari পাইকারি pet nail grinder wholesale Bangladesh পেট নখ গ্রাইন্ডার পাইকারি দাম cat nail trimmer BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar pet product check"
+},
+{
+    "id": 130,
+    "name": "মিনি ইলেকট্রিক রসুন চপার",
+    "en": "Mini Electric Garlic Chopper 250ml",
+    "category": "Home & Kitchen",
+    "price": "৳780–850",
+    "marketPrice": "৳1,190–1,390",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "250ml USB rechargeable chopper",
+        "Garlic/onion/ginger choto poriman",
+        "Blade dhowa o charge clear"
+    ],
+    "audience": "Kitchen gadget online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Electric Garlic Chopper 250ml (মিনি ইলেকট্রিক রসুন চপার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳780–850, market price ৳1,190–1,390. MOQ 100 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-130.svg",
+    "keywords": "Mini Electric Garlic Chopper 250ml মিনি ইলেকট্রিক রসুন চপার wholesale Bangladesh paikari পাইকারি electric garlic chopper wholesale Bangladesh রসুন চপার পাইকারি দাম mini food chopper BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 131,
+    "name": "হ্যান্ডহেল্ড মিনি সেলাই মেশিন",
+    "en": "Handheld Mini Electric Sewing Machine",
+    "category": "Home & Kitchen",
+    "price": "৳720–800",
+    "marketPrice": "৳990–1,290",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "Handheld choto selai repair",
+        "Single-thread, mota kapor/jeans na",
+        "Demo-te limit clear"
+    ],
+    "audience": "Home utility online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Handheld Mini Electric Sewing Machine (হ্যান্ডহেল্ড মিনি সেলাই মেশিন) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳720–800, market price ৳990–1,290. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-131.svg",
+    "keywords": "Handheld Mini Electric Sewing Machine হ্যান্ডহেল্ড মিনি সেলাই মেশিন wholesale Bangladesh paikari পাইকারি handheld sewing machine wholesale Bangladesh মিনি সেলাই মেশিন পাইকারি দাম handy stitch BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 132,
+    "name": "ফিঙ্গারপ্রিন্ট স্মার্ট তালা",
+    "en": "Fingerprint Smart Padlock USB Rechargeable",
+    "category": "Gadgets",
+    "price": "৳1,020–1,100",
+    "marketPrice": "৳1,150–1,350",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / China importer check",
+    "features": [
+        "Fingerprint unlock, USB rechargeable",
+        "School/gym locker niche",
+        "Battery sesh backup quotation-e confirm"
+    ],
+    "audience": "Smart gadget online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Fingerprint Smart Padlock USB Rechargeable (ফিঙ্গারপ্রিন্ট স্মার্ট তালা) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,020–1,100, market price ৳1,150–1,350. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+    "image": "/products/product-132.svg",
+    "keywords": "Fingerprint Smart Padlock USB Rechargeable ফিঙ্গারপ্রিন্ট স্মার্ট তালা wholesale Bangladesh paikari পাইকারি fingerprint padlock wholesale Bangladesh ফিঙ্গারপ্রিন্ট তালা পাইকারি দাম smart lock BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
 }
 ];
