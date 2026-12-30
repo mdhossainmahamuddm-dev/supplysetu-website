@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (132 products, updated 29 Dec 2026).
+// SupplySetu wholesale catalog (142 products, updated 30 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -2746,5 +2746,216 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Fingerprint Smart Padlock USB Rechargeable (ফিঙ্গারপ্রিন্ট স্মার্ট তালা) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,020–1,100, market price ৳1,150–1,350. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
     "image": "/products/product-132.svg",
     "keywords": "Fingerprint Smart Padlock USB Rechargeable ফিঙ্গারপ্রিন্ট স্মার্ট তালা wholesale Bangladesh paikari পাইকারি fingerprint padlock wholesale Bangladesh ফিঙ্গারপ্রিন্ট তালা পাইকারি দাম smart lock BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+}
+,
+{
+    "id": 133,
+    "name": "এআই ট্রান্সলেশন ইয়ারবাড",
+    "en": "AI Real-Time Translation Earbuds",
+    "category": "Gadgets",
+    "price": "৳820–900",
+    "marketPrice": "৳1,250–1,699",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / China importer check",
+    "features": [
+        "App diye real-time translation, model onujayi",
+        "Bangla support + free kina sample test must",
+        "ENC call, charging case"
+    ],
+    "audience": "Travel/business gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "AI Real-Time Translation Earbuds (এআই ট্রান্সলেশন ইয়ারবাড) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳820–900, market price ৳1,250–1,699. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+    "image": "/products/product-133.svg",
+    "keywords": "AI Real-Time Translation Earbuds এআই ট্রান্সলেশন ইয়ারবাড wholesale Bangladesh paikari পাইকারি ai translation earbuds wholesale Bangladesh এআই ইয়ারবাড পাইকারি দাম translator earbuds BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+},
+{
+    "id": 134,
+    "name": "পোর্টেবল এসপ্রেসো মেকার",
+    "en": "Portable USB Electric Espresso Maker 3-in-1",
+    "category": "Home & Kitchen",
+    "price": "৳3,050–3,350",
+    "marketPrice": "৳4,990–5,930",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "Capsule + ground coffee mode",
+        "USB rechargeable, self-heating model onujayi",
+        "Capsule paoa jay kina clear"
+    ],
+    "audience": "Coffee/travel product online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Portable USB Electric Espresso Maker 3-in-1 (পোর্টেবল এসপ্রেসো মেকার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳3,050–3,350, market price ৳4,990–5,930. MOQ 20 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-134.svg",
+    "keywords": "Portable USB Electric Espresso Maker 3-in-1 পোর্টেবল এসপ্রেসো মেকার wholesale Bangladesh paikari পাইকারি portable espresso maker wholesale Bangladesh এসপ্রেসো মেকার পাইকারি দাম travel coffee maker BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 135,
+    "name": "গ্র্যাভিটি লবণ-গোলমরিচ গ্রাইন্ডার সেট",
+    "en": "Gravity Electric Salt & Pepper Grinder Set 2pcs",
+    "category": "Home & Kitchen",
+    "price": "৳1,400–1,550",
+    "marketPrice": "৳1,990–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "Ulta krlei auto grind, LED light",
+        "Coarseness adjust model onujayi",
+        "Dry spice, veja lobon-e jam hote pare"
+    ],
+    "audience": "Kitchen gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Gravity Electric Salt & Pepper Grinder Set 2pcs (গ্র্যাভিটি লবণ-গোলমরিচ গ্রাইন্ডার সেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,400–1,550, market price ৳1,990–2,490. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-135.svg",
+    "keywords": "Gravity Electric Salt & Pepper Grinder Set 2pcs গ্র্যাভিটি লবণ-গোলমরিচ গ্রাইন্ডার সেট wholesale Bangladesh paikari পাইকারি electric salt pepper grinder wholesale Bangladesh গোলমরিচ গ্রাইন্ডার পাইকারি gravity grinder BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 136,
+    "name": "স্মার্ট কাপিং ম্যাসাজার",
+    "en": "Smart Electric Cupping Massager with Red Light",
+    "category": "Beauty Tools",
+    "price": "৳1,020–1,120",
+    "marketPrice": "৳1,590–1,999",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty tools check",
+    "features": [
+        "Suction + heat + red light model onujayi",
+        "USB-C rechargeable, auto timer",
+        "Skin-e dag hote pare, rog sarano claim na"
+    ],
+    "audience": "Wellness product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Smart Electric Cupping Massager with Red Light (স্মার্ট কাপিং ম্যাসাজার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,020–1,120, market price ৳1,590–1,999. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford beauty tools check. Estimate — quotation-e final.",
+    "image": "/products/product-136.svg",
+    "keywords": "Smart Electric Cupping Massager with Red Light স্মার্ট কাপিং ম্যাসাজার wholesale Bangladesh paikari পাইকারি electric cupping massager wholesale Bangladesh কাপিং ম্যাসাজার পাইকারি দাম hijama massager BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty tools check"
+},
+{
+    "id": 137,
+    "name": "সিলিকন এলইডি লাইট থেরাপি মাস্ক",
+    "en": "Silicone LED Red Light Therapy Face Mask",
+    "category": "Beauty Tools",
+    "price": "৳6,250–6,650",
+    "marketPrice": "৳8,990–11,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty tools check",
+    "features": [
+        "Premium soft silicone LED mask",
+        "Salon/premium buyer-er jonno",
+        "Cheap hard-shell theke alada, guarantee claim na"
+    ],
+    "audience": "Premium beauty tools online seller",
+    "moq": 10,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Silicone LED Red Light Therapy Face Mask (সিলিকন এলইডি লাইট থেরাপি মাস্ক) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳6,250–6,650, market price ৳8,990–11,990. MOQ 10 pcs. Best jaga: Chawkbazar / Mitford beauty tools check. Estimate — quotation-e final.",
+    "image": "/products/product-137.svg",
+    "keywords": "Silicone LED Red Light Therapy Face Mask সিলিকন এলইডি লাইট থেরাপি মাস্ক wholesale Bangladesh paikari পাইকারি led light therapy mask wholesale Bangladesh এলইডি ফেস মাস্ক পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty tools check"
+},
+{
+    "id": 138,
+    "name": "কর্ডলেস স্মার্ট জাম্প রোপ",
+    "en": "Cordless Smart Jump Rope with Digital Counter",
+    "category": "Gadgets",
+    "price": "৳580–640",
+    "marketPrice": "৳990–1,190",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / China importer check",
+    "features": [
+        "Cordless ball, digital counter",
+        "January fitness season product",
+        "Calorie hisab estimate"
+    ],
+    "audience": "Fitness product online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Cordless Smart Jump Rope with Digital Counter (কর্ডলেস স্মার্ট জাম্প রোপ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳580–640, market price ৳990–1,190. MOQ 100 pcs. Best jaga: Motalib Plaza Hatirpool / China importer check. Estimate — quotation-e final.",
+    "image": "/products/product-138.svg",
+    "keywords": "Cordless Smart Jump Rope with Digital Counter কর্ডলেস স্মার্ট জাম্প রোপ wholesale Bangladesh paikari পাইকারি smart jump rope wholesale Bangladesh স্মার্ট জাম্প রোপ পাইকারি দাম cordless skipping rope BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / China importer check"
+},
+{
+    "id": 139,
+    "name": "হিটেড ব্লুটুথ স্লিপ মাস্ক",
+    "en": "Heated Bluetooth Sleep Mask with Speakers",
+    "category": "Beauty Tools",
+    "price": "৳1,250–1,350",
+    "marketPrice": "৳1,990–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford check",
+    "features": [
+        "Heat + Bluetooth speaker ekshathe",
+        "Heat auto-off quotation-e confirm",
+        "Ghum-er rog sarano claim na"
+    ],
+    "audience": "Travel/wellness online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Heated Bluetooth Sleep Mask with Speakers (হিটেড ব্লুটুথ স্লিপ মাস্ক) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,250–1,350, market price ৳1,990–2,490. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford check. Estimate — quotation-e final.",
+    "image": "/products/product-139.svg",
+    "keywords": "Heated Bluetooth Sleep Mask with Speakers হিটেড ব্লুটুথ স্লিপ মাস্ক wholesale Bangladesh paikari পাইকারি bluetooth sleep mask wholesale Bangladesh স্লিপ মাস্ক পাইকারি দাম heated eye mask BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford check"
+},
+{
+    "id": 140,
+    "name": "ইলেকট্রিক মোমো-ডাম্পলিং মেকার",
+    "en": "Rechargeable Electric Dumpling Momo Maker",
+    "category": "Home & Kitchen",
+    "price": "৳1,100–1,200",
+    "marketPrice": "৳1,690–1,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "Electric home momo/dumpling maker",
+        "Manual sosta model theke alada",
+        "Dough thickness demo-te clear"
+    ],
+    "audience": "Kitchen gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Electric Dumpling Momo Maker (ইলেকট্রিক মোমো-ডাম্পলিং মেকার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,100–1,200, market price ৳1,690–1,990. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-140.svg",
+    "keywords": "Rechargeable Electric Dumpling Momo Maker ইলেকট্রিক মোমো-ডাম্পলিং মেকার wholesale Bangladesh paikari পাইকারি electric momo maker wholesale Bangladesh মোমো মেকার পাইকারি দাম dumpling maker BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 141,
+    "name": "এআই ভয়েস রেকর্ডার নোট টেকার",
+    "en": "AI Voice Recorder Note Taker 64GB",
+    "category": "Gadgets",
+    "price": "৳5,750–6,150",
+    "marketPrice": "৳8,490–9,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / Multiplan check",
+    "features": [
+        "64GB recording, app transcription model onujayi",
+        "Bangla transcription sample test must",
+        "Subscription fee clear na hole sell na"
+    ],
+    "audience": "Office/student gadget online seller",
+    "moq": 10,
+    "stock": "Quotation-e confirm hbe",
+    "description": "AI Voice Recorder Note Taker 64GB (এআই ভয়েস রেকর্ডার নোট টেকার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳5,750–6,150, market price ৳8,490–9,990. MOQ 10 pcs. Best jaga: Motalib Plaza Hatirpool / Multiplan check. Estimate — quotation-e final.",
+    "image": "/products/product-141.svg",
+    "keywords": "AI Voice Recorder Note Taker 64GB এআই ভয়েস রেকর্ডার নোট টেকার wholesale Bangladesh paikari পাইকারি ai voice recorder wholesale Bangladesh এআই রেকর্ডার পাইকারি দাম meeting note taker BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Multiplan check"
+},
+{
+    "id": 142,
+    "name": "পোষা প্রাণীর হিটিং প্যাড",
+    "en": "Electric Pet Heating Pad with Thermostat",
+    "category": "Home & Kitchen",
+    "price": "৳1,550–1,750",
+    "marketPrice": "৳2,390–2,890",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar pet product check",
+    "features": [
+        "Thermostat shoho pet heating pad",
+        "Anti-bite cable + auto-off safety must",
+        "Shit-er window choto, stock bujhe"
+    ],
+    "audience": "Pet product online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Pet Heating Pad with Thermostat (পোষা প্রাণীর হিটিং প্যাড) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,550–1,750, market price ৳2,390–2,890. MOQ 30 pcs. Best jaga: Chawkbazar pet product check. Estimate — quotation-e final.",
+    "image": "/products/product-142.svg",
+    "keywords": "Electric Pet Heating Pad with Thermostat পোষা প্রাণীর হিটিং প্যাড wholesale Bangladesh paikari পাইকারি pet heating pad wholesale Bangladesh বিড়ালের হিটিং প্যাড পাইকারি দাম winter pet product BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar pet product check"
 }
 ];
