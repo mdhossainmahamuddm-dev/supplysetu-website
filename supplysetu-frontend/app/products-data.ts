@@ -2957,5 +2957,215 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Electric Pet Heating Pad with Thermostat (পোষা প্রাণীর হিটিং প্যাড) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,550–1,750, market price ৳2,390–2,890. MOQ 30 pcs. Best jaga: Chawkbazar pet product check. Estimate — quotation-e final.",
     "image": "/products/product-142.svg",
     "keywords": "Electric Pet Heating Pad with Thermostat পোষা প্রাণীর হিটিং প্যাড wholesale Bangladesh paikari পাইকারি pet heating pad wholesale Bangladesh বিড়ালের হিটিং প্যাড পাইকারি দাম winter pet product BD wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar pet product check"
+},
+{
+    "id": 143,
+    "name": "ওয়াটারপ্রুফ ইলেকট্রিক ফেসিয়াল ক্লিনজিং ব্রাশ",
+    "en": "Waterproof Electric Facial Cleansing Brush",
+    "category": "Beauty Tools",
+    "price": "৳850–920",
+    "marketPrice": "৳1,290–1,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Sonic vibration, IPX7 model onujayi",
+        "USB rechargeable",
+        "Sensitive skin-e kom speed guide, medical claim nah"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Waterproof Electric Facial Cleansing Brush (ওয়াটারপ্রুফ ইলেকট্রিক ফেসিয়াল ক্লিনজিং ব্রাশ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳850–920, market price ৳1,290–1,490. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-143.svg",
+    "keywords": "Waterproof Electric Facial Cleansing Brush ওয়াটারপ্রুফ ইলেকট্রিক ফেসিয়াল ক্লিনজিং ব্রাশ wholesale Bangladesh paikari পাইকারি facial cleansing brush wholesale Bangladesh ফেসিয়াল ক্লিনজিং ব্রাশ পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 144,
+    "name": "ক্যামেরাসহ স্মার্ট ওয়াইফাই পেট ফিডার",
+    "en": "Smart WiFi Pet Feeder with Camera 4L",
+    "category": "Gadgets",
+    "price": "৳5,900–6,500",
+    "marketPrice": "৳7,990–9,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / Multiplan check",
+    "features": [
+        "4L app schedule feeder",
+        "Camera model quotation-e confirm",
+        "WiFi setup + dual power check must"
+    ],
+    "audience": "Pet product online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Smart WiFi Pet Feeder with Camera 4L (ক্যামেরাসহ স্মার্ট ওয়াইফাই পেট ফিডার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳5,900–6,500, market price ৳7,990–9,990. MOQ 20 pcs. Best jaga: Motalib Plaza Hatirpool / Multiplan check. Estimate — quotation-e final.",
+    "image": "/products/product-144.svg",
+    "keywords": "Smart WiFi Pet Feeder with Camera 4L ক্যামেরাসহ স্মার্ট ওয়াইফাই পেট ফিডার wholesale Bangladesh paikari পাইকারি smart pet feeder camera wholesale Bangladesh পেট ফিডার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Multiplan check"
+},
+{
+    "id": 145,
+    "name": "অটোমেটিক ইলেকট্রিক আলু ছিলকা মেশিন",
+    "en": "Automatic Electric Potato Peeler",
+    "category": "Home & Kitchen",
+    "price": "৳1,650–1,750",
+    "marketPrice": "৳2,190–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur kitchen check",
+    "features": [
+        "Rotating automatic peeler",
+        "Alu size limit model onujayi",
+        "Blade safety clear must"
+    ],
+    "audience": "Kitchen gadget online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Automatic Electric Potato Peeler (অটোমেটিক ইলেকট্রিক আলু ছিলকা মেশিন) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,650–1,750, market price ৳2,190–2,490. MOQ 30 pcs. Best jaga: Chawkbazar / Nawabpur kitchen check. Estimate — quotation-e final.",
+    "image": "/products/product-145.svg",
+    "keywords": "Automatic Electric Potato Peeler অটোমেটিক ইলেকট্রিক আলু ছিলকা মেশিন wholesale Bangladesh paikari পাইকারি electric potato peeler wholesale Bangladesh আলু ছিলকা মেশিন পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur kitchen check"
+},
+{
+    "id": 146,
+    "name": "অটোমেটিক ইলেকট্রিক চুল বেণি মেশিন",
+    "en": "Automatic Electric Hair Braider",
+    "category": "Beauty Tools",
+    "price": "৳890–950",
+    "marketPrice": "৳1,290–1,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Automatic hair braiding tool",
+        "Meye/kishori styling niche product",
+        "Choto MOQ test bhalo"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Automatic Electric Hair Braider (অটোমেটিক ইলেকট্রিক চুল বেণি মেশিন) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳890–950, market price ৳1,290–1,490. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-146.svg",
+    "keywords": "Automatic Electric Hair Braider অটোমেটিক ইলেকট্রিক চুল বেণি মেশিন wholesale Bangladesh paikari পাইকারি hair braider machine wholesale Bangladesh চুল বেণি মেশিন পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 147,
+    "name": "ন্যানো মিস্ট ফেসিয়াল স্প্রেয়ার",
+    "en": "Nano Mist Facial Sprayer Rechargeable 30ml",
+    "category": "Beauty Tools",
+    "price": "৳380–430",
+    "marketPrice": "৳590–690",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "30ml tank, USB rechargeable",
+        "Fine mist, shit-e dry skin-e chole",
+        "Sudhu pani/halka toner, cream-oil nah"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Nano Mist Facial Sprayer Rechargeable 30ml (ন্যানো মিস্ট ফেসিয়াল স্প্রেয়ার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳380–430, market price ৳590–690. MOQ 100 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-147.svg",
+    "keywords": "Nano Mist Facial Sprayer Rechargeable 30ml ন্যানো মিস্ট ফেসিয়াল স্প্রেয়ার wholesale Bangladesh paikari পাইকারি nano mist sprayer wholesale Bangladesh ন্যানো মিস্ট স্প্রেয়ার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 148,
+    "name": "ইলেকট্রিক ব্ল্যাকহেড রিমুভার",
+    "en": "Electric Blackhead Remover Vacuum",
+    "category": "Beauty Tools",
+    "price": "৳500–540",
+    "marketPrice": "৳528–750",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Vacuum suction blackhead tool",
+        "Kom suction theke suru guide",
+        "Skin-e dag risk clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Blackhead Remover Vacuum (ইলেকট্রিক ব্ল্যাকহেড রিমুভার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳500–540, market price ৳528–750. MOQ 100 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-148.svg",
+    "keywords": "Electric Blackhead Remover Vacuum ইলেকট্রিক ব্ল্যাকহেড রিমুভার wholesale Bangladesh paikari পাইকারি blackhead remover wholesale Bangladesh ব্ল্যাকহেড রিমুভার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 149,
+    "name": "ইলেকট্রিক আইব্রো ট্রিমার",
+    "en": "Electric Eyebrow Trimmer Rechargeable",
+    "category": "Beauty Tools",
+    "price": "৳340–380",
+    "marketPrice": "৳440–780",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Rechargeable eyebrow trimmer pen",
+        "Blade hygiene, share nah",
+        "Competition beshi, demo video must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Eyebrow Trimmer Rechargeable (ইলেকট্রিক আইব্রো ট্রিমার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳340–380, market price ৳440–780. MOQ 100 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-149.svg",
+    "keywords": "Electric Eyebrow Trimmer Rechargeable ইলেকট্রিক আইব্রো ট্রিমার wholesale Bangladesh paikari পাইকারি eyebrow trimmer wholesale Bangladesh আইব্রো ট্রিমার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 150,
+    "name": "ফিল্টারসহ অটোমেটিক পেট ওয়াটার ফাউন্টেন",
+    "en": "Automatic Pet Water Fountain 3L with Filter",
+    "category": "Home & Kitchen",
+    "price": "৳1,450–1,550",
+    "marketPrice": "৳1,750–1,900",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar pet product check",
+    "features": [
+        "3L filter shoho water fountain",
+        "Quiet pump model onujayi",
+        "Filter bodli cost clear must"
+    ],
+    "audience": "Pet product online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Automatic Pet Water Fountain 3L with Filter (ফিল্টারসহ অটোমেটিক পেট ওয়াটার ফাউন্টেন) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,450–1,550, market price ৳1,750–1,900. MOQ 30 pcs. Best jaga: Chawkbazar pet product check. Estimate — quotation-e final.",
+    "image": "/products/product-150.svg",
+    "keywords": "Automatic Pet Water Fountain 3L with Filter ফিল্টারসহ অটোমেটিক পেট ওয়াটার ফাউন্টেন wholesale Bangladesh paikari পাইকারি pet water fountain wholesale Bangladesh পেট ওয়াটার ফাউন্টেন পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar pet product check"
+},
+{
+    "id": 151,
+    "name": "ম্যাগনেটিক ফোন কুলার ফ্যান",
+    "en": "Magnetic Phone Cooler Fan for Gaming",
+    "category": "Gadgets",
+    "price": "৳780–820",
+    "marketPrice": "৳900–1,350",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool / Multiplan check",
+    "features": [
+        "Magnetic gaming phone cooler fan",
+        "MagSafe/clip model clear must",
+        "Saturated market, demo must"
+    ],
+    "audience": "Gaming gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Magnetic Phone Cooler Fan for Gaming (ম্যাগনেটিক ফোন কুলার ফ্যান) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳780–820, market price ৳900–1,350. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool / Multiplan check. Estimate — quotation-e final.",
+    "image": "/products/product-151.svg",
+    "keywords": "Magnetic Phone Cooler Fan for Gaming ম্যাগনেটিক ফোন কুলার ফ্যান wholesale Bangladesh paikari পাইকারি magnetic phone cooler wholesale Bangladesh ফোন কুলার ফ্যান পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool / Multiplan check"
+},
+{
+    "id": 152,
+    "name": "রিচার্জেবল ইলেকট্রিক বাখুর বার্নার",
+    "en": "Rechargeable Electric Bakhoor Burner Premium",
+    "category": "Home & Kitchen",
+    "price": "৳1,150–1,250",
+    "marketPrice": "৳1,900–2,100",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "Premium design electric bakhoor burner",
+        "Gorom safety clear must",
+        "Bakhoor alada kinte hbe"
+    ],
+    "audience": "Home fragrance online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Electric Bakhoor Burner Premium (রিচার্জেবল ইলেকট্রিক বাখুর বার্নার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳1,900–2,100. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-152.svg",
+    "keywords": "Rechargeable Electric Bakhoor Burner Premium রিচার্জেবল ইলেকট্রিক বাখুর বার্নার wholesale Bangladesh paikari পাইকারি electric bakhoor burner wholesale Bangladesh বাখুর বার্নার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
 }
 ];
