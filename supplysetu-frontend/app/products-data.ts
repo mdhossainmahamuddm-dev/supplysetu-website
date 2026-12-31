@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (152 products, updated 30 Dec 2026).
+// SupplySetu wholesale catalog (162 products, updated 31 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -3167,5 +3167,215 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Rechargeable Electric Bakhoor Burner Premium (রিচার্জেবল ইলেকট্রিক বাখুর বার্নার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳1,900–2,100. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
     "image": "/products/product-152.svg",
     "keywords": "Rechargeable Electric Bakhoor Burner Premium রিচার্জেবল ইলেকট্রিক বাখুর বার্নার wholesale Bangladesh paikari পাইকারি electric bakhoor burner wholesale Bangladesh বাখুর বার্নার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 153,
+    "name": "রিচার্জেবল এলইডি লাইট শীতের টুপি",
+    "en": "Rechargeable LED Beanie Hat with Light",
+    "category": "Gadgets",
+    "price": "৳520–580",
+    "marketPrice": "৳790–990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool check",
+    "features": [
+        "Knit cap samne LED light",
+        "USB rechargeable model onujayi",
+        "Light khule wash guide clear must"
+    ],
+    "audience": "Winter gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable LED Beanie Hat with Light (রিচার্জেবল এলইডি লাইট শীতের টুপি) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳520–580, market price ৳790–990. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool check. Estimate — quotation-e final.",
+    "image": "/products/product-153.svg",
+    "keywords": "Rechargeable LED Beanie Hat with Light রিচার্জেবল এলইডি লাইট শীতের টুপি wholesale Bangladesh paikari পাইকারি LED beanie hat wholesale Bangladesh এলইডি টুপি পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool check"
+},
+{
+    "id": 154,
+    "name": "ইলেকট্রিক টাওয়েল ওয়ার্মার বাকেট ২০ লিটার",
+    "en": "Electric Towel Warmer Bucket 20L",
+    "category": "Home & Kitchen",
+    "price": "৳8,500–9,200",
+    "marketPrice": "৳10,990–12,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "20L towel warmer bucket",
+        "Salon/spa winter care",
+        "Bulky, sea shipping-e labh"
+    ],
+    "audience": "Salon spa product online seller",
+    "moq": 10,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Towel Warmer Bucket 20L (ইলেকট্রিক টাওয়েল ওয়ার্মার বাকেট ২০ লিটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳8,500–9,200, market price ৳10,990–12,990. MOQ 10 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-154.svg",
+    "keywords": "Electric Towel Warmer Bucket 20L ইলেকট্রিক টাওয়েল ওয়ার্মার বাকেট ২০ লিটার wholesale Bangladesh paikari পাইকারি towel warmer bucket wholesale Bangladesh টাওয়েল ওয়ার্মার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 155,
+    "name": "ক্যামেরাসহ ওয়্যারলেস কান পরিষ্কারক",
+    "en": "Wireless Ear Cleaner Camera Otoscope",
+    "category": "Gadgets",
+    "price": "৳720–780",
+    "marketPrice": "৳1,050–1,550",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool check",
+    "features": [
+        "Mini camera LED phone app view",
+        "Silicone scoop",
+        "Govir-e dhukano jabena safety must"
+    ],
+    "audience": "Personal care gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Wireless Ear Cleaner Camera Otoscope (ক্যামেরাসহ ওয়্যারলেস কান পরিষ্কারক) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳720–780, market price ৳1,050–1,550. MOQ 50 pcs. Best jaga: Motalib Plaza Hatirpool check. Estimate — quotation-e final.",
+    "image": "/products/product-155.svg",
+    "keywords": "Wireless Ear Cleaner Camera Otoscope ক্যামেরাসহ ওয়্যারলেস কান পরিষ্কারক wholesale Bangladesh paikari পাইকারি ear cleaner camera wholesale Bangladesh কান পরিষ্কারক ক্যামেরা পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool check"
+},
+{
+    "id": 156,
+    "name": "আইস-কুলিং আইপিএল হেয়ার রিমুভাল ডিভাইস",
+    "en": "Ice-Cooling IPL Hair Removal Device",
+    "category": "Beauty Tools",
+    "price": "৳3,900–4,300",
+    "marketPrice": "৳5,990–7,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "IPL flash ice-cooling head",
+        "Level setting model onujayi",
+        "Permanent claim nah, safety guide must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Ice-Cooling IPL Hair Removal Device (আইস-কুলিং আইপিএল হেয়ার রিমুভাল ডিভাইস) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳3,900–4,300, market price ৳5,990–7,990. MOQ 20 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-156.svg",
+    "keywords": "Ice-Cooling IPL Hair Removal Device আইস-কুলিং আইপিএল হেয়ার রিমুভাল ডিভাইস wholesale Bangladesh paikari পাইকারি IPL hair removal wholesale Bangladesh আইপিএল হেয়ার রিমুভাল পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 157,
+    "name": "সানরাইজ ওয়েক-আপ লাইট অ্যালার্ম ঘড়ি",
+    "en": "Sunrise Wake-Up Light Alarm Clock",
+    "category": "Gadgets",
+    "price": "৳1,900–2,100",
+    "marketPrice": "৳2,490–2,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Motalib Plaza Hatirpool check",
+    "features": [
+        "Sunrise light alarm clock",
+        "Bedside wake-up light",
+        "Dedicated model bujhiye sell must"
+    ],
+    "audience": "Home gadget online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Sunrise Wake-Up Light Alarm Clock (সানরাইজ ওয়েক-আপ লাইট অ্যালার্ম ঘড়ি) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,900–2,100, market price ৳2,490–2,990. MOQ 30 pcs. Best jaga: Motalib Plaza Hatirpool check. Estimate — quotation-e final.",
+    "image": "/products/product-157.svg",
+    "keywords": "Sunrise Wake-Up Light Alarm Clock সানরাইজ ওয়েক-আপ লাইট অ্যালার্ম ঘড়ি wholesale Bangladesh paikari পাইকারি sunrise alarm clock wholesale Bangladesh সানরাইজ অ্যালার্ম ঘড়ি পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza Hatirpool check"
+},
+{
+    "id": 158,
+    "name": "ক্যালকুলেটরসহ এলসিডি রাইটিং ট্যাবলেট",
+    "en": "LCD Writing Tablet with Calculator",
+    "category": "Gadgets",
+    "price": "৳1,050–1,150",
+    "marketPrice": "৳1,490–1,890",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Nilkhet / Motalib Plaza check",
+    "features": [
+        "12-digit calculator LCD pad",
+        "Stylus solar/battery model onujayi",
+        "Erase lock switch confirm must"
+    ],
+    "audience": "Student office product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "LCD Writing Tablet with Calculator (ক্যালকুলেটরসহ এলসিডি রাইটিং ট্যাবলেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,050–1,150, market price ৳1,490–1,890. MOQ 50 pcs. Best jaga: Nilkhet / Motalib Plaza check. Estimate — quotation-e final.",
+    "image": "/products/product-158.svg",
+    "keywords": "LCD Writing Tablet with Calculator ক্যালকুলেটরসহ এলসিডি রাইটিং ট্যাবলেট wholesale Bangladesh paikari পাইকারি LCD writing tablet calculator wholesale Bangladesh এলসিডি রাইটিং ট্যাবলেট পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nilkhet / Motalib Plaza check"
+},
+{
+    "id": 159,
+    "name": "রিচার্জেবল অটোমেটিক পেন্সিল শার্পনার",
+    "en": "Rechargeable Automatic Pencil Sharpener",
+    "category": "Gadgets",
+    "price": "৳1,150–1,250",
+    "marketPrice": "৳1,920",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Nilkhet school item check",
+    "features": [
+        "Automatic rechargeable sharpener",
+        "Cute design school season",
+        "Pencil size blade safety clear must"
+    ],
+    "audience": "School product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Automatic Pencil Sharpener (রিচার্জেবল অটোমেটিক পেন্সিল শার্পনার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳1,920. MOQ 50 pcs. Best jaga: Nilkhet school item check. Estimate — quotation-e final.",
+    "image": "/products/product-159.svg",
+    "keywords": "Rechargeable Automatic Pencil Sharpener রিচার্জেবল অটোমেটিক পেন্সিল শার্পনার wholesale Bangladesh paikari পাইকারি electric pencil sharpener wholesale Bangladesh ইলেকট্রিক পেন্সিল শার্পনার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Nilkhet school item check"
+},
+{
+    "id": 160,
+    "name": "এলইডি লাইটসহ ইলেকট্রিক নেইল ক্লিপার",
+    "en": "Electric Nail Clipper with LED Light",
+    "category": "Beauty Tools",
+    "price": "৳750–820",
+    "marketPrice": "৳1,950–2,190",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Electric nail clipper LED light",
+        "Branded positioning-e labh",
+        "Boyosko baby safety guide must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Nail Clipper with LED Light (এলইডি লাইটসহ ইলেকট্রিক নেইল ক্লিপার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳750–820, market price ৳1,950–2,190. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-160.svg",
+    "keywords": "Electric Nail Clipper with LED Light এলইডি লাইটসহ ইলেকট্রিক নেইল ক্লিপার wholesale Bangladesh paikari পাইকারি electric nail clipper wholesale Bangladesh ইলেকট্রিক নেইল ক্লিপার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 161,
+    "name": "এলইডি আয়নাসহ মিনি কসমেটিক ফ্রিজ ৪ লিটার",
+    "en": "Mini Cosmetic Fridge 4L with LED Mirror",
+    "category": "Beauty Tools",
+    "price": "৳6,200–6,800",
+    "marketPrice": "৳7,990–9,990",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "4L mini fridge LED mirror",
+        "Sea shipping-e labh",
+        "Thanda degree clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Cosmetic Fridge 4L with LED Mirror (এলইডি আয়নাসহ মিনি কসমেটিক ফ্রিজ ৪ লিটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳6,200–6,800, market price ৳7,990–9,990. MOQ 20 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-161.svg",
+    "keywords": "Mini Cosmetic Fridge 4L with LED Mirror এলইডি আয়নাসহ মিনি কসমেটিক ফ্রিজ ৪ লিটার wholesale Bangladesh paikari পাইকারি mini cosmetic fridge wholesale Bangladesh মিনি কসমেটিক ফ্রিজ পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 162,
+    "name": "অটোমেটিক ট্রায়াঙ্গল প্যান স্টিরার",
+    "en": "Automatic Triangle Pan Stirrer",
+    "category": "Home & Kitchen",
+    "price": "৳890–960",
+    "marketPrice": "৳1,290–1,490",
+    "priceNote": "Estimate — quotation-e final (China landed estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "3-leg self-moving stirrer",
+        "Soup sauce halka khabar only",
+        "Gorom tel-e nah clear must"
+    ],
+    "audience": "Kitchen product online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Automatic Triangle Pan Stirrer (অটোমেটিক ট্রায়াঙ্গল প্যান স্টিরার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳890–960, market price ৳1,290–1,490. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-162.svg",
+    "keywords": "Automatic Triangle Pan Stirrer অটোমেটিক ট্রায়াঙ্গল প্যান স্টিরার wholesale Bangladesh paikari পাইকারি automatic pan stirrer wholesale Bangladesh অটোমেটিক প্যান স্টিরার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
 }
 ];
