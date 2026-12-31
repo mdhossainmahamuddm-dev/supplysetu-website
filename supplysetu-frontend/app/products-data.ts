@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (142 products, updated 30 Dec 2026).
+// SupplySetu wholesale catalog (152 products, updated 30 Dec 2026).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
