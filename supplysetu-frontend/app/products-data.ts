@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (172 products, updated 2 Jan 2027).
+// SupplySetu wholesale catalog (182 products, updated 2 Jan 2027).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -3588,5 +3588,216 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Wearable Electric Heated Hoodie Blanket (পরার ইলেকট্রিক হিটেড হুডি ব্ল্যাংকেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,900–2,200, market price ৳2,490–3,490. MOQ 20 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
     "image": "/products/product-172.svg",
     "keywords": "Wearable Electric Heated Hoodie Blanket পরার ইলেকট্রিক হিটেড হুডি ব্ল্যাংকেট wholesale Bangladesh paikari পাইকারি heated hoodie blanket wholesale Bangladesh হিটেড হুডি ব্ল্যাংকেট পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+}
+,
+{
+    "id": 173,
+    "name": "রিচার্জেবল হিটেড ইয়ারমাফ",
+    "en": "Rechargeable Heated Earmuffs 2000mAh",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳1,400–1,550",
+    "marketPrice": "৳1,990–2,290",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "Rechargeable heated earmuffs, shit-e kaan gorom",
+        "Battery backup + wash guide clear must",
+        "Shit window choto, choto MOQ test"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Heated Earmuffs 2000mAh (রিচার্জেবল হিটেড ইয়ারমাফ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,400–1,550, market price ৳1,990–2,290. MOQ 20 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-173.svg",
+    "keywords": "Rechargeable Heated Earmuffs 2000mAh রিচার্জেবল হিটেড ইয়ারমাফ wholesale Bangladesh paikari পাইকারি heated earmuffs wholesale Bangladesh হিটেড ইয়ারমাফ পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+},
+{
+    "id": 174,
+    "name": "পোর্টেবল ইউএসবি ব্লেন্ডার",
+    "en": "Portable USB Blender 450ml 6-Blade",
+    "category": "Home & Kitchen",
+    "price": "৳950–1,050",
+    "marketPrice": "৳799–1,190",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "450ml USB rechargeable portable blender",
+        "Generic model-e labh kom, premium model miliye nin",
+        "Blade/battery quality clear must"
+    ],
+    "audience": "Kitchen online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Portable USB Blender 450ml 6-Blade (পোর্টেবল ইউএসবি ব্লেন্ডার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳950–1,050, market price ৳799–1,190. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-174.svg",
+    "keywords": "Portable USB Blender 450ml 6-Blade পোর্টেবল ইউএসবি ব্লেন্ডার wholesale Bangladesh paikari পাইকারি portable USB blender wholesale Bangladesh পোর্টেবল ব্লেন্ডার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 175,
+    "name": "রিচার্জেবল ইলেকট্রিক সিট্রাস জুসার",
+    "en": "Rechargeable Electric Citrus Juicer",
+    "category": "Home & Kitchen",
+    "price": "৳1,150–1,250",
+    "marketPrice": "৳1,399–1,627",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "Komla/lemon electric citrus juicer",
+        "Ramadan iftar juice-er jonno",
+        "Fol-er size + porishkar guide clear must"
+    ],
+    "audience": "Kitchen online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Electric Citrus Juicer (রিচার্জেবল ইলেকট্রিক সিট্রাস জুসার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳1,399–1,627. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-175.svg",
+    "keywords": "Rechargeable Electric Citrus Juicer রিচার্জেবল ইলেকট্রিক সিট্রাস জুসার wholesale Bangladesh paikari পাইকারি electric citrus juicer wholesale Bangladesh সিট্রাস জুসার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 176,
+    "name": "মিনি ইলেকট্রিক রাইস কুকার ১.২ লিটার",
+    "en": "Mini Electric Rice Cooker 1.2L",
+    "category": "Home & Kitchen",
+    "price": "৳2,400–2,600",
+    "marketPrice": "৳2,100–3,600",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "1.2L mini rice cooker, hostel/bachelor",
+        "Bulky, sea shipping-e labh valo",
+        "Non-stick coating/warranty clear must"
+    ],
+    "audience": "Kitchen online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Mini Electric Rice Cooker 1.2L (মিনি ইলেকট্রিক রাইস কুকার ১.২ লিটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,400–2,600, market price ৳2,100–3,600. MOQ 20 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-176.svg",
+    "keywords": "Mini Electric Rice Cooker 1.2L মিনি ইলেকট্রিক রাইস কুকার ১.২ লিটার wholesale Bangladesh paikari পাইকারি mini rice cooker 1.2L wholesale Bangladesh মিনি রাইস কুকার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 177,
+    "name": "কর্ডলেস হেয়ার ক্লিপার গ্রুমিং কিট",
+    "en": "Cordless Hair Clipper Grooming Kit",
+    "category": "Beauty Tools",
+    "price": "৳1,150–1,250",
+    "marketPrice": "৳999–1,350",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Moulvibazar check",
+    "features": [
+        "Cordless hair clipper grooming kit",
+        "Biye/salon season demand",
+        "Labh kom, brand/warranty miliye nin"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Cordless Hair Clipper Grooming Kit (কর্ডলেস হেয়ার ক্লিপার গ্রুমিং কিট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳999–1,350. MOQ 30 pcs. Best jaga: Chawkbazar / Moulvibazar check. Estimate — quotation-e final.",
+    "image": "/products/product-177.svg",
+    "keywords": "Cordless Hair Clipper Grooming Kit কর্ডলেস হেয়ার ক্লিপার গ্রুমিং কিট wholesale Bangladesh paikari পাইকারি cordless hair clipper wholesale Bangladesh হেয়ার ক্লিপার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Moulvibazar check"
+},
+{
+    "id": 178,
+    "name": "রিচার্জেবল নাক-কান হেয়ার ট্রিমার",
+    "en": "Rechargeable Nose & Ear Hair Trimmer",
+    "category": "Beauty Tools",
+    "price": "৳480–550",
+    "marketPrice": "৳650–790",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Moulvibazar check",
+    "features": [
+        "Choto rotary nose/ear trimmer",
+        "USB rechargeable, halka ojon",
+        "Blade washable kina battery clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 100,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable Nose & Ear Hair Trimmer (রিচার্জেবল নাক-কান হেয়ার ট্রিমার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳480–550, market price ৳650–790. MOQ 100 pcs. Best jaga: Chawkbazar / Moulvibazar check. Estimate — quotation-e final.",
+    "image": "/products/product-178.svg",
+    "keywords": "Rechargeable Nose & Ear Hair Trimmer রিচার্জেবল নাক-কান হেয়ার ট্রিমার wholesale Bangladesh paikari পাইকারি nose hair trimmer wholesale Bangladesh নাকের হেয়ার ট্রিমার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Moulvibazar check"
+},
+{
+    "id": 179,
+    "name": "ইউভি স্টেরিলাইজার বক্স",
+    "en": "UV Sterilizer Box for Phone/Makeup Tools",
+    "category": "Beauty Tools",
+    "price": "৳1,450–1,650",
+    "marketPrice": "৳1,990–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Moulvibazar check",
+    "features": [
+        "Phone/makeup tool UV sterilizer box",
+        "Salon/niche seller-der jonno",
+        "Medical claim nah, chokh safety clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "UV Sterilizer Box for Phone/Makeup Tools (ইউভি স্টেরিলাইজার বক্স) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,450–1,650, market price ৳1,990–2,490. MOQ 30 pcs. Best jaga: Chawkbazar / Moulvibazar check. Estimate — quotation-e final.",
+    "image": "/products/product-179.svg",
+    "keywords": "UV Sterilizer Box for Phone/Makeup Tools ইউভি স্টেরিলাইজার বক্স wholesale Bangladesh paikari পাইকারি UV sterilizer box wholesale Bangladesh ইউভি স্টেরিলাইজার বক্স পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Moulvibazar check"
+},
+{
+    "id": 180,
+    "name": "ইউএসবি হিটেড সিট কুশন",
+    "en": "USB Heated Seat Cushion",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳1,500–1,700",
+    "marketPrice": "৳1,990–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "USB heated seat cushion, office/bashay gorom",
+        "Power bank lagbe kina clear must",
+        "Shit window + cross-border dam pressure"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "USB Heated Seat Cushion (ইউএসবি হিটেড সিট কুশন) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,500–1,700, market price ৳1,990–2,490. MOQ 30 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-180.svg",
+    "keywords": "USB Heated Seat Cushion ইউএসবি হিটেড সিট কুশন wholesale Bangladesh paikari পাইকারি heated seat cushion wholesale Bangladesh হিটেড সিট কুশন পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+},
+{
+    "id": 181,
+    "name": "ওয়ান-টাচ ইলেকট্রিক জার ওপেনার",
+    "en": "One-Touch Electric Jar Opener",
+    "category": "Home & Kitchen",
+    "price": "৳1,150–1,250",
+    "marketPrice": "৳1,590–1,890",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Imamganj check",
+    "features": [
+        "Button chaple jar-er dhakna khule",
+        "Boyosko/Ramadan rannay subidha",
+        "Kon size jar khulbe clear must"
+    ],
+    "audience": "Kitchen online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "One-Touch Electric Jar Opener (ওয়ান-টাচ ইলেকট্রিক জার ওপেনার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,150–1,250, market price ৳1,590–1,890. MOQ 50 pcs. Best jaga: Chawkbazar / Imamganj check. Estimate — quotation-e final.",
+    "image": "/products/product-181.svg",
+    "keywords": "One-Touch Electric Jar Opener ওয়ান-টাচ ইলেকট্রিক জার ওপেনার wholesale Bangladesh paikari পাইকারি electric jar opener wholesale Bangladesh ইলেকট্রিক জার ওপেনার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Imamganj check"
+},
+{
+    "id": 182,
+    "name": "হোম ইলেকট্রিক ক্রেপ মেকার",
+    "en": "Home Electric Crepe Maker 8-inch",
+    "category": "Home & Kitchen",
+    "price": "৳2,300–2,500",
+    "marketPrice": "৳2,990–3,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Imamganj check",
+    "features": [
+        "8-inch non-stick crepe/pitha maker",
+        "Shit pitha + Ramadan snack",
+        "Bulky, 220V + non-stick confirm must"
+    ],
+    "audience": "Kitchen online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Home Electric Crepe Maker 8-inch (হোম ইলেকট্রিক ক্রেপ মেকার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,300–2,500, market price ৳2,990–3,490. MOQ 20 pcs. Best jaga: Chawkbazar / Imamganj check. Estimate — quotation-e final.",
+    "image": "/products/product-182.svg",
+    "keywords": "Home Electric Crepe Maker 8-inch হোম ইলেকট্রিক ক্রেপ মেকার wholesale Bangladesh paikari পাইকারি electric crepe maker wholesale Bangladesh ক্রেপ মেকার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Imamganj check"
 }
 ];
