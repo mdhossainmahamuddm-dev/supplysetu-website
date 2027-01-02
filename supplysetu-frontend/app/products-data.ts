@@ -1,4 +1,4 @@
-// SupplySetu wholesale catalog (162 products, updated 31 Dec 2026).
+// SupplySetu wholesale catalog (172 products, updated 2 Jan 2027).
 // Prices are indicative demo ranges only — real price by supplier quotation. No stock/order claims.
 export type CatalogProduct = { id:number; name:string; en:string; category:string; price:string; marketPrice?:string; priceNote?:string; location?:string; features?:string[]; audience?:string; moq:number|string; stock:string; description:string; image:string; keywords:string };
 
@@ -3377,5 +3377,216 @@ export const catalogProductsData: CatalogProduct[] = [
     "description": "Automatic Triangle Pan Stirrer (অটোমেটিক ট্রায়াঙ্গল প্যান স্টিরার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳890–960, market price ৳1,290–1,490. MOQ 50 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
     "image": "/products/product-162.svg",
     "keywords": "Automatic Triangle Pan Stirrer অটোমেটিক ট্রায়াঙ্গল প্যান স্টিরার wholesale Bangladesh paikari পাইকারি automatic pan stirrer wholesale Bangladesh অটোমেটিক প্যান স্টিরার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+}
+,
+{
+    "id": 163,
+    "name": "ইউএসবি ইলেকট্রিক হিটেড স্কার্ফ",
+    "en": "USB Electric Heated Scarf 3-Level",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳650–720",
+    "marketPrice": "৳890–1,090",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "3 level heating, USB/power bank model onujayi",
+        "Shit-e baire kaj rider boyosko der jonno",
+        "Power bank lagbe kina wash guide clear must"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "USB Electric Heated Scarf 3-Level (ইউএসবি ইলেকট্রিক হিটেড স্কার্ফ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳650–720, market price ৳890–1,090. MOQ 50 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-163.svg",
+    "keywords": "USB Electric Heated Scarf 3-Level ইউএসবি ইলেকট্রিক হিটেড স্কার্ফ wholesale Bangladesh paikari পাইকারি heated scarf wholesale Bangladesh হিটেড স্কার্ফ পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+},
+{
+    "id": 164,
+    "name": "ফোল্ডেবল সিলিকন ইলেকট্রিক ট্রাভেল কেটলি ৬০০মিলি",
+    "en": "Foldable Silicone Electric Travel Kettle 600ml",
+    "category": "Home & Kitchen",
+    "price": "৳680–750",
+    "marketPrice": "৳890–1,140",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "600ml foldable silicone body",
+        "Travel hostel office gorom pani cha",
+        "Food-grade silicone auto shut-off confirm must"
+    ],
+    "audience": "Kitchen product online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Foldable Silicone Electric Travel Kettle 600ml (ফোল্ডেবল সিলিকন ইলেকট্রিক ট্রাভেল কেটলি ৬০০মিলি) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳680–750, market price ৳890–1,140. MOQ 30 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-164.svg",
+    "keywords": "Foldable Silicone Electric Travel Kettle 600ml ফোল্ডেবল সিলিকন ইলেকট্রিক ট্রাভেল কেটলি ৬০০মিলি wholesale Bangladesh paikari পাইকারি foldable electric kettle wholesale Bangladesh ফোল্ডেবল কেটলি পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 165,
+    "name": "ইলেকট্রিক সবজি কাটার সালাদ শুটার",
+    "en": "Electric Vegetable Cutter Salad Shooter",
+    "category": "Home & Kitchen",
+    "price": "৳2,900–3,200",
+    "marketPrice": "৳3,490–4,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "Salad sobji druto kata jay",
+        "Ramadan salad prep-e cholbe",
+        "MOQ bulky risk, choto MOQ supplier confirm must"
+    ],
+    "audience": "Kitchen product online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Vegetable Cutter Salad Shooter (ইলেকট্রিক সবজি কাটার সালাদ শুটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,900–3,200, market price ৳3,490–4,490. MOQ 20 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-165.svg",
+    "keywords": "Electric Vegetable Cutter Salad Shooter ইলেকট্রিক সবজি কাটার সালাদ শুটার wholesale Bangladesh paikari পাইকারি electric vegetable cutter wholesale Bangladesh ইলেকট্রিক সবজি কাটার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 166,
+    "name": "রিচার্জেবল এলইডি নেক রিডিং লাইট",
+    "en": "Rechargeable LED Neck Reading Light",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳880–950",
+    "marketPrice": "৳1,290–1,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "Gola-te pora flexible reading light",
+        "Student rat-e boi pora selai kaj",
+        "Battery backup ghonta clear must"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Rechargeable LED Neck Reading Light (রিচার্জেবল এলইডি নেক রিডিং লাইট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳880–950, market price ৳1,290–1,490. MOQ 50 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-166.svg",
+    "keywords": "Rechargeable LED Neck Reading Light রিচার্জেবল এলইডি নেক রিডিং লাইট wholesale Bangladesh paikari পাইকারি neck reading light wholesale Bangladesh নেক রিডিং লাইট পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+},
+{
+    "id": 167,
+    "name": "ইলেকট্রিক দই মেকার ১ লিটার",
+    "en": "Electric Yogurt Maker 1L",
+    "category": "Home & Kitchen",
+    "price": "৳650–750",
+    "marketPrice": "৳890–1,190",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Nawabpur check",
+    "features": [
+        "Constant temperature-e doi jomay 1L",
+        "Ramadan iftar doi-r jonno",
+        "Kon model glass jar kina Bangla guide must"
+    ],
+    "audience": "Kitchen product online seller",
+    "moq": 30,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Electric Yogurt Maker 1L (ইলেকট্রিক দই মেকার ১ লিটার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳650–750, market price ৳890–1,190. MOQ 30 pcs. Best jaga: Chawkbazar / Nawabpur check. Estimate — quotation-e final.",
+    "image": "/products/product-167.svg",
+    "keywords": "Electric Yogurt Maker 1L ইলেকট্রিক দই মেকার ১ লিটার wholesale Bangladesh paikari পাইকারি yogurt maker wholesale Bangladesh দই মেকার পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Nawabpur check"
+},
+{
+    "id": 168,
+    "name": "কর্ডলেস ইউভি এলইডি নেইল ল্যাম্প",
+    "en": "Cordless UV LED Nail Lamp",
+    "category": "Beauty Tools",
+    "price": "৳1,450–1,650",
+    "marketPrice": "৳1,790–2,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Cordless UV LED gel nail lamp",
+        "Biye season salon-e cholbe",
+        "Watt battery backup chokh safety clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Cordless UV LED Nail Lamp (কর্ডলেস ইউভি এলইডি নেইল ল্যাম্প) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,450–1,650, market price ৳1,790–2,490. MOQ 20 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-168.svg",
+    "keywords": "Cordless UV LED Nail Lamp কর্ডলেস ইউভি এলইডি নেইল ল্যাম্প wholesale Bangladesh paikari পাইকারি UV nail lamp wholesale Bangladesh ইউভি নেইল ল্যাম্প পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 169,
+    "name": "কর্ডলেস হিটেড ওয়েস্ট বেল্ট ম্যাসাজার",
+    "en": "Cordless Heated Waist Belt Massager",
+    "category": "Beauty Tools",
+    "price": "৳2,600–2,850",
+    "marketPrice": "৳3,490–3,990",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Cordless heated waist belt",
+        "Shit-e gorom aram",
+        "Betha sarar medical claim nah, gorom level safety clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Cordless Heated Waist Belt Massager (কর্ডলেস হিটেড ওয়েস্ট বেল্ট ম্যাসাজার) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,600–2,850, market price ৳3,490–3,990. MOQ 20 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-169.svg",
+    "keywords": "Cordless Heated Waist Belt Massager কর্ডলেস হিটেড ওয়েস্ট বেল্ট ম্যাসাজার wholesale Bangladesh paikari পাইকারি heated waist belt wholesale Bangladesh হিটেড ওয়েস্ট বেল্ট পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 170,
+    "name": "ওয়াইফাই ভিডিও ডোরবেল ক্যামেরা",
+    "en": "WiFi Video Doorbell Camera",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳2,050–2,250",
+    "marketPrice": "৳3,490–4,990",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "Camera two-way kotha phone notification",
+        "Flat dokan basha security",
+        "WiFi app setup cloud khoroch ace kina clear must"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "WiFi Video Doorbell Camera (ওয়াইফাই ভিডিও ডোরবেল ক্যামেরা) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳2,050–2,250, market price ৳3,490–4,990. MOQ 20 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-170.svg",
+    "keywords": "WiFi Video Doorbell Camera ওয়াইফাই ভিডিও ডোরবেল ক্যামেরা wholesale Bangladesh paikari পাইকারি video doorbell wholesale Bangladesh ভিডিও ডোরবেল পাইকারি দাম wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
+},
+{
+    "id": 171,
+    "name": "কর্ডলেস ইলেকট্রিক বডি স্ক্রাবার শাওয়ার ব্রাশ",
+    "en": "Cordless Electric Body Scrubber Shower Brush",
+    "category": "Beauty Tools",
+    "price": "৳850–950",
+    "marketPrice": "৳1,290–1,590",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Chawkbazar / Mitford beauty check",
+    "features": [
+        "Cordless electric shower body brush",
+        "Waterproof tool, cream cosmetics nah",
+        "Waterproof level brush head koyta clear must"
+    ],
+    "audience": "Beauty tool online seller",
+    "moq": 50,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Cordless Electric Body Scrubber Shower Brush (কর্ডলেস ইলেকট্রিক বডি স্ক্রাবার শাওয়ার ব্রাশ) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳850–950, market price ৳1,290–1,590. MOQ 50 pcs. Best jaga: Chawkbazar / Mitford beauty check. Estimate — quotation-e final.",
+    "image": "/products/product-171.svg",
+    "keywords": "Cordless Electric Body Scrubber Shower Brush কর্ডলেস ইলেকট্রিক বডি স্ক্রাবার শাওয়ার ব্রাশ wholesale Bangladesh paikari পাইকারি electric body scrubber wholesale Bangladesh ইলেকট্রিক বডি স্ক্রাবার পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Chawkbazar / Mitford beauty check"
+},
+{
+    "id": 172,
+    "name": "পরার ইলেকট্রিক হিটেড হুডি ব্ল্যাংকেট",
+    "en": "Wearable Electric Heated Hoodie Blanket",
+    "category": "Gadgets & Mobile Accessories",
+    "price": "৳1,900–2,200",
+    "marketPrice": "৳2,490–3,490",
+    "priceNote": "Estimate — quotation-e final (China landed + BD market check estimate shoho)",
+    "location": "Motalib Plaza / Gulistan check",
+    "features": [
+        "Pora jay heated hoodie blanket",
+        "Shit-e basha office gorom",
+        "Bulky, shit shesh hole stock risk, choto MOQ test"
+    ],
+    "audience": "Gadget online seller",
+    "moq": 20,
+    "stock": "Quotation-e confirm hbe",
+    "description": "Wearable Electric Heated Hoodie Blanket (পরার ইলেকট্রিক হিটেড হুডি ব্ল্যাংকেট) — China notun product, Bangladesh online seller-der jonno wholesale. Paikari price ৳1,900–2,200, market price ৳2,490–3,490. MOQ 20 pcs. Best jaga: Motalib Plaza / Gulistan check. Estimate — quotation-e final.",
+    "image": "/products/product-172.svg",
+    "keywords": "Wearable Electric Heated Hoodie Blanket পরার ইলেকট্রিক হিটেড হুডি ব্ল্যাংকেট wholesale Bangladesh paikari পাইকারি heated hoodie blanket wholesale Bangladesh হিটেড হুডি ব্ল্যাংকেট পাইকারি wholesale Bangladesh paikari bazar MOQ supplier Bangladesh online seller product sourcing Motalib Plaza / Gulistan check"
 }
 ];
